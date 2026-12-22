@@ -1,12 +1,13 @@
-// Génère js/jeux/mots-croises/donnees.js (banque de mots + 100 grilles).
-// Usage : node outils/generer-grilles.mjs
+// Génère donnees.js (banque de mots + 100 grilles) pour un des deux jeux de mots croisés.
+// Usage : node outils/generer-grilles.mjs [anglais] [-v]
 // Le hasard est semé : les mêmes mots donnent toujours les mêmes grilles.
 // ATTENTION : changer les grilles après la mise en ligne change les niveaux déjà joués.
 import fs from 'node:fs';
 import { lireMots } from './lire-mots.mjs';
 
 const NIVEAUX = 100, ESSAIS = 200;
-const banque = lireMots();
+const anglais = process.argv.includes('anglais');
+const banque = lireMots(anglais ? 'mots-anglais' : 'mots');
 const cles = Object.keys(banque);
 
 let graine = 20261222;
@@ -145,9 +146,9 @@ for (let n = 1; n <= NIVEAUX; n++) {
 }
 
 const utiles = Object.fromEntries(cles.filter(c => usages[c].length).map(c => [c, banque[c]]));
-fs.writeFileSync(new URL('../js/jeux/mots-croises/donnees.js', import.meta.url),
+fs.writeFileSync(new URL(`../js/jeux/${anglais ? 'mots-anglais' : 'mots-croises'}/donnees.js`, import.meta.url),
   `// Fichier généré par outils/generer-grilles.mjs : ne pas modifier à la main.\n` +
-  `// MOTS : clé sans accents → [mot, année du primaire, indice, image facultative]\n` +
+  `// MOTS : clé sans accents → [mot, année du primaire, indice, image facultative${anglais ? ', traduction' : ''}]\n` +
   `export const MOTS = {\n${Object.entries(utiles).map(([k, v]) => `${k}:${JSON.stringify(v)}`).join(',\n')}\n};\n` +
   `// GRILLES : c = colonnes, l = lignes, m = [clé, colonne, ligne, sens (0 horizontal, 1 vertical)]\n` +
   `export const GRILLES = [\n${grilles.map(g => JSON.stringify(g)).join(',\n')}\n];\n`);

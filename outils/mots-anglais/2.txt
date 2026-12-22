@@ -1,0 +1,129 @@
+# 2e année
+shirt;chandail;Vêtement qui couvre le ventre et le dos.;👕
+pants;pantalon;Vêtement à deux jambes.;👖
+dress;robe;La princesse en porte une longue.;👗
+skirt;jupe;Elle s'attache à la taille, comme le bas d'une robe.
+sock;bas;On le met avant le soulier.;🧦
+shoe;soulier;On attache ses lacets.;👟
+boot;botte;On la porte dans la neige ou la pluie.;🥾
+coat;manteau;Il garde au chaud l'hiver.;🧥
+scarf;foulard;On l'enroule autour du cou.;🧣
+mitten;mitaine;Elle garde ta main au chaud, sans séparer les doigts.
+pyjamas;pyjama;Vêtement que l'on met pour dormir.
+wear;porter;Avoir un vêtement sur soi.
+kitchen;cuisine;La pièce où on prépare les repas.;🍳
+bedroom;chambre;La pièce où tu dors.
+bath;bain;On s'y lave avec de la mousse.;🛁
+table;table;Meuble où on mange.
+chair;chaise;Elle a quatre pattes et un dossier.;🪑
+sofa;divan;On s'y assoit à plusieurs pour regarder un film.;🛋️
+lamp;lampe;On l'allume quand il fait noir.;💡
+window;fenêtre;On regarde dehors à travers sa vitre.;🪟
+wall;mur;On y accroche des cadres.;🧱
+floor;plancher;On marche dessus, dans la maison.
+roof;toit;Il couvre la maison.
+room;pièce;Le salon en est une, la cuisine aussi.
+key;clé;Elle ouvre la serrure.;🔑
+clock;horloge;Ses aiguilles donnent l'heure.;🕒
+phone;téléphone;Il sonne quand on t'appelle.;📱
+cup;tasse;On y boit un chocolat chaud.;☕
+plate;assiette;On y met son repas.;🍽️
+fork;fourchette;Elle a des dents et sert à piquer les aliments.;🍴
+spoon;cuillère;On la prend pour manger la soupe.;🥄
+knife;couteau;Il sert à couper.;🔪
+bowl;bol;On y verse ses céréales.;🥣
+soap;savon;Il mousse et il lave les mains.;🧼
+cheese;fromage;La souris l'adore.;🧀
+soup;soupe;Repas chaud que l'on mange à la cuillère.;🍲
+rice;riz;Petits grains blancs que l'on mange avec des baguettes.;🍚
+meat;viande;Le steak et le jambon en sont.;🥩
+juice;jus;On le fait en pressant des fruits.;🧃
+candy;bonbon;Sucrerie que l'on reçoit à l'Halloween.;🍬
+cookie;biscuit;On le trempe dans le lait.;🍪
+pizza;pizza;Ronde, avec du fromage et de la sauce tomate.;🍕
+butter;beurre;On l'étend sur les rôties.;🧈
+sugar;sucre;Il est blanc et rend les desserts doux au goût.
+salt;sel;Il y en a dans l'eau de mer.;🧂
+carrot;carotte;Légume orange que le lapin aime.;🥕
+potato;pomme de terre;On en fait des frites.;🥔
+tomato;tomate;Rouge, on en fait du ketchup.;🍅
+corn;maïs;On le mange en épi, à la fin de l'été.;🌽
+pear;poire;Fruit vert ou jaune, plus large en bas.;🍐
+grape;raisin;Petit fruit qui pousse en grappes.;🍇
+lemon;citron;Fruit jaune très sûr.;🍋
+cherry;cerise;Petit fruit rouge avec un noyau.;🍒
+drink;boire;Avaler de l'eau ou du jus.;🥤
+cook;cuisiner;Préparer un repas.;👩‍🍳
+sleep;dormir;Fermer les yeux toute la nuit.;😴
+walk;marcher;Avancer un pas à la fois.;🚶
+swim;nager;Avancer dans l'eau.;🏊
+read;lire;On le fait avec un livre.;📖
+write;écrire;On le fait avec un crayon.;✍️
+draw;dessiner;Faire une image avec des crayons.;🎨
+count;compter;Dire un, deux, trois, quatre...;🔢
+look;regarder;Se servir de ses yeux.;👀
+listen;écouter;Se servir de ses oreilles.;👂
+open;ouvrir;Le contraire de « fermer ».
+close;fermer;Le contraire de « ouvrir ».
+sit;s'asseoir;Prendre place sur une chaise.
+stand;être debout;Rester sur ses deux pieds.
+come;venir;S'approcher quand on nous appelle.
+give;donner;Offrir quelque chose à quelqu'un.;🎁
+help;aider;Donner un coup de main.
+love;aimer;Ce que le cœur ressent pour maman et papa.;❤️
+kiss;bisou;On le donne sur la joue.;😘
+cut;couper;On le fait avec des ciseaux.;✂️
+wash;laver;Rendre propre avec du savon.
+cloud;nuage;Blanc ou gris, il flotte dans le ciel.;☁️
+wind;vent;Il fait voler les feuilles et les cerfs-volants.;🌬️
+ice;glace;De l'eau gelée. On patine dessus.;🧊
+sky;ciel;Les avions et les oiseaux y volent.
+sea;mer;Grande étendue d'eau salée.;🌊
+leaf;feuille;Verte l'été, elle tombe de l'arbre à l'automne.;🍁
+grass;gazon;On le tond, l'été.
+garden;jardin;On y fait pousser des fleurs et des légumes.
+farm;ferme;On y élève des vaches et des poules.;🚜
+goat;chèvre;Elle a des cornes et une barbiche.;🐐
+snake;serpent;Il rampe et il n'a pas de pattes.;🐍
+turtle;tortue;Elle porte sa maison sur son dos.;🐢
+zebra;zèbre;Il ressemble à un cheval rayé noir et blanc.;🦓
+elephant;éléphant;Très gros animal avec une trompe.;🐘
+giraffe;girafe;Elle a un très long cou.;🦒
+truck;camion;Gros véhicule qui transporte des choses.;🚚
+train;train;Il roule sur des rails.;🚂
+plane;avion;Il vole dans le ciel avec des passagers.;✈️
+game;jeu;Les échecs et la cachette en sont un.;🎲
+cub;ourson;Le petit de l'ours.
+gift;cadeau;On le déballe à sa fête.;🎁
+purple;mauve;La couleur d'une aubergine.;🟪
+brown;brun;La couleur du chocolat.;🟫
+grey;gris;La couleur de l'éléphant.
+long;long;Comme le cou de la girafe.
+short;court;Comme la queue du lapin.
+new;neuf;Le contraire de « usé ».
+old;vieux;Comme un grand-papa très âgé.;👴
+good;bon;Comme un dessert que tu adores.
+bad;mauvais;Le contraire de « bon ».
+wet;mouillé;Tu l'es quand tu sors du bain.
+dry;sec;Le contraire de « mouillé ».
+fast;rapide;Comme un guépard.;🐆
+slow;lent;Comme une tortue.;🐢
+in;dans;Le chat est caché... la boîte.
+on;sur;Le chat dort... le divan.
+under;sous;Le contraire de « sur ».
+down;en bas;Le contraire de « en haut ».;⬇️
+eleven;onze;Le nombre qui vient juste après dix.
+twelve;douze;Le nombre d'œufs dans une douzaine.
+twenty;vingt;Dix plus dix.
+he;il;On le dit pour parler d'un garçon.
+she;elle;On le dit pour parler d'une fille.
+we;nous;Toi et moi ensemble.
+you;toi;Ce n'est pas moi, c'est...
+my;mon;Ce livre est à moi : c'est... livre.
+and;et;Toi... moi, nous sommes deux.
+name;nom;Tu l'écris en haut de ta feuille.
+face;visage;On y trouve les yeux, le nez et la bouche.
+finger;doigt;Tu en as cinq par main.;👆
+toe;orteil;Tu en as cinq par pied.
+tooth;dent;La fée la prend sous l'oreiller.;🦷
+knee;genou;Ta jambe se plie à cet endroit.

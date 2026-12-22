@@ -30,13 +30,19 @@ export function jouer(nom) {
 
 /** Lecture à voix haute, utile quand on commence à lire. */
 export const peutLire = 'speechSynthesis' in globalThis && 'SpeechSynthesisUtterance' in globalThis;
-export function lireTexte(texte) {
+const trouverVoix = langue => {
+  const voix = speechSynthesis.getVoices(), base = langue.slice(0, 2);
+  return voix.find(v => v.lang.replace('_', '-').toLowerCase() === langue.toLowerCase()) ?? voix.find(v => v.lang.toLowerCase().startsWith(base)) ?? null;
+};
+if (peutLire) speechSynthesis.getVoices(); // certains navigateurs ne chargent les voix qu'après une première demande
+/** Faux seulement si l'appareil a des voix, mais aucune dans cette langue. */
+export const voixDisponible = langue => peutLire && (!speechSynthesis.getVoices().length || !!trouverVoix(langue));
+export function lireTexte(texte, langue = 'fr-CA') {
   if (!peutLire) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(texte.replace(/\.\.\.$/, ''));
-  const voix = speechSynthesis.getVoices();
-  u.lang = 'fr-CA'; u.rate = 0.9;
-  u.voice = voix.find(v => /^fr[-_]CA/i.test(v.lang)) ?? voix.find(v => /^fr/i.test(v.lang)) ?? null;
+  u.lang = langue; u.rate = 0.9;
+  u.voice = trouverVoix(langue);
   speechSynthesis.speak(u);
 }
 export const taire = () => { if (peutLire) speechSynthesis.cancel(); };

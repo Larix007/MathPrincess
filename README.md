@@ -3,14 +3,16 @@
 Des jeux pour apprendre en s'amusant, de la 1re à la 6e année du primaire au Québec. Site statique, sans compte ni donnée envoyée : la progression reste sur l'appareil (`localStorage`).
 
 - **Mots croisés** : 100 niveaux en français, six mondes, un par année du primaire.
+- **Mots croisés en anglais** : 100 niveaux pour apprendre l'anglais. Les indices et l'interface sont en français, les mots à écrire sont en anglais (orthographe canadienne : *neighbour*, *grey*). Les nouveaux mots de chaque niveau sont présentés avec leur traduction et leur prononciation avant de jouer.
 - **Mathématiques** : 100 niveaux, de compter jusqu'à 5 aux problèmes à étapes de 6e année. Une notion par niveau, avec une courte leçon et des retours sur les niveaux d'avant.
 
 ## Essayer et tester
 
 ```sh
 npm run serve     # http://localhost:8080
-npm test          # vérifie les 100 grilles, les 100 niveaux de maths, les moteurs et la progression (Node 22, aucune dépendance)
+npm test          # vérifie les 200 grilles, les 100 niveaux de maths, les moteurs et la progression (Node 22, aucune dépendance)
 npm run grilles   # régénère les grilles après un changement dans outils/mots/ (environ une minute)
+npm run grilles:anglais   # la même chose pour outils/mots-anglais/
 ```
 
 Régénérer les grilles change le contenu des niveaux déjà joués.
@@ -21,10 +23,12 @@ Régénérer les grilles change le contenu des niveaux déjà joués.
 | --- | --- |
 | `js/core/` | Commun à tous les jeux : chemin, étoiles, badges, succès, sons, sauvegarde, décors |
 | `js/jeux/registre.js` | Les jeux offerts à l'accueil |
-| `js/jeux/mots-croises/` | `moteur.js` (règles, sans page web), `index.js` (écran), `donnees.js` (généré) |
+| `js/jeux/mots-croises/` | `moteur.js` (règles, sans page web), `ecran.js` (écran, commun au français et à l'anglais), `donnees.js` (généré) |
+| `js/jeux/mots-anglais/` | Les mots croisés en anglais : `donnees.js` (généré) et le réglage de l'écran commun |
 | `js/jeux/maths/annees/` | Les niveaux de maths, un fichier par année : titre, leçon et fabriques de questions |
 | `js/jeux/maths/` | `questions.js` (sortes de questions et correction), `dessins.js` (images), `moteur.js` (règles), `reponses.js` et `index.js` (écran) |
 | `outils/mots/` | Les mots et leurs indices, un fichier par année : `mot;indice;image` |
+| `outils/mots-anglais/` | Les mots anglais : `mot;traduction;indice;image` |
 
 ## Changer un niveau de maths
 

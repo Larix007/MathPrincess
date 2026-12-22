@@ -1,0 +1,168 @@
+# 5e année
+travel;voyager;Visiter d'autres pays.
+airport;aéroport;Les avions y décollent.
+suitcase;valise;On la remplit avant de partir en vacances.
+passport;passeport;On le montre pour passer d'un pays à l'autre.
+country;pays;Le Canada en est un.
+holiday;congé;Un jour sans école, comme Noël.
+hotel;hôtel;On y loue une chambre en voyage.
+tent;tente;On dort dedans en camping.
+camp;camp;Les enfants y vont l'été, avec des moniteurs.
+trip;voyage;On le prépare en faisant ses valises.
+driver;conducteur;Il est au volant.
+wheel;roue;L'auto en a quatre.
+engine;moteur;Il fait avancer l'auto.
+traffic;circulation;Beaucoup d'autos sur la route.
+corner;coin;L'endroit où deux rues se rencontrent.
+subway;métro;À Montréal, ce train passe sous la terre.
+station;gare;Le train s'y arrête.
+ship;navire;Très grand bateau.
+sail;voile;Le vent la gonfle et fait avancer le bateau.
+building;édifice;Il a souvent plusieurs étages.
+bank;banque;On y garde son argent.
+money;argent;On en a besoin pour acheter.
+price;prix;Ce que ça coûte, écrit sur l'étiquette.
+market;marché;On y achète des légumes frais des producteurs.
+restaurant;restaurant;On y mange un repas préparé par un chef.
+waiter;serveur;Il apporte les plats à ta table.
+menu;menu;La liste des plats.
+job;emploi;Le travail d'une personne.
+artist;artiste;Il crée des tableaux ou des sculptures.
+writer;écrivain;Il invente des histoires et en fait des livres.
+singer;chanteuse;Elle donne des spectacles avec sa voix.
+actor;acteur;Il joue un rôle dans un film.
+pilot;pilote;Il conduit l'avion.
+dentist;dentiste;Il soigne les dents.
+firefighter;pompier;Il éteint les incendies.
+soldier;soldat;Il fait partie de l'armée.
+sailor;marin;Il travaille sur un bateau.
+lawyer;avocat;Il défend les gens au tribunal.
+judge;juge;Il décide au tribunal.
+thief;voleur;Il prend ce qui n'est pas à lui.
+hero;héros;Il sauve tout le monde dans l'histoire.
+giant;géant;Personnage immense des contes.
+knight;chevalier;Il porte une armure et une épée.
+sword;épée;L'arme du chevalier.
+treasure;trésor;Le pirate le cache dans un coffre.
+pirate;pirate;Il a une jambe de bois et un crochet.
+magic;magie;Le lapin sort du chapeau grâce à elle.
+dream;rêve;Il vient quand on dort.
+secret;secret;Il ne faut le répéter à personne.
+gold;or;Métal jaune et précieux.
+silver;argent;Le métal de la médaille de la deuxième place.
+iron;fer;Métal qui rouille.
+planet;planète;Mars en est une.
+earth;Terre;Nous vivons sur cette planète.
+space;espace;Les astronautes y vont en fusée.
+rocket;fusée;Elle décolle vers la Lune.
+sunrise;lever du soleil;Moment où le jour commence.
+sunset;coucher du soleil;Le ciel devient rose, juste avant la nuit.
+weather;météo;On la regarde pour savoir s'il va pleuvoir.
+flood;inondation;L'eau de la rivière entre dans les maisons.
+drop;goutte;Toute petite quantité d'eau qui tombe.
+fog;brouillard;Nuage près du sol qui empêche de voir loin.
+frost;givre;Glace fine sur les vitres, l'hiver.
+degree;degré;La température se mesure avec cette unité.
+volcano;volcan;Il crache de la lave.
+valley;vallée;Elle se trouve entre deux montagnes.
+waterfall;chute;L'eau y tombe de haut, comme à Montmorency.
+cave;grotte;Trou dans la montagne où dort la chauve-souris.
+jungle;jungle;La forêt chaude de Tarzan.
+branch;branche;L'oiseau s'y pose dans l'arbre.
+plant;plante;Elle a besoin d'eau et de soleil.
+rose;rose;Fleur qui a des épines.
+wheat;blé;On en fait de la farine.
+hay;foin;Les vaches et les chevaux en mangent.
+feather;plume;Légère, elle couvre le corps de l'oiseau.
+claw;griffe;Le chat la sort pour grimper.
+fur;fourrure;Le poil épais de l'ours.
+bat;chauve-souris;Elle vole la nuit et dort la tête en bas.
+eagle;aigle;Grand oiseau de proie à tête blanche.
+penguin;manchot;Oiseau noir et blanc qui ne vole pas et vit au froid.
+dolphin;dauphin;Animal marin intelligent qui fait des sauts.
+octopus;pieuvre;Animal marin à huit bras.
+seal;phoque;Il se repose sur la glace et a des moustaches.
+deer;cerf;Bambi en est un.
+raccoon;raton laveur;Il porte un masque et fouille dans les poubelles.
+skunk;mouffette;Attention, elle arrose et ça sent mauvais!
+wild;sauvage;Se dit d'un animal qui n'est pas apprivoisé.
+health;santé;On la garde en mangeant bien et en bougeant.
+medicine;médicament;On le prend pour guérir.
+cough;toux;Elle vient avec le rhume.
+fever;fièvre;La température du corps est trop haute.
+pain;douleur;On la ressent quand on se blesse.
+hurt;blesser;Faire mal à quelqu'un.
+healthy;en santé;Le contraire de « malade ».
+exercise;exercice;Bouger pour rester en forme.
+brain;cerveau;Il est dans ta tête et te permet de penser.
+muscle;muscle;On le gonfle en pliant le bras.
+tongue;langue;On la sort pour lécher un cornet.
+thumb;pouce;Le plus gros doigt de la main.
+wrist;poignet;On y porte une montre.
+belt;ceinture;Elle tient le pantalon.
+pocket;poche;On y met ses mains ou sa monnaie.
+button;bouton;Il sert à fermer la chemise.
+glove;gant;Il couvre chaque doigt séparément.
+umbrella;parapluie;On l'ouvre quand il pleut.
+sweater;chandail de laine;On l'enfile quand il fait frais.
+wool;laine;Le mouton nous la donne.
+ring;bague;On la porte au doigt.
+watch;montre;Elle donne l'heure, au poignet.
+glasses;lunettes;On les porte pour mieux voir.
+wallet;portefeuille;On y met son argent et ses cartes.
+believe;croire;Penser que c'est vrai.
+remember;se souvenir;Le contraire de « oublier ».
+forget;oublier;Ne plus se rappeler.
+choose;choisir;Prendre une chose parmi plusieurs.
+change;changer;Devenir différent.
+grow;grandir;Devenir plus grand chaque année.
+share;partager;Donner une part à chacun.
+borrow;emprunter;Prendre un livre et promettre de le rendre.
+spend;dépenser;Le contraire de « économiser ».
+save;sauver;Tirer quelqu'un du danger.
+pay;payer;Donner de l'argent à la caisse.
+sell;vendre;Le contraire de « acheter ».
+drive;conduire;Être au volant d'une auto.
+arrive;arriver;Le contraire de « partir ».
+leave;partir;S'en aller.
+follow;suivre;Marcher derrière quelqu'un.
+shout;crier;Parler très, très fort.
+whisper;chuchoter;Parler tout bas à l'oreille.
+explain;expliquer;Aider quelqu'un à comprendre.
+understand;comprendre;Savoir ce que cela veut dire.
+invite;inviter;Demander à un ami de venir à ta fête.
+enjoy;prendre plaisir;Beaucoup aimer ce que l'on fait.
+try;essayer;Faire un effort pour voir si on est capable.
+use;utiliser;Se servir de quelque chose.
+early;tôt;Le contraire de « tard ».
+late;en retard;Tu l'es si l'école est déjà commencée.
+often;souvent;Presque tous les jours.
+sometimes;parfois;De temps en temps.
+tomorrow;demain;Le jour après aujourd'hui.
+yesterday;hier;Le jour avant aujourd'hui.
+minute;minute;Elle dure soixante secondes.
+century;siècle;Il dure cent ans.
+bored;ennuyé;On l'est quand on ne sait pas quoi faire.
+excited;excité;On l'est la veille de Noël.
+worried;inquiet;On l'est quand on pense qu'il y a un problème.
+surprised;surpris;On l'est quand on ne s'y attendait pas.
+lucky;chanceux;Il a trouvé un trèfle à quatre feuilles.
+lazy;paresseux;Il ne veut jamais travailler.
+polite;poli;Il dit « merci » et « s'il vous plaît ».
+clever;brillant;Un autre mot pour « intelligent ».
+dangerous;dangereux;Comme traverser sans regarder.
+safe;en sécurité;On l'est quand il n'y a aucun danger.
+famous;célèbre;Connu de tout le monde.
+rich;riche;Il a beaucoup d'argent.
+poor;pauvre;Il a très peu d'argent.
+free;gratuit;On n'a pas besoin de payer.
+busy;occupé;Il a beaucoup de choses à faire.
+deep;profond;Comme le milieu de la piscine.
+wide;large;Comme un très grand fleuve.
+narrow;étroit;Le contraire de « large ».
+sharp;coupant;Comme la lame d'un couteau.
+smooth;lisse;Le contraire de « rugueux ».
+bright;lumineux;Comme une lumière très forte.
+dark;sombre;Comme une grotte sans lumière.
+thick;épais;Comme un très gros livre.
+thin;mince;Comme une feuille de papier.
