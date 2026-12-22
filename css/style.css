@@ -220,6 +220,7 @@ dialog::backdrop{background:rgb(36 16 82/.66);animation:fondu .25s}
 .grande-medaille img{height:120px}
 .reglage{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:18px}
 .reglage select{height:46px;border-radius:16px;border:2.5px solid var(--bord);background:#fff;padding:0 8px;font-size:16px}
+.lien-parents{display:block;text-align:center;padding:8px;font-size:16px;color:var(--violet-t)}
 .reglage input{appearance:none;flex:none;width:66px;height:38px;border-radius:19px;border:3px solid #fff;background:#b9a9dd;box-shadow:0 0 0 2.5px var(--bord),inset 0 3px 4px rgb(58 36 101/.3);position:relative;cursor:pointer}
 .reglage input::after{content:"";position:absolute;top:2px;left:2px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgb(58 36 101/.5);transition:translate .15s}
 .reglage input:checked{background:var(--vert-b)}.reglage input:checked::after{translate:28px 0}

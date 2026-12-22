@@ -58,6 +58,10 @@ Les notions viennent de la *Progression des apprentissages* du ministère (scien
 
 Le chemin, les étoiles, les badges de temps et les succès fonctionnent alors sans autre code.
 
+## Recherche Google
+
+Google lit deux pages : `index.html` (le jeu) et `parents.html` (la présentation, avec le vrai texte sur chaque jeu, ouverte depuis les réglages). Les adresses en `#/` ne comptent pas comme des pages. Quand un jeu s'ajoute, l'ajouter aussi à `parents.html`. `sitemap.xml` liste les deux pages ; il se soumet dans Google Search Console, car un `robots.txt` placé dans ce dossier serait ignoré. `img/partage.jpg` est l'image affichée quand on partage le lien.
+
 ## Règles d'interface
 
 Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. Dans les jeux de questions, une erreur compte comme une aide : l'enfant reçoit l'indice, puis la réponse expliquée, et une question semblable revient plus tard. Le temps est un bonus et peut être caché.

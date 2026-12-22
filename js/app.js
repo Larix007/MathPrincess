@@ -77,6 +77,7 @@ export function ouvrirReglages() {
         el('option', { value: 'qwerty', selected: reglages.clavier === 'qwerty' }, 'Comme à l’ordinateur'),
         el('option', { value: 'abc', selected: reglages.clavier === 'abc' }, 'Alphabet (ABC)'))),
     effacer,
+    el('a.lien-parents', { href: 'parents.html' }, 'Pour les parents'),
   ], { classe: 'petite' });
 }
 

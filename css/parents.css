@@ -1,0 +1,15 @@
+/* Page de présentation pour les adultes : elle défile, contrairement au jeu. */
+html:has(.parents){height:auto;overflow:auto}
+.parents{position:static;height:auto;overflow:visible;background:var(--lilas);-webkit-user-select:text;user-select:text;line-height:1.55}
+.parents main{max-width:720px;margin:0 auto;padding:28px 18px 56px}
+.parents h1{font-size:clamp(28px,6vw,42px);font-weight:700;color:var(--violet-t);margin-bottom:12px}
+.parents h2{font-size:25px;color:var(--violet-t);margin:36px 0 10px}
+.parents h3{font:600 20px/1.2 var(--titre)}
+.parents p+p{margin-top:10px}
+.parents a{color:var(--violet-t)}
+.parents a.jouer{display:inline-block;margin-top:18px;padding:12px 40px;border-radius:30px;background:var(--vert-t);color:#fff;font:700 22px var(--titre);text-decoration:none}
+.liste{display:grid;gap:12px}
+.liste li{display:flex;gap:14px;align-items:center;background:var(--papier);border-radius:20px;padding:14px}
+.liste .nb{font-weight:700;font-size:15px;color:var(--encre-douce)}
+.liste .nb+p{margin-top:2px}
+.parents :focus-visible{outline-color:var(--encre);box-shadow:none!important}
