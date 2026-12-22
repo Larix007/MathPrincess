@@ -10,9 +10,9 @@ const chemins = html => [...html.matchAll(/(?:src|srcset)="([^"]+)"/g)].map(m =>
 
 test('les images existent', () => {
   const html = [
-    ...['accueil', 1, 2, 3, 4, 5, 6].flatMap(n => [decor(n), decor(n, true)]),
+    ...[1, 2, 3, 4, 5, 6].flatMap(n => [decor(n), decor(n, true)]),
     ...['salut', 'joie', 'oups'].flatMap(h => [princesse(h), dragon(h)]),
-    ...JEUX.map(j => iconeJeu(j.id)), ...['couronne', 'chateau', 'cadenas'].map(objet),
+    ...JEUX.map(j => iconeJeu(j.id)), ...['chateau', 'cadenas', 'coupe'].map(objet),
     etoile(true), etoile(false), ...['or', 'argent', 'bronze'].map(badge),
     ...JEUX.flatMap(listeSucces).map(s => medaille(s.icone, true)),
   ].join('');

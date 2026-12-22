@@ -80,8 +80,7 @@ export function afficherChemin(racine, ctx, monde) {
     return el(`button.etape${fait ? '.faite' : ''}${n === prochain ? '.active' : ''}`,
       { 'aria-label': `Niveau ${n}, ${etat}`, disabled: !ouvert, onclick: () => presenter(n) },
       ouvert ? el('span.numero', {}, String(n)) : el('span.numero', { html: objet('cadenas') }),
-      fait && el('span.etoiles', { html: etoiles(fait.etoiles) }),
-      fait?.badge && el('span.badge', { html: badge(fait.badge) }));
+      fait && el('span.etoiles', { html: etoiles(fait.etoiles) }));
   });
 
   const placer = () => {
@@ -91,7 +90,7 @@ export function afficherChemin(racine, ctx, monde) {
     const faits = etapes.filter(e => !e.disabled).length;
     const ecart = points.length > 1 ? Math.min(...points.slice(1).map((p, i) => Math.max(Math.abs(p[1] - points[i][1]), Math.abs(p[0] - points[i][0])))) : 150;
     zone.replaceChildren(
-      el('div.route', { html: `<svg width="${l}" height="${h}" aria-hidden="true">${['ombre', 'bord', 'sable'].map(c => `<path class="${c}" d="${courbe(points)}"/>`).join('')}${faits > 1 && progression.niveau(monde.debut) ? `<path class="parcouru" d="${courbe(points.slice(0, faits))}"/>` : ''}<path class="pointille" d="${courbe(points)}"/></svg>` }),
+      el('div.route', { html: `<svg width="${l}" height="${h}" aria-hidden="true"><path class="sable" d="${courbe(points)}"/>${faits > 1 && progression.niveau(monde.debut) ? `<path class="parcouru" d="${courbe(points.slice(0, faits))}"/>` : ''}</svg>` }),
       ...etapes);
     etapes.forEach((e, i) => { e.style.left = `${points[i][0]}px`; e.style.top = `${points[i][1]}px`; });
     // La princesse se tient sur le prochain niveau, s'il y a la place.

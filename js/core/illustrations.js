@@ -1,9 +1,9 @@
 // Les images du jeu. Elles sont modélisées et calculées en 3D : voir outils/visuels/README.md.
 const image = (chemin, classe = '') => `<img src="img/${chemin}.webp"${classe && ` class="${classe}"`} alt="" draggable="false">`;
 
-/** Décor plein écran : `accueil`, ou le numéro d'un monde. `flou` : version adoucie, derrière une partie. */
-export function decor(nom, flou = false) {
-  const base = `img/decors/${nom === 'accueil' ? nom : `monde-${nom}`}`;
+/** Décor plein écran d'un monde, par son numéro. `flou` : version adoucie, derrière une partie. */
+export function decor(monde, flou = false) {
+  const base = `img/decors/monde-${monde}`;
   if (flou) return `<picture class="decor"><img src="${base}-flou.webp" alt=""></picture>`;
   return `<picture class="decor"><source media="(orientation:portrait)" srcset="${base}-p.webp"><img src="${base}-l.webp" alt=""></picture>`;
 }

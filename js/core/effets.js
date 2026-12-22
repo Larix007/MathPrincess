@@ -64,13 +64,13 @@ export function feuArtifice(parent, etoiles) {
 
 /** La vie du décor : pétales, lucioles, reflets, neige ou étoiles. Retourne une fonction pour l'arrêter. */
 const AMBIANCES = {
-  accueil: { couleurs: ['#ffb3d1', '#ffffff', '#ffd9e8'], vy: [14, 34], vx: [8, 26], r: [3, 6], forme: 'petale', n: 22 },
-  1: { couleurs: ['#ffb3d1', '#ffffff', '#ffd9e8'], vy: [14, 34], vx: [8, 26], r: [3, 6], forme: 'petale', n: 20 },
-  2: { couleurs: ['#fff7a8', '#d8ff9c'], vy: [-12, 6], vx: [-9, 9], r: [2, 4], forme: 'lueur', n: 26 },
-  3: { couleurs: ['#ffffff'], vy: [0, 0], vx: [-3, 3], r: [4, 9], forme: 'reflet', n: 26 },
-  4: { couleurs: ['#ffffff'], vy: [28, 62], vx: [-12, 14], r: [2, 5], forme: 'rond', n: 48 },
-  5: { couleurs: ['#fff3b0', '#ffffff'], vy: [-10, -3], vx: [-4, 4], r: [4, 9], forme: 'reflet', n: 26 },
-  6: { couleurs: ['#ffd76a', '#ffb3f0', '#9fe4ff'], vy: [-14, -3], vx: [-8, 8], r: [2, 4.5], forme: 'lueur', n: 34 },
+  accueil: { couleurs: ['#ffb3d1', '#ffffff', '#ffd9e8'], vy: [14, 34], vx: [8, 26], r: [3, 6], forme: 'petale', n: 8 },
+  1: { couleurs: ['#ffb3d1', '#ffffff', '#ffd9e8'], vy: [14, 34], vx: [8, 26], r: [3, 6], forme: 'petale', n: 10 },
+  2: { couleurs: ['#fff7a8', '#d8ff9c'], vy: [-12, 6], vx: [-9, 9], r: [2, 4], forme: 'lueur', n: 13 },
+  3: { couleurs: ['#ffffff'], vy: [0, 0], vx: [-3, 3], r: [4, 9], forme: 'reflet', n: 13 },
+  4: { couleurs: ['#ffffff'], vy: [28, 62], vx: [-12, 14], r: [2, 5], forme: 'rond', n: 26 },
+  5: { couleurs: ['#fff3b0', '#ffffff'], vy: [-10, -3], vx: [-4, 4], r: [4, 9], forme: 'reflet', n: 13 },
+  6: { couleurs: ['#ffd76a', '#ffb3f0', '#9fe4ff'], vy: [-14, -3], vx: [-8, 8], r: [2, 4.5], forme: 'lueur', n: 17 },
 };
 export function ambiance(fond, nom) {
   if (calme.matches || !fond) return () => {};

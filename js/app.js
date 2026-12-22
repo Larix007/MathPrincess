@@ -1,5 +1,5 @@
 import { el, fenetre, fermerFenetres, ICONES } from './core/dom.js';
-import { decor, dragon, etoile, iconeJeu, medaille, objet, precharger, princesse } from './core/illustrations.js';
+import { decor, dragon, etoile, iconeJeu, medaille, precharger, princesse } from './core/illustrations.js';
 import { ambiance } from './core/effets.js';
 import { reglages, sauver, toutEffacer } from './core/stockage.js';
 import { Progression } from './core/progression.js';
@@ -19,20 +19,18 @@ let nettoyer = null, tour = 0;
 // --- Accueil -----------------------------------------------------------------
 function accueil() {
   racine.replaceChildren(el('section.page.accueil', {},
-    el('div.fond', { html: decor('accueil') }),
+    el('div.fond', { html: decor(1, true) }),
     el('header.enseigne', {},
-      el('h1', { 'aria-label': 'Math Princesse' }, el('span', {}, 'Math '), el('span', {}, 'Princesse'), el('i', { html: objet('couronne') })),
+      el('h1', { 'aria-label': 'Math Princesse' }, el('span', {}, 'Math '), el('span', {}, 'Princesse')),
       el('div.troupe', { 'aria-hidden': 'true', html: princesse('salut', 'vivant') + dragon('salut', 'vivant') }),
       el('button.rond', { 'aria-label': 'Réglages', onclick: ouvrirReglages, html: ICONES.reglages })),
     el('nav.jeux', { 'aria-label': 'Choisis ton jeu' }, JEUX.map((jeu, i) => {
       const attributs = { 'data-jeu': jeu.id, style: `--i:${i}` };
       if (jeu.bientot) return el('div.jeu.bientot', attributs, el('span.vignette', { html: iconeJeu(jeu.id) }),
-        el('span', {}, el('b', {}, jeu.nom), el('small', {}, 'Bientôt')));
-      const p = new Progression(jeu), s = p.statistiques();
-      return el('button.jeu', { ...attributs, onclick: () => aller(`#/${jeu.id}`) }, el('span.vignette', { html: iconeJeu(jeu.id) }),
-        el('span', {}, el('b', {}, jeu.nom), s.niveaux
-          ? el('small.avance', { html: etoile(true) + `${s.etoiles} · niveau ${p.prochain()}` })
-          : el('small.avance.neuf', {}, `${jeu.nbNiveaux} niveaux`)));
+        el('b', {}, jeu.nom), el('small', {}, 'Bientôt'));
+      const s = new Progression(jeu).statistiques();
+      return el('button.jeu', { ...attributs, onclick: () => aller(`#/${jeu.id}`) }, el('span.vignette', { html: iconeJeu(jeu.id) }), el('b', {}, jeu.nom),
+        s.niveaux > 0 && el('small.avance', { html: `${etoile(true)}${s.etoiles}<span class="hors-ecran"> étoiles</span>` }));
     }))));
   nettoyer = ambiance(racine.querySelector('.fond'), 'accueil');
 }
@@ -42,7 +40,7 @@ function pageSucces(jeu, page = 0) {
   const p = new Progression(jeu), stats = p.statistiques(), tous = listeSucces(jeu), parPage = 12;
   const pages = Math.ceil(tous.length / parPage), gagnes = tous.filter(s => p.d.succes[s.id]).length;
   racine.replaceChildren(el('section.page.succes', {},
-    el('div.fond', { html: decor('accueil', true) }),
+    el('div.fond', { html: decor(1, true) }),
     el('header.barre', {},
       el('button.rond', { 'aria-label': 'Retour au chemin', onclick: () => aller(`#/${jeu.id}`), html: ICONES.retour }),
       el('h1', {}, 'Mes succès'), el('span.compteur', {}, `${gagnes} / ${tous.length}`)),

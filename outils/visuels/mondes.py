@@ -1,4 +1,4 @@
-"""Décors des six mondes et de l'accueil, en deux formats : -l (paysage) et -p (portrait).
+"""Décors des six mondes, en deux formats : -l (paysage) et -p (portrait).
 Usage : python mondes.py [monde-1-l monde-1-p ...]   ESSAI=0.4 pour un essai rapide.
 
 Le sol se courbe au loin, comme une petite planète. Les objets sont placés en coordonnées d'écran
@@ -380,20 +380,7 @@ def chateau(fmt):
     return ('#2a1c78', '#c66fd0'), 0
 
 
-def accueil(fmt):
-    P = fmt == 'p'
-    s = Scene(fmt, sol=('#93e052', '#6fd048'), plongee=33 if not P else 36); jour('#fff0d0', 3.5, .9)
-    p = s.sol_a(0, .335 if P else .42); chateau_obj(1.85 if P else 2.1, p - Vector((0, 0, .1)))
-    arc(10 if P else 15, 0, 1, .32 if P else .45, 19, -8)
-    S = [arbre(), arbre('#2fb06a', '#6fdc7c'), arbre('#ff8fb8', '#ffc0d8'), sapin()]
-    s.semer(S, 34 if P else 60, .5 if P else .42, (.85, 1.4), (.24 if P else .3, 1.12), 1.25, .12)
-    s.semer([buisson(), buisson(baies='#ff4f7d'), rocher()], 20, .4, (.7, 1.1), (.35, 1.05), 1.1, .12)
-    s.semer([mouton()], 5, .4, (.9, 1.1), (.42, 1), .95, .3)
-    tapis(s, [fleur('#ffffff'), fleur('#ff8fc4'), fleur('#ffd83d', '#ff9f3a'), fleur('#b58bff')], 110, (.36, 1.05)); tapis(s, [touffe()], 300, (.36, 1.05))
-    return ('#3fb4ff', '#d5f3ff'), 7
-
-
-MONDES = {'accueil': accueil, 'monde-1': pre, 'monde-2': foret, 'monde-3': lac, 'monde-4': montagne, 'monde-5': nuages, 'monde-6': chateau}
+MONDES = {'monde-1': pre, 'monde-2': foret, 'monde-3': lac, 'monde-4': montagne, 'monde-5': nuages, 'monde-6': chateau}
 
 
 def fond_de_ciel(nom, l, h, couleurs, nb):

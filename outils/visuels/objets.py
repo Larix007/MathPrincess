@@ -1,7 +1,7 @@
 """Icônes des jeux, récompenses et boutons du chemin. Usage : python objets.py [nom ...]"""
 import sys
 from atelier import *
-from personnages import couronne, visage, PEAU
+from personnages import visage, PEAU
 import personnages
 
 BLANC = '#fffaf2'
@@ -143,7 +143,7 @@ def coupe():
 
 
 def chateau_obj(k=1, p=(0, 0, 0), nuit=False, detail=True):
-    """Le château. Sert à l'icône, au décor de l'accueil et au dernier monde."""
+    """Le château. Sert à l'icône et au dernier monde."""
     g = groupe(p, (0, 0, 0), k)
     mur, mur2 = mat('#ffeccf' if not nuit else '#e6d3f2', .6, .15), mat('#ffd9a8' if not nuit else '#c9b1ea', .6, .15)
     toit, toit2 = mat('#ff5f7e' if not nuit else '#7c4dff', .3, .5), mat('#7b5cf0' if not nuit else '#ff5fa2', .3, .5)
@@ -193,7 +193,6 @@ O = {
     'objets/etoile': (etoile, 0, 2.45, 192, 192, .06), 'objets/etoile-vide': (etoile_vide, 0, 2.45, 192, 192, .06), 'objets/cadenas': (cadenas, -.02, 2.45, 128, 128, .06),
     'objets/chrono-or': (lambda: chrono('#ffbe2e', '#ff8f1f'), .15, 2.65, 160, 160, .05), 'objets/chrono-argent': (lambda: chrono('#cfd8ea', '#8fa3c4'), .15, 2.65, 160, 160, .05), 'objets/chrono-bronze': (lambda: chrono('#e2915a', '#a8562a'), .15, 2.65, 160, 160, .05),
     'objets/coupe': (coupe, 1.08, 2.85, 256, 256, .08), 'objets/chateau': (chateau_obj, 2.15, 5.3, 320, 320, .08),
-    'objets/couronne': (lambda: couronne(None, (0, 0, 0), 1), .22, 1.12, 256, 192, .12),
     **{f'objets/medaille-{i}': (lambda i=i: medaille(i), 0, 2.25, 224, 224, .03) for i in ('drapeau', 'etoile', 'chateau', 'chrono', 'ampoule', 'livre')},
 }
 
