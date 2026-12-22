@@ -26,8 +26,8 @@ export function bulle(contenu, duree = 1800) {
   setTimeout(() => b.remove(), duree);
 }
 
-/** Fenêtre modale. Échap et le bouton X la ferment, sauf si `obligatoire`. */
-export function fenetre(titre, contenu, { obligatoire = false, classe = '', alaFermeture } = {}) {
+/** Fenêtre modale. Échap et le bouton X la ferment, sauf si `obligatoire`. Le navigateur peut quand même la fermer (Échap ou Retour deux fois) : `siForcee` dit alors quoi faire. */
+export function fenetre(titre, contenu, { obligatoire = false, classe = '', alaFermeture, siForcee } = {}) {
   const d = el('dialog', { 'aria-label': titre });
   if (classe) d.classList.add(classe);
   d.append(el('div.fenetre', {},
@@ -36,13 +36,15 @@ export function fenetre(titre, contenu, { obligatoire = false, classe = '', alaF
     ...[contenu].flat()));
   d.addEventListener('cancel', e => { if (obligatoire) e.preventDefault(); });
   d.addEventListener('click', e => { if (e.target === d && !obligatoire) d.close(); });
-  d.addEventListener('close', () => { d.remove(); alaFermeture?.(); });
+  d.addEventListener('close', () => { d.remove(); alaFermeture?.(); if (obligatoire && d.returnValue !== 'jeu') siForcee?.(); });
   document.body.append(d);
+  // Un bouton touché au doigt ou à la souris ne reprend pas le focus ensuite : Entrée reste libre pour le jeu.
+  if (document.activeElement?.matches('button:not(:focus-visible)')) document.activeElement.blur();
   d.showModal();
   return d;
 }
 
-export const fermerFenetres = () => document.querySelectorAll('dialog').forEach(d => d.close());
+export const fermerFenetres = () => document.querySelectorAll('dialog').forEach(d => d.close('jeu'));
 
 export const formaterTemps = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 

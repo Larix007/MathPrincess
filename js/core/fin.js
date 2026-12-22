@@ -26,7 +26,7 @@ export function celebrer({ n, resultat, bilan, astuce, details, aller, jeu, rejo
     el('div.duo', {},
       el('button.doux', { onclick: () => { fermerFenetres(); rejouer(); } }, 'Rejouer'),
       suite && el('button.doux', { onclick: () => partir(`#/${jeu.id}`) }, 'Chemin')),
-  ], { obligatoire: true, classe: 'fete' });
+  ], { obligatoire: true, classe: 'fete', siForcee: () => aller(`#/${jeu.id}`, true) });
   for (let i = 1; i <= etoiles; i++) setTimeout(() => d.isConnected && jouer('etoile'), 350 + i * 220);
   if (bilan.succes.length) setTimeout(() => d.isConnected && jouer('succes'), 1300);
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {

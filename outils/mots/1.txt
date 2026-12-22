@@ -11,7 +11,7 @@ souris;Petit animal qui aime le fromage.;🐭
 singe;Il grimpe aux arbres et mange des bananes.;🐵
 ours;Gros animal qui dort tout l'hiver.;🐻
 loup;Dans l'histoire, il veut manger les trois petits cochons.;🐺
-âne;Il ressemble au cheval et fait hi-han.;🫏
+âne;Il ressemble au cheval et fait hi-han.
 oiseau;Il a des plumes et il vole.;🐦
 canard;Il nage sur l'étang et fait coin-coin.;🦆
 poisson;Il vit dans l'eau et il a des nageoires.;🐟
@@ -81,7 +81,7 @@ vert;La couleur de l'herbe.;🟩
 jaune;La couleur du citron.;🟨
 noir;La couleur de la nuit.;⬛
 blanc;La couleur de la neige.;⬜
-rose;La couleur du cochon.;🩷
+rose;La couleur du cochon.;🌸
 gris;La couleur de l'éléphant.
 brun;La couleur du chocolat.;🟫
 un;Le premier nombre quand tu comptes.;1️⃣
@@ -109,7 +109,7 @@ jeu;Une activité pour s'amuser.;🎲
 fête;On y mange du gâteau et on ouvre des cadeaux.;🎉
 cadeau;Une surprise dans une boîte avec un ruban.;🎁
 samedi;Le jour qui vient après vendredi.
-roue;Un vélo en a deux.;🛞
+roue;Un vélo en a deux.
 sol;Tu marches dessus.
 mur;La maison en a quatre, sous le toit.;🧱
 bol;On y verse les céréales le matin.;🥣

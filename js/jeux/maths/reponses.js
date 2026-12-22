@@ -8,7 +8,7 @@
 // ctx : { juste(), faute(), change(), trou }
 import { el, bulle, ICONES } from '../../core/dom.js';
 import { jouer } from '../../core/sons.js';
-import { nb, riche, parole, somme } from './outils.js';
+import { nb, dec, riche, parole, somme } from './outils.js';
 import { dessiner, droiteSvg, planSvg, horlogeSvg, partsFraction, piece } from './dessins.js';
 import { juger, bonneReponse } from './questions.js';
 
@@ -45,7 +45,7 @@ function pave(q, ctx) {
     zone,
     lire: () => (/\d/.test(saisie) ? saisie : null),
     rate() { saisie = ''; if (ctx.trou) secouer(ctx.trou); peindre(); },
-    montrer() { saisie = nb(q.reponse); peindre(); },
+    montrer() { saisie = q.expr?.includes('$') && q.virgule ? dec(q.reponse, 2) : nb(q.reponse); peindre(); },
     touche(e) {
       const c = e.key === '.' ? ',' : e.key === '-' ? '−' : e.key;
       if (/^\d$/.test(c) || (c === ',' && q.virgule) || (c === '−' && q.negatif)) taper(c);

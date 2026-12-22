@@ -53,8 +53,8 @@ abeille;Elle fabrique le miel.;🐝
 fourmi;Petit insecte très travailleur.;🐜
 mouche;Insecte qui fait bzzz autour des aliments.;🪰
 papillon;Avant d'avoir des ailes, il était une chenille.;🦋
-aile;L'oiseau en a deux pour voler.;🪽
-nid;L'oiseau y dépose ses œufs.;🪹
+aile;L'oiseau en a deux pour voler.
+nid;L'oiseau y dépose ses œufs.
 patte;Le chien te la donne pour dire bonjour.;🐾
 queue;Le chien la remue quand il est content.
 carotte;Légume orange que le lapin adore.;🥕
@@ -96,7 +96,7 @@ ligne;Un trait long et droit.
 rue;Regarde des deux côtés avant de la traverser!
 ville;Montréal ou Québec, par exemple.;🏙️
 village;Il est plus petit qu'une ville.
-parc;On y trouve des balançoires et des glissades.;🛝
+parc;On y trouve des balançoires et des glissades.
 camion;Gros véhicule qui transporte des choses.;🚚
 autobus;Il est jaune et t'amène à l'école.;🚌
 route;Les autos roulent dessus.;🛣️

@@ -31,3 +31,21 @@ test('chaque succès se débloque une seule fois, et tous sont possibles', () =>
   assert.equal(new Set(vus).size, vus.length);
   assert.equal(vus.length + 2, listeSucces(jeu('c')).length);
 });
+
+test('une sauvegarde incomplète ou abîmée n’empêche pas de jouer', async () => {
+  let k = 0;
+  for (const lu of ['{abîmé', 'null', '{}', '{"jeux":null}', '{"jeux":{"d":null}}', '{"jeux":{"d":{"niveaux":{"1":{"etoiles":3}}}}}']) {
+    globalThis.localStorage = { getItem: () => lu, setItem() {} };
+    const { donneesJeu, reglages } = await import(`../js/core/stockage.js?${k++}`);
+    assert.equal(reglages.sons, true, lu);
+    assert.deepEqual(Object.keys(donneesJeu('d')).sort(), ['enCours', 'niveaux', 'stats', 'succes'], lu);
+  }
+  delete globalThis.localStorage;
+});
+
+test('les images des indices s’affichent sur les appareils d’avant 2022', async () => {
+  for (const jeu of ['mots-croises', 'mots-anglais']) {
+    const { MOTS } = await import(`../js/jeux/${jeu}/donnees.js`);
+    for (const [mot, , , image] of Object.values(MOTS)) assert.doesNotMatch(image ?? '', /[\u{1F6DC}-\u{1F6DF}\u{1FA75}-\u{1FA77}\u{1FA7B}-\u{1FA7F}\u{1FAA9}-\u{1FAAF}\u{1FAB7}-\u{1FABF}\u{1FAC3}-\u{1FACF}\u{1FAD7}-\u{1FAFF}]/u, mot);
+  }
+});

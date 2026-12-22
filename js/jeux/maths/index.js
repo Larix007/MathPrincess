@@ -74,6 +74,7 @@ export function ouvrir(racine, ctx, n) {
     zone.replaceChildren(...[reponse.zone].filter(Boolean));
     cote.classList.toggle('grande', !!reponse.grande);
     cote.classList.remove('solution');
+    page.classList.toggle('paires-en-jeu', q.type === 'paires');
     indice.disabled = false;
     valider.disabled = true;
     actions.replaceChildren(...[indice, brouillon, reponse.lire && valider].filter(Boolean));
