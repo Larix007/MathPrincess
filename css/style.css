@@ -46,16 +46,19 @@ h1,h2{font-family:var(--titre);font-weight:600;line-height:1.1;text-wrap:balance
 /* Accueil */
 .accueil{justify-content:space-between}
 .accueil h1{font-size:clamp(32px,8vw,56px);padding-left:4px}
-.jeux{display:grid;gap:12px;width:min(100%,820px);margin:0 auto;padding-bottom:10px}
-.jeu{display:flex;align-items:center;gap:16px;text-align:left;background:var(--papier);border:4px solid var(--encre);border-radius:26px;padding:14px 18px;box-shadow:0 5px 0 var(--encre)}
-.vignette{flex:none;width:96px}
-.jeu>span:last-child{display:grid;gap:2px}
-.jeu b{font:600 25px/1.1 var(--titre)}
-.jeu small{font-size:17px}
+.jeux{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,190px);align-content:center;gap:11px;width:min(100%,640px);margin:0 auto;padding:10px 0 8px}
+.jeu{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;background:var(--papier);border:3px solid var(--encre);border-radius:22px;padding:7px 8px;box-shadow:0 4px 0 var(--encre)}
+.vignette{flex:0 1 72px;min-height:0;width:100%}
+.vignette svg{width:100%;height:100%}
+.jeu>span:last-child{flex:none;display:grid;gap:2px}
+.jeu b{font:600 19px/1.05 var(--titre);text-wrap:balance}
+.jeu small{font-size:15px;line-height:1.2;justify-content:center}
 .bientot{background:#e9e2d0;box-shadow:none;border-style:dashed}
 .bientot .vignette{opacity:.55}
-@media(min-width:640px){.jeux{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));width:min(100%,1120px)}}
-@media(max-height:480px){.jeu{padding:8px 14px}.vignette{width:72px}.accueil h1{font-size:30px}}
+.jeu .compteur svg{width:19px}
+@media(min-width:560px) and (orientation:landscape){.jeux{grid-template-columns:repeat(4,1fr);width:min(100%,1120px)}}
+@media(min-width:700px) and (min-height:600px){.jeux{gap:18px;grid-auto-rows:minmax(0,220px)}.vignette{flex-basis:96px}.jeu b{font-size:24px}.jeu small{font-size:17px}}
+@media(max-height:480px){.accueil h1{font-size:28px}}
 
 /* Chemin */
 .etapes{flex:1;touch-action:pan-y}
@@ -203,12 +206,10 @@ dialog.indices{width:min(100%,760px)}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 
 /* Très petit téléphone */
-@media(max-width:350px){.jeu{gap:12px;padding:12px}.vignette{width:78px}.jeu b{font-size:22px}.duo .doux{padding-inline:4px;font-size:16px}}
+@media(max-width:350px){.jeu{gap:3px;padding:5px}.jeu b{font-size:16.5px}.jeu small{font-size:14px}.duo .doux{padding-inline:4px;font-size:16px}}
 /* Téléphone couché : tout se range en largeur */
 @media(max-height:480px) and (orientation:landscape){
-  .jeux{grid-template-columns:repeat(3,1fr);gap:10px}
-  .jeu{flex-direction:column;justify-content:center;gap:6px;padding:10px;text-align:center}
-  .jeu b{font-size:20px}.jeu small{font-size:15px;justify-content:center}
+  .jeux{gap:8px;padding:6px 0 5px}.jeu{gap:2px;padding:4px 6px}.jeu b{font-size:16px}.jeu small{font-size:13.5px}
   .petite .fenetre,.fete .fenetre{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;padding:4px 16px 12px}
   .fenetre>header{min-height:38px}.fete .fenetre>header{min-height:30px}
   .petite .fenetre>*,.fete .fenetre>*{grid-column:1/-1}
@@ -229,3 +230,5 @@ dialog.indices{width:min(100%,760px)}
   .indice{gap:3px;padding:2px 4px;min-height:52px}.indice .rond{width:32px;height:32px}.indice .rond svg{width:18px}.definition .image{display:none}.definition{font-size:14px}
   .clavier{gap:4px}.rangee{gap:3px}.touche{font-size:18px}.clavier .touche{height:30px}.partie:not(.maths) .outils{gap:4px}.partie:not(.maths) .outil{height:32px;font-size:12.5px;gap:3px}.partie:not(.maths) .outil svg{width:15px}
 }
+/* Petit téléphone debout : l'écran de réussite tient avec plusieurs succès d'un coup */
+@media(max-height:600px) and (orientation:portrait){.fete .fenetre{gap:6px;padding:8px 14px 12px}.fete .fenetre>header{min-height:36px}.fete .trio svg{width:54px}.fete .trio svg:nth-child(2){width:66px}.fete .gagnes{gap:2px;padding:4px 10px;line-height:1.2}.fete .gagnes svg{width:32px}.fete .gros{min-height:50px}}

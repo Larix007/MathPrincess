@@ -1,11 +1,15 @@
 // Succès à débloquer. La même liste sert à tous les jeux : seuls les noms des mondes et des éléments changent.
 
 export function listeSucces(jeu) {
-  const niveaux = [[1, 'Premier pas'], [5, 'En route'], [10, 'Bon départ'], [25, 'Explorateur'], [50, 'À mi-chemin'], [75, 'Presque au sommet'], [100, 'Légende du royaume']];
-  const etoiles = [[10, 'Petite constellation'], [50, 'Ciel étoilé'], [150, 'Pluie d’étoiles'], [300, 'Galaxie parfaite']];
-  const or = [[1, 'Éclair'], [10, 'Fusée'], [50, 'Vitesse lumière']];
+  const paliers = jeu.nbNiveaux >= 100
+    ? { niveaux: [1, 5, 10, 25, 50, 75, 100], etoiles: [10, 50, 150, 300], or: [1, 10, 50], elements: [100, 500] }
+    : { niveaux: [1, 3, 5, 10, 15, 20, 30], etoiles: [10, 30, 60, 90], or: [1, 5, 15], elements: [50, 150] };
+  const nommer = (liste, noms) => liste.map((but, i) => [but, noms[i]]);
+  const niveaux = nommer(paliers.niveaux, ['Premier pas', 'En route', 'Bon départ', 'Explorateur', 'À mi-chemin', 'Presque au sommet', 'Légende du royaume']);
+  const etoiles = nommer(paliers.etoiles, ['Petite constellation', 'Ciel étoilé', 'Pluie d’étoiles', 'Galaxie parfaite']);
+  const or = nommer(paliers.or, ['Éclair', 'Fusée', 'Vitesse lumière']);
   const series = [[3, 'Sans filet'], [10, 'Grand cerveau']];
-  const elements = [[100, 'Collectionneur'], [500, 'Encyclopédie']];
+  const elements = nommer(paliers.elements, ['Collectionneur', 'Encyclopédie']);
   const faire = (type, liste, icone, texte, valeur) => liste.map(([but, nom]) => ({
     id: `${type}-${but}`, nom, icone, chiffre: but, but, description: texte(but), valeur,
   }));

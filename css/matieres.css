@@ -1,0 +1,34 @@
+/* Science, histoire et autres matières : les réponses sont des mots et des phrases, plus longs que les nombres des maths */
+.matieres .option{font-size:20px;overflow-wrap:break-word;hyphens:auto}
+.matieres .longues .option{font-size:18px}
+.matieres .moyennes .option{font-size:17px;line-height:1.15}
+.matieres .options.trier{grid-template-columns:1fr 1fr}
+.matieres .options.trier.longues .option,.matieres .paires.longues .option{font-size:16px;line-height:1.12}
+.matieres .paires{gap:12px}
+.matieres .paires .option{padding:2px 6px}
+@media(min-width:700px){
+  .matieres .option{font-size:24px}
+  .matieres .longues .option,.matieres .moyennes .option{font-size:20px}
+  .matieres .options.trier.longues .option,.matieres .paires.longues .option{font-size:19px}
+}
+@media(max-height:620px),(max-width:350px){
+  .matieres .option{font-size:17px;min-height:44px}
+  .matieres .longues .option,.matieres .moyennes .option{font-size:15.5px;min-height:40px}
+  .matieres .options.trier.longues .option,.matieres .paires.longues .option{font-size:14px;line-height:1.08}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .matieres .option{font-size:16px;min-height:38px}
+  .matieres .longues .option,.matieres .moyennes .option,.matieres .options.trier.longues .option,.matieres .paires.longues .option{font-size:14px;line-height:1.05}
+}
+@media(max-height:340px) and (orientation:landscape){
+  .matieres .paires>div{gap:2px}.matieres .paires .option{padding:0 4px;font-size:13px!important;line-height:1;min-height:0!important}
+}
+@media(max-height:480px) and (orientation:landscape){.matieres .paires .option{min-height:0}}
+/* Sans image, la question prend la place */
+@media(min-height:481px){
+  .matieres .sans-image .consigne{flex-direction:column;gap:16px;font-size:clamp(20px,3.7dvh,32px)}
+  .matieres .option{min-height:clamp(44px,8dvh,84px)}
+  .matieres .longues .option{min-height:clamp(40px,7dvh,72px)}
+  .matieres.paires-en-jeu .sans-image .consigne{flex-direction:row;gap:10px;font-size:20px}
+  .matieres .paires .option{min-height:0}
+}

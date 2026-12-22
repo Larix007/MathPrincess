@@ -12,6 +12,8 @@ import { nb, dec, riche, parole, somme } from './outils.js';
 import { dessiner, droiteSvg, planSvg, horlogeSvg, partsFraction, piece } from './dessins.js';
 import { juger, bonneReponse } from './questions.js';
 
+/** Taille des cartes selon le texte le plus long : `.moyennes`, `.longues` (voir css/matieres.css). */
+const ampleur = (l, moyen, long) => { const m = Math.max(...l.map(t => t.length)); return m > long ? '.longues' : m > moyen ? '.moyennes' : ''; };
 const texte = t => el('span', { html: riche(t) });
 const svg = (l, h, dedans, attributs = '') => `<svg viewBox="0 0 ${l} ${h}" style="--l:${l};--h:${h}" stroke="#4a2f22" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none" ${attributs}>${dedans}</svg>`;
 /** Position du doigt dans les unités du dessin. */
@@ -92,7 +94,7 @@ function droite(q, ctx) {
     image,
     zone: el('div.fleches', {},
       el('button.rond', { 'aria-label': 'Un pas à gauche', onclick: () => pas(-1), html: ICONES.retour }),
-      el('span', {}, 'Touche la droite ou les flèches.'),
+      el('span', {}, q.format ? 'Touche la ligne du temps.' : 'Touche la droite ou les flèches.'),
       el('button.rond', { 'aria-label': 'Un pas à droite', onclick: () => pas(1), html: ICONES.suivant })),
     lire: () => (k === null ? null : Math.abs(q.min + k * q.pas - q.valeur) < q.pas / 1000 ? q.valeur : valeur()),
     rate: () => secouer(image),
@@ -110,7 +112,7 @@ function ordre(q, ctx) {
     if (k === q.ordre.length) ctx.juste(); else jouer('touche');
   } }, texte(t)));
   return {
-    zone: el('div.options', { style: `--n:${boutons.length}` }, boutons),
+    zone: el(`div.options${ampleur(q.cartes, 11, 18)}`, { style: `--n:${boutons.length}` }, boutons),
     montrer() { while (k < q.ordre.length) poser(q.ordre[k]); },
   };
 }
@@ -136,7 +138,7 @@ function paires(q, ctx) {
   const faire = (liste, cote) => liste.map((t, i) => el('button.option', { 'aria-label': parole(t), onclick: () => toucher(cote, i) }, texte(t)));
   const gauche = faire(q.gauche, 0), droite_ = faire(q.droite, 1);
   return {
-    zone: el('div.paires', {}, el('div', {}, gauche), el('div', {}, droite_)),
+    zone: el(`div.paires${ampleur([...q.gauche, ...q.droite], 11, 20)}`, {}, el('div', {}, gauche), el('div', {}, droite_)),
     grande: true,
     montrer() { q.liens.forEach((d, g) => { if (!gauche[g].disabled) lier(g, d); }); },
   };
@@ -179,7 +181,7 @@ function trier(q, ctx) {
   const peindre = () => { boutons.forEach((b, i) => { b.classList.toggle('choisie', pris[i]); b.setAttribute('aria-pressed', pris[i]); }); ctx.change(); };
   const boutons = q.cartes.map((t, i) => el('button.option', { 'aria-label': parole(t), onclick: () => { pris[i] = !pris[i]; jouer('touche'); peindre(); } }, texte(t)));
   return {
-    zone: el('div.options.trier', { style: '--n:3' }, boutons),
+    zone: el(`div.options.trier${ampleur(q.cartes, 9, 26)}`, { style: '--n:3' }, boutons),
     lire: () => (pris.some(Boolean) ? pris : null),
     rate() { q.bons.forEach((bon, i) => { if (pris[i] && !bon) { pris[i] = false; secouer(boutons[i]); } }); peindre(); },
     montrer() { q.bons.forEach((bon, i) => { pris[i] = false; boutons[i].classList.toggle('bonne', bon); }); peindre(); },

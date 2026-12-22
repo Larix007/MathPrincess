@@ -5,12 +5,14 @@ Des jeux pour apprendre en s'amusant, de la 1re à la 6e année du primaire au Q
 - **Mots croisés** : 100 niveaux en français, six mondes, un par année du primaire.
 - **Mots croisés en anglais** : 100 niveaux pour apprendre l'anglais. Les indices et l'interface sont en français, les mots à écrire sont en anglais (orthographe canadienne : *neighbour*, *grey*). Les nouveaux mots de chaque niveau sont présentés avec leur traduction et leur prononciation avant de jouer.
 - **Mathématiques** : 100 niveaux, de compter jusqu'à 5 aux problèmes à étapes de 6e année. Une notion par niveau, avec une courte leçon et des retours sur les niveaux d'avant.
+- **Science et technologie** et **Histoire et géographie** : 100 niveaux chacun (10 en 1re et en 2e année, 20 par année ensuite, avec un défi tous les dix niveaux).
+- **Culture et citoyenneté**, **Arts**, **Sport et santé** : 30 niveaux chacun, cinq par année.
 
 ## Essayer et tester
 
 ```sh
 npm run serve     # http://localhost:8080
-npm test          # vérifie les 200 grilles, les 100 niveaux de maths, les moteurs et la progression (Node 22, aucune dépendance)
+npm test          # vérifie les 200 grilles, les 390 niveaux de questions, les moteurs et la progression (Node 22, aucune dépendance)
 npm run grilles   # régénère les grilles après un changement dans outils/mots/ (environ une minute)
 npm run grilles:anglais   # la même chose pour outils/mots-anglais/
 ```
@@ -26,7 +28,9 @@ Régénérer les grilles change le contenu des niveaux déjà joués.
 | `js/jeux/mots-croises/` | `moteur.js` (règles, sans page web), `ecran.js` (écran, commun au français et à l'anglais), `donnees.js` (généré) |
 | `js/jeux/mots-anglais/` | Les mots croisés en anglais : `donnees.js` (généré) et le réglage de l'écran commun |
 | `js/jeux/maths/annees/` | Les niveaux de maths, un fichier par année : titre, leçon et fabriques de questions |
-| `js/jeux/maths/` | `questions.js` (sortes de questions et correction), `dessins.js` (images), `moteur.js` (règles), `reponses.js` et `index.js` (écran) |
+| `js/jeux/maths/` | `questions.js` (sortes de questions et correction), `dessins.js` (images), `reponses.js` (façons de répondre), `moteur.js` (choix des questions) |
+| `js/jeux/questions/` | L'écran et les règles d'une partie de questions, communs aux maths et aux autres matières |
+| `js/jeux/matieres/` | Un dossier par matière. Les niveaux sont du texte ; `lire.js` explique le format et le transforme en questions |
 | `outils/mots/` | Les mots et leurs indices, un fichier par année : `mot;indice;image` |
 | `outils/mots-anglais/` | Les mots anglais : `mot;traduction;indice;image` |
 
@@ -36,6 +40,12 @@ Un niveau est un objet `{ titre, lecon, exemple, t, jeux }`. `t` est le temps vi
 
 Les notions suivent la *Progression des apprentissages* du ministère, qui les donne par cycle. La répartition entre les deux années d'un cycle est un choix de ce projet.
 
+## Changer un niveau d'une autre matière
+
+Chaque niveau est un petit bloc de texte : un titre, une image, une leçon, puis cinq lignes de questions. Le format est en tête de `js/jeux/matieres/lire.js`. `npm test` vérifie les longueurs, les doublons et les images trop récentes ; il ne peut pas vérifier les faits.
+
+Les notions viennent de la *Progression des apprentissages* du ministère (science et technologie ; géographie, histoire et éducation à la citoyenneté ; culture et citoyenneté québécoise), lue par cycle pour les deux premières. Celles d'arts et d'éducation physique, et la répartition par année, sont des choix de ce projet. L'éducation à la sexualité, prévue en culture et citoyenneté québécoise, n'est pas abordée.
+
 ## Ajouter un jeu
 
 1. Dans `registre.js`, donner `id`, `nom`, `elements` (« mots », « calculs »), `nbNiveaux`, `mondes` et `charger`.
@@ -44,10 +54,10 @@ Les notions suivent la *Progression des apprentissages* du ministère, qui les d
    - `ouvrir(racine, ctx, n)` affiche le niveau et retourne une fonction de nettoyage.
 3. À la réussite, appeler `ctx.progression.terminer(n, { etoiles, badge, secondes, elements })`, puis `celebrer(...)` de `js/core/fin.js`.
 
-Le chemin, les étoiles, les badges de temps et les 24 succès fonctionnent alors sans autre code.
+Le chemin, les étoiles, les badges de temps et les succès fonctionnent alors sans autre code.
 
 ## Règles d'interface
 
-Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. En maths, une erreur compte comme une aide : l'enfant reçoit l'indice, puis la réponse expliquée, et une question semblable revient plus tard. Le temps est un bonus et peut être caché.
+Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. Dans les jeux de questions, une erreur compte comme une aide : l'enfant reçoit l'indice, puis la réponse expliquée, et une question semblable revient plus tard. Le temps est un bonus et peut être caché.
 
 Polices : Andika et Fredoka, sous licence SIL Open Font (voir `fonts/`).
