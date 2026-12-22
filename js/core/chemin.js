@@ -1,6 +1,7 @@
 // Le chemin de progression, commun à tous les jeux. Un monde = un écran, sans défilement.
 import { el, fenetre, fermerFenetres, formaterTemps, ICONES } from './dom.js';
-import { decor, etoilesSvg, badgeSvg } from './illustrations.js';
+import { decor, etoile, etoiles, badge, objet, princesse } from './illustrations.js';
+import { ambiance } from './effets.js';
 
 const NOMS_BADGES = { or: 'or', argent: 'argent', bronze: 'bronze' };
 export const nomBadge = b => NOMS_BADGES[b];
@@ -55,8 +56,8 @@ export function afficherChemin(racine, ctx, monde) {
     el('header.barre', {},
       el('button.rond', { 'aria-label': 'Accueil', onclick: () => aller('#/'), html: ICONES.retour }),
       el('h1', {}, jeu.nom),
-      el('span.compteur', { 'aria-label': `${progression.statistiques().etoiles} étoiles`, html: etoilesSvg(3).slice(0, etoilesSvg(3).indexOf('</svg>') + 6) + progression.statistiques().etoiles }),
-      el('button.rond', { 'aria-label': 'Succès', onclick: () => aller(`#/${jeu.id}/succes`), html: ICONES.coupe })),
+      el('span.compteur', { 'aria-label': `${progression.statistiques().etoiles} étoiles`, html: etoile(true) + progression.statistiques().etoiles }),
+      el('button.rond', { 'aria-label': 'Succès', onclick: () => aller(`#/${jeu.id}/succes`), html: objet('coupe') })),
     zone,
     el('nav.mondes', { 'aria-label': 'Mondes' },
       el('button.rond', { 'aria-label': 'Monde précédent', disabled: premier, onclick: () => changer(-1), html: ICONES.retour }),
@@ -78,9 +79,8 @@ export function afficherChemin(racine, ctx, monde) {
     const etat = fait ? `réussi, ${fait.etoiles} étoile${fait.etoiles > 1 ? 's' : ''}` : ouvert ? 'à jouer' : 'verrouillé';
     return el(`button.etape${fait ? '.faite' : ''}${n === prochain ? '.active' : ''}`,
       { 'aria-label': `Niveau ${n}, ${etat}`, disabled: !ouvert, onclick: () => presenter(n) },
-      ouvert ? el('span.numero', {}, String(n)) : el('span.numero', { html: ICONES.cadenas }),
-      fait && el('span.etoiles', { html: etoilesSvg(fait.etoiles) }),
-      fait?.badge && el('span.badge', { html: badgeSvg(fait.badge) }));
+      ouvert ? el('span.numero', {}, String(n)) : el('span.numero', { html: objet('cadenas') }),
+      fait && el('span.etoiles', { html: etoiles(fait.etoiles) }));
   });
 
   const placer = () => {
@@ -88,10 +88,17 @@ export function afficherChemin(racine, ctx, monde) {
     if (!l || !h) return;
     const points = serpentin(total, l, h);
     const faits = etapes.filter(e => !e.disabled).length;
+    const ecart = points.length > 1 ? Math.min(...points.slice(1).map((p, i) => Math.max(Math.abs(p[1] - points[i][1]), Math.abs(p[0] - points[i][0])))) : 150;
     zone.replaceChildren(
-      el('div.route', { html: `<svg width="${l}" height="${h}" aria-hidden="true"><path class="bord" d="${courbe(points)}"/><path class="sable" d="${courbe(points)}"/>${faits > 1 && progression.niveau(monde.debut) ? `<path class="parcouru" d="${courbe(points.slice(0, faits))}"/>` : ''}</svg>` }),
+      el('div.route', { html: `<svg width="${l}" height="${h}" aria-hidden="true"><path class="sable" d="${courbe(points)}"/>${faits > 1 && progression.niveau(monde.debut) ? `<path class="parcouru" d="${courbe(points.slice(0, faits))}"/>` : ''}</svg>` }),
       ...etapes);
     etapes.forEach((e, i) => { e.style.left = `${points[i][0]}px`; e.style.top = `${points[i][1]}px`; });
+    // La princesse se tient sur le prochain niveau, s'il y a la place.
+    const ici = points[prochain - monde.debut];
+    if (ici && ecart >= 62) {
+      const taille = Math.min(92, Math.max(50, ecart * 0.72));
+      zone.append(el('span.heroine', { style: `left:${ici[0]}px;top:${Math.max(taille + 2, ici[1] - 24)}px;height:${taille}px`, html: princesse(), 'aria-hidden': 'true' }));
+    }
   };
   const suivi = new ResizeObserver(placer);
   suivi.observe(zone);
@@ -100,14 +107,15 @@ export function afficherChemin(racine, ctx, monde) {
     const fait = progression.niveau(n), { titre, resume, temps } = module.apercu(n);
     fenetre(`Niveau ${n}`, [
       titre && el('p.sujet', {}, titre),
-      el('div.trio', { html: etoilesSvg(fait?.etoiles ?? 0) }),
+      el('div.trio', { html: etoiles(fait?.etoiles ?? 0) }),
       el('p.resume', {}, resume),
       el('ul.temps', { 'aria-label': 'Badges de temps' }, ['bronze', 'argent', 'or'].map(b =>
-        el('li', { class: fait?.badge === b ? 'gagne' : '' }, el('span', { html: badgeSvg(b) }), formaterTemps(temps[b])))),
+        el('li', { class: fait?.badge === b ? 'gagne' : '' }, el('span', { html: badge(b) }), formaterTemps(temps[b])))),
       fait && el('p.discret', {}, `Ton meilleur temps : ${formaterTemps(fait.secondes)}`),
       el('button.gros', { autofocus: true, onclick: () => { fermerFenetres(); aller(`#/${jeu.id}/${n}`); } },
         progression.partie(n) ? 'Continuer' : fait ? 'Rejouer' : 'Jouer'),
     ], { classe: 'petite' });
   }
-  return () => suivi.disconnect();
+  const arreter = ambiance(page.querySelector('.fond'), monde.numero);
+  return () => { suivi.disconnect(); arreter(); };
 }

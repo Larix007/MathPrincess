@@ -1,5 +1,7 @@
 // L'écran du mot croisé, commun aux versions française et anglaise : grille, indices, clavier physique et clavier virtuel.
 import { el, fenetre, fermerFenetres, bulle, annoncer, formaterTemps, ICONES } from '../../core/dom.js';
+import { decor } from '../../core/illustrations.js';
+import { eclats } from '../../core/effets.js';
 import { celebrer } from '../../core/fin.js';
 import { jouer, lireTexte, taire, peutLire, voixDisponible } from '../../core/sons.js';
 import { reglages } from '../../core/stockage.js';
@@ -55,6 +57,7 @@ function ouvrir({ MOTS, GRILLES, anglais }, racine, ctx, n) {
     el('button.outil', { onclick: montrerListe }, el('i', { html: ICONES.liste }), 'Indices'));
   const liste = construireListe();
   const page = el('section.page.partie', { 'data-monde': monde.numero },
+    el('div.fond', { html: decor(monde.numero, true) }),
     el('header.barre', {},
       el('button.rond', { 'aria-label': 'Retour au chemin', onclick: () => aller(`#/${jeu.id}/monde/${monde.numero}`), html: ICONES.retour }),
       el('h1', {}, `${anglais ? 'Anglais' : 'Niveau'} ${n}`), chrono,
@@ -124,6 +127,7 @@ function ouvrir({ MOTS, GRILLES, anglais }, racine, ctx, n) {
 
   function apres(nouveaux = []) {
     for (const m of nouveaux) {
+      eclats(...m.cases.map(i => cases[i]));
       m.cases.forEach((i, k) => {
         cases[i].style.setProperty('--delai', `${k * 45}ms`);
         cases[i].classList.remove('saute');
@@ -249,7 +253,7 @@ function ouvrir({ MOTS, GRILLES, anglais }, racine, ctx, n) {
   }
   function dimensionner() {
     const { width, height } = zoneGrille.getBoundingClientRect();
-    const cote = Math.floor(Math.min((width - 8) / plan.colonnes, (height - 8) / plan.lignes, 76));
+    const cote = Math.floor(Math.min((width - 16) / plan.colonnes - 2, (height - 21) / plan.lignes - 2, 76));
     grille.style.setProperty('--case', `${cote}px`);
     page.classList.add('avec-liste'); // on lui laisse la place avant de mesurer
     liste.hidden = !(liste.parentElement.clientHeight > 90 && ajusterTexte(liste));

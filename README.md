@@ -31,6 +31,8 @@ Régénérer les grilles change le contenu des niveaux déjà joués.
 | `js/jeux/maths/` | `questions.js` (sortes de questions et correction), `dessins.js` (images), `reponses.js` (façons de répondre), `moteur.js` (choix des questions) |
 | `js/jeux/questions/` | L'écran et les règles d'une partie de questions, communs aux maths et aux autres matières |
 | `js/jeux/matieres/` | Un dossier par matière. Les niveaux sont du texte ; `lire.js` explique le format et le transforme en questions |
+| `js/core/illustrations.js`, `js/core/effets.js` | Les images et les particules (confettis, pétales, neige, lucioles) |
+| `img/`, `outils/visuels/` | Les images 3D et les scripts Blender qui les fabriquent |
 | `outils/mots/` | Les mots et leurs indices, un fichier par année : `mot;indice;image` |
 | `outils/mots-anglais/` | Les mots anglais : `mot;traduction;indice;image` |
 
@@ -48,7 +50,7 @@ Les notions viennent de la *Progression des apprentissages* du ministère (scien
 
 ## Ajouter un jeu
 
-1. Dans `registre.js`, donner `id`, `nom`, `elements` (« mots », « calculs »), `nbNiveaux`, `mondes` et `charger`.
+1. Ajouter l'icône du jeu et ses couleurs (voir `outils/visuels/README.md`). Dans `registre.js`, donner `id`, `nom`, `elements` (« mots », « calculs »), `nbNiveaux`, `mondes` et `charger`.
 2. Le module chargé exporte deux fonctions :
    - `apercu(n)` retourne `{ titre, resume, temps: { or, argent, bronze } }` ;
    - `ouvrir(racine, ctx, n)` affiche le niveau et retourne une fonction de nettoyage.
@@ -59,5 +61,7 @@ Le chemin, les étoiles, les badges de temps et les succès fonctionnent alors s
 ## Règles d'interface
 
 Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. Dans les jeux de questions, une erreur compte comme une aide : l'enfant reçoit l'indice, puis la réponse expliquée, et une question semblable revient plus tard. Le temps est un bonus et peut être caché.
+
+Si l'appareil demande moins d'animations, rien ne bouge. Les couleurs des boutons sont en tête de `css/style.css`.
 
 Polices : Andika et Fredoka, sous licence SIL Open Font (voir `fonts/`).
