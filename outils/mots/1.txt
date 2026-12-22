@@ -1,0 +1,120 @@
+# 1re année : mot ; indice ; image (facultative)
+ami;Quelqu'un avec qui tu aimes jouer.;🧑‍🤝‍🧑
+chat;Il ronronne et il fait miaou.;🐱
+chien;Il jappe et il remue la queue.;🐶
+lapin;Il a de longues oreilles et aime les carottes.;🐰
+poule;Elle pond des œufs.;🐔
+vache;Elle donne du lait.;🐮
+cochon;Il est rose et il aime la boue.;🐷
+mouton;Sa laine est toute frisée.;🐑
+souris;Petit animal qui aime le fromage.;🐭
+singe;Il grimpe aux arbres et mange des bananes.;🐵
+ours;Gros animal qui dort tout l'hiver.;🐻
+loup;Dans l'histoire, il veut manger les trois petits cochons.;🐺
+âne;Il ressemble au cheval et fait hi-han.;🫏
+oiseau;Il a des plumes et il vole.;🐦
+canard;Il nage sur l'étang et fait coin-coin.;🦆
+poisson;Il vit dans l'eau et il a des nageoires.;🐟
+bébé;Il est tout petit et il boit au biberon.;👶
+papa;Le mari de maman, ou ton père.;👨
+maman;Un mot doux pour dire « mère ».;👩
+mère;Une femme qui a un enfant.
+père;Un homme qui a un enfant.
+frère;Garçon qui a les mêmes parents que toi.;👦
+soeur=sœur;Fille qui a les mêmes parents que toi.;👧
+fille;Ce n'est pas un garçon, c'est une...;👧
+garçon;Ce n'est pas une fille, c'est un...;👦
+école;L'endroit où tu apprends à lire.;🏫
+classe;Le local où travaillent les élèves.
+livre;On tourne ses pages pour lire une histoire.;📖
+crayon;Il sert à écrire et à dessiner.;✏️
+sac;Tu y mets tes livres pour aller à l'école.;🎒
+ballon;On le lance ou on lui donne un coup de pied.;⚽
+vélo;Il a deux roues et des pédales.;🚲
+auto;Elle a quatre roues et un volant.;🚗
+bateau;Il flotte sur l'eau.;⛵
+avion;Il vole dans le ciel avec des passagers.;✈️
+train;Il roule sur des rails.;🚂
+lune;Elle brille dans le ciel la nuit.;🌙
+étoile;Petit point brillant dans le ciel, la nuit.;⭐
+soleil;Il brille et nous réchauffe le jour.;☀️
+pluie;De l'eau qui tombe des nuages.;🌧️
+neige;Elle tombe en flocons blancs l'hiver.;❄️
+eau;On la boit quand on a soif.;💧
+feu;Il brûle et il est très chaud.;🔥
+fleur;Elle sent bon et elle a des pétales.;🌸
+arbre;Il a un tronc, des branches et des feuilles.;🌳
+maison;L'endroit où habite une famille.;🏠
+porte;On l'ouvre pour entrer dans la maison.;🚪
+lit;On se couche dedans pour dormir.;🛏️
+table;On y pose les assiettes pour manger.
+chaise;On s'assoit dessus.;🪑
+clé;Elle sert à ouvrir la porte.;🔑
+pomme;Fruit rouge, vert ou jaune qui croque.;🍎
+banane;Fruit jaune et allongé.;🍌
+orange;Fruit rond qui a le même nom que sa couleur.;🍊
+fraise;Petit fruit rouge de l'été.;🍓
+raisin;Petit fruit rond qui pousse en grappe.;🍇
+pain;On le coupe en tranches pour faire des rôties.;🍞
+lait;Boisson blanche qui vient de la vache.;🥛
+oeuf=œuf;La poule le pond.;🥚
+gâteau;On y met des bougies à ta fête.;🎂
+bonbon;Petite friandise sucrée.;🍬
+fromage;Il est fait avec du lait. La souris l'adore!;🧀
+riz;Petits grains blancs que l'on mange cuits.;🍚
+main;Elle a cinq doigts.;✋
+pied;Tu le mets dans ta chaussure.;🦶
+nez;Il sert à sentir les odeurs.;👃
+bouche;Elle sert à parler et à manger.;👄
+oeil=œil;Il sert à voir.;👁️
+dent;Blanche et dure, tu la brosses matin et soir.;🦷
+tête;En haut du corps, elle porte les cheveux.
+bras;Il va de l'épaule à la main.;💪
+chapeau;On le met sur sa tête.;👒
+robe;Vêtement de princesse, d'une seule pièce.;👗
+bas;Tu l'enfiles sur ton pied avant ton soulier.;🧦
+roi;Il porte une couronne et vit dans un château.;🤴
+reine;La femme du roi.;👸
+rouge;La couleur d'une tomate.;🟥
+bleu;La couleur du ciel quand il fait beau.;🟦
+vert;La couleur de l'herbe.;🟩
+jaune;La couleur du citron.;🟨
+noir;La couleur de la nuit.;⬛
+blanc;La couleur de la neige.;⬜
+rose;La couleur du cochon.;🩷
+gris;La couleur de l'éléphant.
+brun;La couleur du chocolat.;🟫
+un;Le premier nombre quand tu comptes.;1️⃣
+deux;Tu as ce nombre d'yeux.;2️⃣
+trois;Il vient après deux.;3️⃣
+quatre;Le nombre de pattes d'un chat.;4️⃣
+cinq;Le nombre de doigts sur une main.;5️⃣
+six;Il vient juste avant sept.;6️⃣
+sept;Le nombre de jours dans une semaine.;7️⃣
+huit;Le nombre de pattes d'une araignée.;8️⃣
+neuf;Il vient juste avant dix.;9️⃣
+dix;Le nombre de doigts sur deux mains.;🔟
+midi;L'heure du dîner.;🕛
+nuit;Le moment où il fait noir et où l'on dort.;🌃
+jour;Le contraire de la nuit.
+été;La saison chaude des grandes vacances.;🏖️
+grand;Le contraire de petit.
+petit;Le contraire de grand.
+beau;Très joli.
+bon;Miam! Ce biscuit est très...
+gros;Le contraire de mince.
+vite;Le lièvre court très...
+lire;Ce que tu fais avec un livre.
+jeu;Une activité pour s'amuser.;🎲
+fête;On y mange du gâteau et on ouvre des cadeaux.;🎉
+cadeau;Une surprise dans une boîte avec un ruban.;🎁
+samedi;Le jour qui vient après vendredi.
+roue;Un vélo en a deux.;🛞
+sol;Tu marches dessus.
+mur;La maison en a quatre, sous le toit.;🧱
+bol;On y verse les céréales le matin.;🥣
+thé;Boisson chaude que l'on boit dans une tasse.;🍵
+rat;Il ressemble à une grosse souris.;🐀
+moto;Elle a deux roues et un moteur.;🏍️
+os;Le chien aime le ronger.;🦴
+île;Une terre avec de l'eau tout autour.;🏝️

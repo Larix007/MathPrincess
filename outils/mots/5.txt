@@ -1,0 +1,156 @@
+# 5e année
+colon;Il est venu défricher la Nouvelle-France.
+seigneur;Il possédait des terres en Nouvelle-France.
+fourrure;Les trappeurs l'échangeaient contre des objets.
+tipi;Habitation en forme de cône.
+wigwam;Habitation algonquienne couverte d'écorce.
+tribu;Groupe de familles qui partagent la même culture.
+chef;Il dirige le groupe.
+ancêtre;Membre de ta famille qui a vécu longtemps avant toi.
+explorateur;Jacques Cartier en était un.
+navire;Un grand bateau.
+marin;Il travaille sur un bateau.
+équipage;Tous ceux qui travaillent sur le bateau.
+boussole;Son aiguille montre le nord.
+estuaire;L'endroit où le fleuve s'élargit avant la mer.
+golfe;Le fleuve Saint-Laurent se jette dedans.
+affluent;Rivière qui se jette dans une autre.
+barrage;Il retient l'eau pour produire de l'électricité.
+écluse;Elle permet aux bateaux de changer de niveau.
+canal;Cours d'eau creusé par les humains.
+archipel;Un groupe d'îles.
+banquise;Glace flottante où marche l'ours polaire.
+iceberg;Le Titanic en a frappé un.
+glacier;Énorme masse de glace en montagne.
+séisme;Un tremblement de terre.
+cyclone;Tempête aux vents tourbillonnants.
+climat;Le nôtre est froid l'hiver et chaud l'été.
+brume;Elle empêche de bien voir le matin.
+rosée;Gouttes d'eau sur l'herbe, au petit matin.
+averse;Une pluie soudaine et courte.
+verglas;Pluie qui gèle et rend les trottoirs glissants.
+vapeur;L'eau le devient quand elle bout.
+bassin;Réservoir ou étendue d'eau.
+étang;Petite étendue d'eau où vivent les grenouilles.
+marais;Terrain humide où poussent les quenouilles.
+source;L'endroit où naît la rivière.
+rive;Le bord de la rivière.
+dune;Une colline de sable.
+oasis;Un coin d'eau et de verdure dans le désert.
+toundra;Plaine froide du Nord où aucun arbre ne pousse.
+taïga;Forêt du Nord, faite surtout d'épinettes.
+faune;Tous les animaux d'une région.
+flore;Toutes les plantes d'une région.
+espèce;Le béluga en est une qui est menacée.
+béluga;Petite baleine blanche du Saint-Laurent.
+narval;On l'appelle la licorne des mers.
+morse;Animal marin à longues défenses.
+otarie;Elle ressemble au phoque, mais elle a des oreilles visibles.
+faucon;Le plus rapide des oiseaux.
+harfang;Hibou blanc, oiseau emblème du Québec.
+vautour;Il mange les animaux morts.
+hyène;Animal d'Afrique au cri qui ressemble à un rire.
+gazelle;Animal gracieux et rapide de la savane.
+savane;Plaine d'Afrique où vivent les lions.
+zoo;On y observe des animaux du monde entier.
+reptile;Le serpent ou le crocodile.
+mammifère;Animal qui allaite ses petits.
+proie;L'animal chassé par un prédateur.
+meute;Un groupe de loups.
+essaim;Un groupe d'abeilles.
+troupeau;Un groupe de vaches ou de moutons.
+larve;L'insecte au début de sa vie.
+cocon;La chenille s'y enferme pour se transformer.
+pollen;Poudre jaune des fleurs que transportent les abeilles.
+nectar;Liquide sucré que l'abeille boit dans la fleur.
+sève;On la récolte au printemps pour faire du sirop.
+bourgeon;Il s'ouvre au printemps et devient une feuille.
+mousse;Petite plante verte et douce sur les roches.
+fossile;Trace d'un être vivant gardée dans la pierre.
+squelette;Il compte environ 206 os.
+crâne;Il protège le cerveau.
+côte;Os de la poitrine.
+foie;Organe situé à droite, sous les côtes.
+rein;Tu en as deux; ils filtrent le sang.
+nerf;Il transporte les messages vers le cerveau.
+veine;Le sang y circule vers le cœur.
+estomac;Il digère les aliments.
+virus;Il cause le rhume ou la grippe.
+vaccin;Il protège contre une maladie.
+aimant;Il attire le fer.
+métal;Le fer, le cuivre ou l'or.
+fer;Métal qui peut rouiller.
+acier;Métal très solide des ponts et des outils.
+verdure;Plantes et feuilles bien vertes.
+énergie;Le soleil, le vent et l'eau en produisent.
+éolienne;Grande hélice qui produit de l'électricité.
+pile;Elle fait fonctionner la lampe de poche.
+ampoule;Elle éclaire quand on allume la lampe.
+fil;L'électricité circule dedans.
+levier;Il aide à soulever une charge lourde.
+poulie;Roue et corde qui servent à soulever.
+orbite;Chemin de la Terre autour du Soleil.
+satellite;La Lune en est un pour la Terre.
+éclipse;La Lune cache le Soleil.
+astre;Le Soleil, la Lune ou une étoile.
+galaxie;La nôtre s'appelle la Voie lactée.
+gravité;Force qui nous attire vers le sol.
+angle;Il peut être droit, aigu ou obtus.
+aire;Mesure de la surface d'une figure.
+arête;Segment où se rencontrent deux faces d'un solide.
+sommet;Le point le plus haut de la montagne.
+axe;Ligne qui sépare une figure symétrique en deux.
+fraction;Un quart ou trois cinquièmes.
+produit;Le résultat d'une multiplication.
+quotient;Le résultat d'une division.
+pair;Comme les nombres 2, 4, 6 et 8.
+losange;Il a quatre côtés égaux, mais pas toujours des angles droits.
+prisme;Solide à deux bases identiques.
+pyramide;Tombeau géant des pharaons d'Égypte.
+momie;Corps entouré de bandelettes, en Égypte.
+temple;Bâtiment où l'on honorait les dieux.
+empire;César dirigeait celui de Rome.
+légende;Récit fantastique, comme celui de la chasse-galerie.
+fable;« Le Corbeau et le Renard » en est une.
+morale;La leçon à la fin d'une fable.
+récit;Une histoire racontée.
+journal;On y lit les nouvelles chaque jour.
+article;« Le », « la » ou « un », ou texte de journal.
+sujet;En grammaire, il commande le verbe.
+pronom;« Je », « tu » ou « il ».
+synonyme;« Content » en est un de « heureux ».
+contraire;« Chaud » l'est de « froid ».
+futur;Temps du verbe dans « je mangerai ».
+passé;Ce qui est déjà arrivé.
+présent;Temps du verbe dans « je mange ».
+radio;On l'écoute dans l'auto.
+sculpture;Œuvre taillée dans la pierre, le bois ou la glace.
+orchestre;Groupe de musiciens dirigé par un chef.
+harpe;Grand instrument à cordes pincées.
+opéra;Pièce de théâtre entièrement chantée.
+rythme;On le marque en tapant des mains.
+costume;On le porte à l'Halloween.
+bonté;La qualité d'une personne généreuse.
+respect;On le montre en étant poli avec les autres.
+amitié;Le lien entre deux amis.
+loyal;Fidèle à ses amis.
+honnête;Il dit la vérité et ne triche pas.
+habile;Adroit de ses mains.
+avare;Il ne veut pas dépenser son argent.
+fragile;Qui se casse facilement.
+opaque;Le contraire de transparent.
+aride;Très sec, comme le désert.
+ancien;Très vieux, d'une autre époque.
+fidèle;Comme un chien envers son maître.
+obéir;Faire ce que l'on te demande.
+réussir;Le contraire d'échouer.
+choisir;Prendre une chose plutôt qu'une autre.
+partager;En donner une partie aux autres.
+voter;Choisir un candidat aux élections.
+élan;Tu le prends avant de sauter.
+écho;Il répète ton cri dans la montagne.
+îlot;Une toute petite île.
+rare;Que l'on ne voit pas souvent.
+loi;Une règle que tout le pays doit suivre.
+âme;L'esprit d'une personne, disent les poètes.
+nef;Partie centrale d'une église.

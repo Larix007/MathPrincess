@@ -1,0 +1,147 @@
+# 2e année
+tuque;Tu la mets sur ta tête quand il fait froid.
+mitaine;Elle garde ta main au chaud l'hiver.;🧤
+foulard;Il garde ton cou au chaud.;🧣
+manteau;Tu l'attaches avant de sortir l'hiver.;🧥
+botte;Elle garde ton pied au sec.;👢
+patin;Il a une lame pour glisser sur la glace.;⛸️
+hockey;Sport où l'on compte des buts avec une rondelle.;🏒
+glace;Ce que devient l'eau quand elle gèle.;🧊
+hiver;La saison la plus froide.;☃️
+automne;La saison où les feuilles tombent.;🍂
+saison;Il y en a quatre dans une année.
+lundi;Le jour qui vient après dimanche.
+mardi;Le jour qui vient avant mercredi.
+jeudi;Le jour qui vient après mercredi.
+dimanche;Le jour qui vient après samedi.
+semaine;Elle dure sept jours.
+mois;Il y en a douze dans une année.;📅
+année;Elle commence en janvier et finit en décembre.
+mai;Le mois qui vient après avril.
+juin;Le mois où l'école finit.
+août;Le mois qui vient après juillet.
+matin;Le moment où tu te lèves.;🌅
+soir;Le moment où le soleil se couche.
+heure;Elle dure soixante minutes.;🕐
+forêt;Un endroit rempli d'arbres.;🌲
+feuille;Elle est verte l'été et rouge l'automne.;🍁
+branche;Elle pousse sur le tronc de l'arbre.
+herbe;Elle est verte et on la tond l'été.;🌱
+jardin;On y fait pousser des légumes.
+lac;On s'y baigne au chalet.
+mer;Grande étendue d'eau salée.;🌊
+sable;On en fait des châteaux à la plage.
+plage;Tu y joues dans le sable, au bord de l'eau.;🏖️
+vent;Il souffle et fait voler le cerf-volant.;💨
+nuage;Blanc ou gris, il flotte dans le ciel.;☁️
+ciel;On y voit les nuages et les étoiles.
+terre;On y plante des graines. C'est aussi notre planète.;🌍
+roche;Un gros caillou.;🪨
+tigre;Gros félin orange à rayures noires.;🐯
+lion;On l'appelle le roi des animaux.;🦁
+girafe;Elle a un très long cou.;🦒
+éléphant;Le plus gros animal terrestre. Il a une trompe.;🐘
+zèbre;Il a des rayures noires et blanches.;🦓
+renard;Animal roux et rusé, à la queue touffue.;🦊
+cheval;On met une selle sur son dos.;🐴
+chèvre;Elle a des cornes et une barbiche.;🐐
+canari;Petit oiseau jaune qui chante.
+hibou;Oiseau de nuit aux grands yeux.;🦉
+tortue;Elle avance lentement avec sa carapace.;🐢
+serpent;Il rampe et n'a pas de pattes.;🐍
+abeille;Elle fabrique le miel.;🐝
+fourmi;Petit insecte très travailleur.;🐜
+mouche;Insecte qui fait bzzz autour des aliments.;🪰
+papillon;Avant d'avoir des ailes, il était une chenille.;🦋
+aile;L'oiseau en a deux pour voler.;🪽
+nid;L'oiseau y dépose ses œufs.;🪹
+patte;Le chien te la donne pour dire bonjour.;🐾
+queue;Le chien la remue quand il est content.
+carotte;Légume orange que le lapin adore.;🥕
+tomate;On en fait du ketchup.;🍅
+patate;On en fait des frites.;🥔
+salade;Plat froid fait de feuilles vertes.;🥗
+soupe;Plat liquide que l'on mange avec une cuillère.;🍲
+poire;Fruit vert ou jaune, plus mince en haut.;🍐
+cerise;Petit fruit rouge avec une queue et un noyau.;🍒
+citron;Fruit jaune qui goûte sûr.;🍋
+sucre;On en met dans les biscuits et la limonade.
+sel;On en met sur les frites.;🧂
+miel;L'ours l'adore et l'abeille le fabrique.;🍯
+beurre;On l'étend sur le pain.;🧈
+assiette;On y met la nourriture.;🍽️
+tasse;On y boit du chocolat chaud.;☕
+verre;On y boit de l'eau ou du jus.;🥛
+jus;Boisson faite avec des fruits.;🧃
+déjeuner;Le premier repas de la journée.
+souper;Le repas du soir.
+cuisine;La pièce où l'on prépare les repas.
+chambre;La pièce où se trouve ton lit.
+salon;La pièce où l'on regarde la télévision.
+fenêtre;On regarde dehors à travers elle.;🪟
+toit;Il couvre la maison.
+jouet;Un camion ou une poupée, par exemple.;🧸
+poupée;Jouet qui ressemble à une personne.;🪆
+histoire;On t'en raconte une avant de dormir.
+page;Un livre en a beaucoup.;📄
+mot;Il est formé de lettres.
+lettre;A, B ou C.;🔤
+nom;Marie, Tremblay ou Québec en est un.
+roman;Un long livre qui raconte une histoire.
+élève;Un enfant qui va à l'école.
+règle;On s'en sert pour tracer des lignes droites.;📏
+colle;Elle sert à faire tenir deux papiers ensemble.
+dé;Petit cube avec des points, pour jouer.;🎲
+ligne;Un trait long et droit.
+rue;Regarde des deux côtés avant de la traverser!
+ville;Montréal ou Québec, par exemple.;🏙️
+village;Il est plus petit qu'une ville.
+parc;On y trouve des balançoires et des glissades.;🛝
+camion;Gros véhicule qui transporte des choses.;🚚
+autobus;Il est jaune et t'amène à l'école.;🚌
+route;Les autos roulent dessus.;🛣️
+fée;Elle a des ailes et une baguette magique.;🧚
+prince;Le fils du roi.;🤴
+sorcière;Elle vole sur un balai.;🧙‍♀️
+magie;L'art de sortir un lapin d'un chapeau.;🪄
+dos;La partie du corps où tu portes ton sac.
+cou;Il est entre la tête et les épaules.
+doigt;Tu en as dix.;☝️
+jambe;Elle va de la hanche au pied.;🦵
+genou;Il plie au milieu de ta jambe.
+ventre;Il gargouille quand tu as faim.
+oreille;Elle sert à entendre.;👂
+peau;Elle recouvre tout ton corps.
+rire;Ce que tu fais quand on te raconte une blague.;😂
+chanter;Faire de la musique avec sa voix.;🎤
+danser;Bouger au rythme de la musique.;💃
+nager;Avancer dans l'eau avec ses bras et ses jambes.;🏊
+sauter;Faire un bond.
+dormir;Ce que tu fais dans ton lit, la nuit.;😴
+manger;Ce que tu fais au dîner.
+boire;Avaler du jus ou de l'eau.
+rond;Il a la forme d'un cercle.;⭕
+chaud;Le contraire de froid.
+froid;Le contraire de chaud.;🥶
+long;Le contraire de court.
+haut;Le contraire de bas.
+fort;Il soulève des choses lourdes : il est...
+doux;Comme le poil d'un lapin.
+lent;La tortue est un animal...
+vieux;Le contraire de jeune.
+sale;Le contraire de propre.
+joli;Beau, agréable à regarder.
+fou;Le bouffon du roi fait le...
+ici;Pas là-bas, mais...
+oui;Le contraire de non.;👍
+non;Le contraire de oui.;👎
+or;Métal jaune et précieux des couronnes.;🪙
+tour;Au château, la princesse regarde du haut de la...;🗼
+pont;On le traverse pour passer au-dessus de la rivière.;🌉
+pot;On y plante une fleur, ou on y garde la confiture.;🪴
+do;La première note de musique.;🎵
+ré;La note de musique après do.;🎵
+mi;La note de musique entre ré et fa.;🎵
+fa;La note de musique après mi.;🎵
+la;La note de musique après sol.;🎵
+si;La dernière note de musique, avant do.;🎵

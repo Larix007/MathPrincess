@@ -1,0 +1,162 @@
+# 3e année
+érable;Sa feuille est sur le drapeau du Canada.
+sirop;On le verse sur les crêpes.
+tire;À la cabane à sucre, on la mange sur la neige.
+cabane;On y va au printemps pour manger du sirop.
+crêpe;Mince et ronde, on la fait cuire dans la poêle.
+castor;Il construit des barrages avec des branches.
+orignal;Le plus grand cerf de nos forêts.
+écureuil;Il cache ses noix pour l'hiver.
+raton;Il est « laveur » et fouille dans les poubelles.
+mouffette;Attention, elle arrose et ça sent mauvais!
+marmotte;On dit qu'elle voit son ombre en février.
+baleine;On peut la voir à Tadoussac, dans le fleuve.
+phoque;Il se repose sur la glace et a des moustaches.
+requin;Poisson aux dents pointues.
+pieuvre;Animal marin à huit tentacules.
+crabe;Il a des pinces et marche de côté.
+étoffe;Un autre mot pour dire « tissu ».
+grenouille;Avant d'être grande, elle était un têtard.
+araignée;Elle tisse une toile.
+chenille;Elle deviendra un papillon.
+coccinelle;Petit insecte rouge à points noirs.
+insecte;Petit animal à six pattes.
+plume;Légère, elle couvre le corps de l'oiseau.
+bec;La bouche de l'oiseau.
+griffe;Le chat la sort pour grimper.
+corne;La licorne n'en a qu'une seule.
+ferme;On y élève des vaches et des poules.
+fermier;Il s'occupe des champs et des animaux.
+tracteur;Véhicule qui travaille dans les champs.
+champ;Terrain où pousse le maïs.
+foin;Les vaches et les chevaux en mangent.
+blé;On en fait de la farine.
+maïs;On le mange en épi, à la fin de l'été.
+printemps;La saison où la neige fond.
+rivière;De l'eau qui coule vers le fleuve.
+fleuve;Le Saint-Laurent en est un.
+montagne;On la descend en ski.
+colline;Une petite montagne arrondie.
+vallée;Elle se trouve entre deux montagnes.
+désert;Endroit très sec où vit le chameau.
+jungle;La forêt chaude de Tarzan.
+tempête;Beaucoup de neige et de vent.
+orage;Il y a du tonnerre et des éclairs.
+éclair;Lumière vive pendant l'orage.
+tonnerre;Le grand bruit de l'orage.
+arc;Robin des Bois tire des flèches avec le sien.
+gel;Il transforme l'eau en glace.
+givre;Fine glace blanche sur la vitre, l'hiver.
+igloo;Maison faite de blocs de neige.
+traîneau;Le père Noël s'y assoit pour voyager.
+raquette;Elle sert à marcher sur la neige, ou à jouer au tennis.
+ski;On en met deux pour descendre la pente.
+tennis;Sport avec une raquette et une petite balle jaune.
+soccer;Sport où l'on ne touche pas le ballon avec les mains.
+équipe;Un groupe de joueurs.
+but;Au hockey, on compte un...
+filet;Le gardien de but se tient devant.
+course;Le premier arrivé la gagne.
+piscine;On s'y baigne l'été.
+médecin;Il te soigne quand tu es malade.
+dentiste;Il soigne tes dents.
+pompier;Il éteint les incendies.
+policier;Il fait respecter la loi.
+facteur;Il apporte le courrier.
+boulanger;Il fait du pain.
+pilote;Il conduit un avion.
+métier;Pompier, coiffeuse ou médecin.
+musique;On l'écoute et on danse dessus.
+piano;Il a des touches noires et blanches.
+guitare;Instrument à six cordes.
+tambour;On tape dessus avec des baguettes.
+flûte;On souffle dedans pour jouer de la musique.
+violon;Instrument à cordes joué avec un archet.
+chanson;Des paroles sur une mélodie.
+son;Ce que tu entends.
+voix;Tu t'en sers pour parler.
+film;On le regarde au cinéma.
+photo;Une image prise avec un appareil.
+image;Un dessin ou une photo.
+dessin;Tu le fais avec des crayons de couleur.
+peinture;On l'étend avec un pinceau.
+pinceau;Le peintre le trempe dans la couleur.
+ciseaux;Ils servent à découper.
+cahier;Tu y écris tes exercices.
+gomme;Tu la mâches, ou tu t'en sers pour effacer.
+bureau;Meuble où l'on travaille.
+tableau;L'enseignante écrit dessus.
+leçon;Tu l'étudies le soir à la maison.
+dictée;L'enseignante lit et tu écris les mots.
+verbe;« Manger » ou « courir », en grammaire.
+phrase;Elle commence par une majuscule et finit par un point.
+voyelle;A, E, I, O, U ou Y.
+nombre;Dix, vingt ou cent.
+cent;Dix fois dix.
+mille;Dix fois cent.
+zéro;Ni plus, ni moins : rien du tout.
+carré;Il a quatre côtés égaux.
+triangle;Il a trois côtés.
+cercle;Une forme toute ronde.
+cube;Un dé a cette forme.
+château;Le roi y habite.
+dragon;Monstre qui crache du feu.
+chevalier;Il porte une armure et une épée.
+épée;L'arme du chevalier.
+licorne;Cheval magique avec une corne.
+trésor;Le pirate le cherche avec une carte.
+pirate;Il a un bandeau sur l'œil et un perroquet.
+géant;Très, très grand personnage.
+ogre;Géant des contes qui mange les enfants.
+nain;Blanche-Neige en connaît sept.
+conte;Il commence par « Il était une fois ».
+rêve;Il arrive pendant que tu dors.
+peur;Ce que tu ressens dans le noir.
+joie;Un grand bonheur.
+colère;Quand tu es très fâché.
+courage;Il en faut pour affronter le dragon.
+rideau;On le tire devant la fenêtre.
+tapis;Aladin en a un qui vole.
+lampe;Elle éclaire la pièce.
+miroir;Tu t'y regardes.
+savon;Il mousse quand tu te laves les mains.
+bain;Tu t'y laves avec de la mousse.
+peigne;Il sert à démêler les cheveux.
+brosse;Celle à dents nettoie tes dents.
+balai;Il sert à nettoyer le plancher.
+four;On y fait cuire le gâteau.
+couteau;Il sert à couper.
+cuillère;On mange la soupe avec elle.
+fourchette;Elle a des dents pour piquer les aliments.
+poivre;Il va avec le sel et fait éternuer.
+noix;L'écureuil la cache.
+melon;Gros fruit rond, plein d'eau.
+ananas;Fruit tropical à la peau piquante.
+oignon;Il fait pleurer quand on le coupe.
+ail;Les vampires en ont peur.
+vide;Le contraire de plein.
+plein;Le contraire de vide.
+léger;Comme une plume.
+lourd;Comme un éléphant.
+sec;Le contraire de mouillé.
+dur;Le contraire de mou.
+mou;Le contraire de dur.
+nu;Sans vêtements.
+roux;La couleur du poil du renard.
+riche;Il a beaucoup d'argent.
+pauvre;Le contraire de riche.
+courir;Se déplacer très vite sur ses pieds.
+écrire;Tracer des mots sur une feuille.
+rouler;Avancer sur des roues.
+tomber;Perdre l'équilibre et se retrouver par terre.
+cacher;Mettre où personne ne peut voir.
+finir;Le contraire de commencer.
+an;Une année, en deux lettres.
+ta;Pas ma, pas sa, mais...
+lu;J'ai ouvert le livre et je l'ai...
+bu;J'avais soif, alors j'ai...
+vu;J'ai ouvert les yeux et j'ai...
+hier;Le jour avant aujourd'hui.
+demain;Le jour après aujourd'hui.
+tôt;Le contraire de tard.
+tard;Le contraire de tôt.
