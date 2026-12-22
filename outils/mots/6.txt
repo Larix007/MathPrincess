@@ -1,0 +1,168 @@
+# 6e année
+démocratie;Régime où le peuple vote.
+citoyen;Habitant d'un pays qui a des droits et des devoirs.
+député;Il est élu pour représenter les gens de sa région.
+ministre;Il s'occupe d'un domaine au gouvernement.
+maire;Il dirige la ville.
+élection;On y vote pour choisir ses dirigeants.
+scrutin;Un vote fait avec des bulletins.
+urne;On y dépose son bulletin de vote.
+droit;La Charte protège celui de chaque personne.
+devoir;Travail à faire après l'école.
+liberté;Une célèbre statue de New York porte ce nom.
+justice;Le tribunal la rend.
+juge;Il décide au tribunal.
+avocat;Il défend au tribunal, ou il se mange en guacamole.
+témoin;Il a vu ce qui s'est passé.
+impôt;Somme payée au gouvernement pour les services publics.
+budget;Plan des revenus et des dépenses.
+économie;Argent que l'on met de côté.
+commerce;Acheter et vendre des marchandises.
+industrie;Ensemble des usines.
+ouvrier;Il travaille à l'usine.
+artisan;Il fabrique des objets de ses mains.
+syndicat;Il défend les travailleurs.
+grève;Les travailleurs arrêtent de travailler pour protester.
+exode;Le départ d'une grande foule vers un autre lieu.
+migrant;Il quitte son pays pour vivre ailleurs.
+frontière;Ligne qui sépare deux pays.
+colonie;Territoire dirigé par un pays lointain.
+traité;Accord signé entre des pays.
+paix;Le contraire de la guerre.
+époque;Une période de l'histoire.
+archive;Vieux document conservé avec soin.
+vestige;Ce qui reste d'une ancienne construction.
+patrimoine;Héritage que l'on veut protéger, comme le Vieux-Québec.
+rempart;Mur qui entoure le Vieux-Québec.
+citadelle;Forteresse qui domine la ville de Québec.
+canon;Arme qui tire des boulets.
+siège;On s'assoit dessus : une chaise ou un banc.
+croisade;Expédition des chevaliers au Moyen Âge.
+atmosphère;Couche d'air qui entoure la Terre.
+oxygène;Gaz dont on a besoin pour respirer.
+ozone;Sa couche nous protège des rayons du soleil.
+carbone;Élément du charbon et du diamant.
+gaz;Ni solide, ni liquide.
+solide;L'état de l'eau quand elle est gelée.
+liquide;L'état de l'eau que l'on boit.
+atome;Minuscule particule de matière.
+cellule;Tous les êtres vivants en sont faits.
+microbe;On s'en débarrasse en se lavant les mains.
+bactérie;Être vivant microscopique, utile ou nuisible.
+microscope;Il grossit ce qui est minuscule.
+télescope;Il sert à observer les planètes.
+hypothèse;Ce que le scientifique suppose avant l'expérience.
+expérience;Le scientifique la fait au laboratoire.
+savant;Personne qui connaît beaucoup de choses.
+densité;Elle explique pourquoi l'huile flotte sur l'eau.
+friction;Frottement qui ralentit un objet.
+engrenage;Roues dentées qui tournent ensemble.
+essieu;Barre qui relie deux roues.
+circuit;Le courant électrique le parcourt.
+isolant;Il garde la chaleur dans la maison.
+pollution;Fumées et déchets qui salissent la nature.
+recyclage;On y envoie le papier, le verre et le plastique.
+compost;Les pelures de légumes y deviennent de la terre.
+serre;Les tomates y poussent même en hiver.
+habitat;Le milieu où vit une espèce.
+écosystème;Êtres vivants et milieu qui dépendent les uns des autres.
+prédateur;Il chasse ses proies.
+herbivore;Il ne mange que des plantes.
+carnivore;Il mange de la viande.
+omnivore;Il mange de tout, comme l'ours.
+migration;Le grand voyage des oies à l'automne.
+parasite;La puce ou le pou en est un.
+espérance;Le fait de croire que tout ira bien.
+relief;Montagnes, plaines et vallées.
+plateau;Terrain plat et élevé.
+plaine;Grand terrain plat, idéal pour l'agriculture.
+delta;L'embouchure du Nil en forme un.
+isthme;Bande de terre étroite entre deux mers.
+fjord;Celui du Saguenay est célèbre.
+équateur;Il coupe la Terre en deux hémisphères.
+latitude;Distance entre un lieu et l'équateur.
+méridien;Ligne imaginaire qui va d'un pôle à l'autre.
+pôle;L'extrémité nord ou sud de la Terre.
+périmètre;La mesure du tour d'une figure.
+diamètre;Il traverse le cercle en passant par le centre.
+rayon;La moitié du diamètre.
+polygone;Figure fermée à plusieurs côtés.
+trapèze;Quadrilatère qui a deux côtés parallèles.
+polyèdre;Solide qui n'a que des faces planes.
+parallèle;Se dit de droites qui ne se croisent jamais.
+symétrie;Le papillon en montre une entre ses deux ailes.
+volume;L'espace occupé par un solide.
+multiple;12 en est un de 3.
+diviseur;4 en est un de 12.
+décimale;Chiffre placé après la virgule.
+moyenne;On additionne tout, puis on divise par le nombre de données.
+hasard;Il décide quand on lance un dé.
+nul;Égal à zéro.
+métaphore;Comparaison sans le mot « comme ».
+antonyme;« Grand » en est un de « petit ».
+adverbe;« Doucement » ou « toujours ».
+préfixe;« Re- » dans « refaire ».
+suffixe;« -ette » dans « maisonnette ».
+infinitif;La forme d'un verbe non conjugué, comme « finir ».
+participe;« Mangé » en est un, au passé.
+auxiliaire;« Avoir » dans « j'ai mangé ».
+complément;Dans la phrase, il ajoute une précision.
+narrateur;Il raconte l'histoire.
+dialogue;Conversation entre des personnages.
+chapitre;Une partie d'un roman.
+énigme;Mystère à résoudre.
+indice;Le détective le cherche avec sa loupe.
+suspense;On a hâte de connaître la suite!
+satire;Texte qui se moque pour critiquer.
+mythe;Récit des dieux grecs, comme Zeus.
+épopée;Le long récit d'un héros, comme l'Odyssée.
+ode;Poème qui célèbre quelque chose.
+essai;Une tentative.
+oral;Exposé présenté à voix haute.
+média;La télévision, la radio ou Internet.
+critique;Elle donne une opinion sur un film.
+opinion;Ce que l'on pense d'un sujet.
+débat;Discussion entre deux camps.
+empathie;Capacité de comprendre ce que l'autre ressent.
+tolérance;Respect des différences.
+audace;Le courage d'essayer du nouveau.
+sagesse;La qualité du hibou des contes.
+patience;Il en faut pour attendre longtemps.
+égal;Ni plus grand, ni plus petit.
+agile;Souple et rapide, comme un écureuil.
+tenace;Qui n'abandonne jamais.
+sincère;Qui dit vraiment ce qu'il pense.
+humble;Le contraire de vantard.
+serein;Calme et sans inquiétude.
+hostile;Le contraire d'amical.
+futile;Sans importance.
+utile;Qui rend service.
+urgent;Qui ne peut pas attendre.
+absurde;Qui n'a aucun sens.
+éphémère;Qui ne dure pas longtemps.
+immense;Très, très grand.
+infini;Qui n'a pas de fin.
+anxieux;Il est inquiet avant l'examen.
+unique;Il n'en existe pas d'autre.
+hériter;Recevoir les biens d'un ancêtre.
+négocier;Discuter pour trouver un accord.
+résoudre;Trouver la solution.
+évaporer;Transformer l'eau en vapeur.
+analyser;Examiner en détail.
+inventer;Créer quelque chose de nouveau.
+convaincre;Amener quelqu'un à changer d'avis.
+errer;Marcher sans but.
+nier;Dire que ce n'est pas vrai.
+élire;Choisir par un vote.
+unir;Mettre ensemble.
+ému;Touché au point d'avoir la larme à l'œil.
+erreur;On en fait, et on apprend grâce à elle.
+idée;Elle surgit dans ta tête comme une ampoule.
+usé;Vieux et abîmé.
+net;Le contraire de flou.
+sensé;Le contraire de fou ou d'absurde.
+rite;Cérémonie qui se répète.
+rôle;Le comédien l'apprend par cœur.
+sosie;Il ressemble comme deux gouttes d'eau à un autre.
+trêve;Pause pendant une guerre.
+onde;Petit cercle à la surface de l'eau.

@@ -1,0 +1,165 @@
+# 4e année
+province;Le Québec en est une.
+pays;Le Canada en est un.
+capitale;Ottawa est celle du Canada.
+drapeau;Celui du Québec est bleu avec des fleurs de lys.
+lys;Fleur que l'on voit sur le drapeau du Québec.
+carte;Elle montre les routes, les villes et les pays.
+globe;Une carte du monde en forme de boule.
+nord;La boussole pointe vers lui.
+sud;Le contraire du nord.
+est;Le soleil se lève de ce côté.
+ouest;Le soleil se couche de ce côté.
+océan;L'Atlantique ou le Pacifique.
+continent;L'Afrique en est un.
+planète;Mars, Jupiter ou la Terre.
+espace;Les astronautes y voyagent.
+fusée;Elle décolle vers la Lune.
+comète;Astre qui laisse une longue traînée lumineuse.
+volcan;Montagne qui crache de la lave.
+lave;Roche brûlante qui coule du volcan.
+caverne;Grotte où dorment les chauves-souris.
+falaise;Paroi très haute au bord de la mer.
+marée;Elle monte et descend deux fois par jour.
+vague;Le surfeur glisse dessus.
+algue;Plante qui pousse dans l'eau.
+corail;Le poisson-clown vit près de lui.
+dauphin;Mammifère marin très joueur.
+méduse;Animal marin transparent qui peut piquer.
+homard;On en pêche en Gaspésie. Il a deux grosses pinces.
+saumon;Poisson rose qui remonte la rivière.
+truite;Poisson que l'on pêche dans nos lacs.
+huard;Oiseau des lacs que l'on voit sur la pièce d'un dollar.
+aigle;Grand oiseau de proie à la vue perçante.
+héron;Oiseau à longues pattes qui pêche au bord de l'eau.
+cygne;Dans le conte, le vilain petit canard en devient un.
+paon;Il fait la roue avec sa queue colorée.
+caribou;Il ressemble au renne et vit dans le Nord.
+loutre;Animal joueur qui nage dans la rivière.
+lynx;Félin de nos forêts aux oreilles pointues.
+puma;Grand félin d'Amérique, aussi appelé cougar.
+lézard;Reptile qui perd parfois sa queue.
+crapaud;Il ressemble à la grenouille, mais sa peau est bosselée.
+ver;Il se tortille dans la terre et sert à pêcher.
+ruche;La maison des abeilles.
+terrier;La maison du lapin, sous la terre.
+tanière;L'abri de l'ours ou du loup.
+racine;Elle boit l'eau du sol pour nourrir la plante.
+tige;Elle porte la fleur.
+graine;On la sème pour faire pousser une plante.
+pétale;« Il m'aime, un peu, beaucoup... » : on l'arrache.
+sapin;On le décore à Noël.
+pin;Ses aiguilles restent vertes toute l'année.
+chêne;Arbre qui donne des glands.
+bouleau;Arbre à l'écorce blanche.
+écorce;La peau de l'arbre.
+bois;Matière dont on fait les planches.
+bleuet;Petit fruit célèbre au Lac-Saint-Jean.
+framboise;Petit fruit rouge et velouté.
+citrouille;On la creuse à l'Halloween.
+courge;Légume d'automne, cousin de la citrouille.
+épinard;Légume vert qui rend Popeye très fort.
+radis;Petit légume rose qui pique un peu.
+pois;Petites boules vertes dans une cosse.
+farine;Poudre blanche qui sert à faire du pain.
+recette;On la suit pour cuisiner.
+tarte;Dessert rond, souvent aux pommes.
+poutine;Frites, fromage en grains et sauce brune.
+dessert;On le mange à la fin du repas.
+goût;Le sens de la langue.
+vue;Le sens des yeux.
+odorat;Le sens du nez.
+ouïe;Le sens des oreilles.
+coeur=cœur;Il bat dans ta poitrine.
+cerveau;Il est dans ta tête et sert à penser.
+poumon;Tu en as deux pour respirer.
+sang;Liquide rouge qui circule dans ton corps.
+muscle;Il travaille quand tu fais du sport.
+coude;Il plie au milieu de ton bras.
+cheville;Elle est entre la jambe et le pied.
+cil;Petit poil au bord de la paupière.
+front;Il est au-dessus des sourcils.
+menton;Il est sous la bouche.
+joue;On y donne un bisou.
+langue;Tu la tires pour faire une grimace.
+rhume;Le nez coule et on éternue.
+fièvre;Température trop élevée quand on est malade.
+usine;On y fabrique des autos ou des jouets.
+magasin;On y achète des choses.
+épicerie;On y achète de la nourriture.
+argent;On en a besoin pour acheter.
+prix;Ce que coûte un objet.
+musée;On y admire des tableaux ou des dinosaures.
+théâtre;On y joue des pièces.
+cirque;On y voit des clowns et des acrobates.
+clown;Il a un gros nez rouge.
+hôpital;On y soigne les malades.
+hôtel;On y dort en voyage.
+gare;On y attend le train.
+port;Les bateaux y arrivent.
+quai;On y attend le métro.
+métro;À Montréal, ce train roule sous la terre.
+rail;Le train roule dessus.
+tente;On y dort en camping.
+camping;Vacances sous la tente.
+canot;Petit bateau que l'on fait avancer en pagayant.
+rame;Elle sert à faire avancer la barque.
+voile;Le vent la gonfle et le bateau avance.
+ancre;Elle empêche le bateau de partir.
+voyage;On prépare sa valise pour le faire.
+valise;On y range ses vêtements pour partir.
+échelle;On y monte barreau par barreau.
+marteau;Il sert à enfoncer un clou.
+clou;On l'enfonce avec un marteau.
+scie;Elle coupe le bois.
+vis;On la tourne avec un tournevis.
+pelle;Elle sert à ramasser la neige.
+moteur;Il fait avancer l'auto.
+robot;Machine qui peut imiter l'humain.
+écran;La partie de la tablette que tu regardes.
+souvenir;On le garde dans sa mémoire.
+héros;Personnage principal et courageux d'une histoire.
+auteur;Il écrit des livres.
+poème;Texte qui a souvent des rimes.
+rime;« Chat » et « rat » en font une.
+vers;Une ligne d'un poème.
+titre;Il est écrit sur la couverture du livre.
+adjectif;« Grand » ou « joli », en grammaire.
+pluriel;Le contraire de singulier.
+virgule;Petit signe qui marque une pause dans la phrase.
+point;Il termine la phrase.
+accent;Il peut être aigu, grave ou circonflexe.
+somme;Le résultat d'une addition.
+mètre;Il contient cent centimètres.
+litre;On mesure le lait avec cette unité.
+gramme;Il en faut mille pour faire un kilogramme.
+minute;Elle contient soixante secondes.
+siècle;Il dure cent ans.
+moitié;Une des deux parts égales.
+tiers;Une part, quand on partage en trois.
+double;Deux fois plus.
+jaloux;Il veut ce que les autres ont.
+timide;Il rougit quand on lui parle.
+curieux;Il pose beaucoup de questions.
+calme;Le contraire d'agité.
+fier;Content de ce qu'il a réussi.
+poli;Il dit « merci » et « s'il vous plaît ».
+drôle;Il fait rire.
+rusé;Malin comme un renard.
+étroit;Le contraire de large.
+profond;Comme le fond de l'océan.
+aider;Donner un coup de main.
+semer;Mettre des graines en terre.
+bâtir;Construire une maison.
+voler;Se déplacer dans les airs.
+gagner;Le contraire de perdre.
+rang;On s'y place en file, à la récréation.
+âge;Le nombre d'années que tu as.
+ère;Celle des dinosaures est finie depuis longtemps.
+art;Le dessin, la danse ou la musique.
+clan;Un groupe très uni.
+duo;Deux personnes qui chantent ensemble.
+as;La carte à jouer la plus forte.
+sa;Pas ma, pas ta, mais...
+nos;Ils sont à nous : ce sont...
+osé;Il n'a pas eu peur : il a...

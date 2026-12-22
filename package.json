@@ -1,0 +1,10 @@
+{
+    "name": "mathprincess",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "test": "node --test",
+        "grilles": "node outils/generer-grilles.mjs",
+        "serve": "python3 -m http.server 8080"
+    }
+}
