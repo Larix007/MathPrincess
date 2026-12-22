@@ -60,7 +60,6 @@ export const ICONES = {
   liste: trait('<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>'),
   effacer: trait('<path d="M21 5H9l-7 7 7 7h12zM12 9l6 6M18 9l-6 6"/>'),
   reglages: trait('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>'),
-  coupe: trait('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 5 3.5 5M17 6h3c0 3-1 5-3.5 5M12 14v4M8 20h8"/>'),
   cadenas: trait('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),
   brouillon: trait('<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/>'),
   chrono: trait('<circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M9.5 2.5h5"/>'),

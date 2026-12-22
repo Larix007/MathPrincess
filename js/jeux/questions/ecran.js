@@ -1,5 +1,7 @@
 // L'écran des jeux de questions (maths et autres matières) : une question à la fois, la princesse avance vers le château.
 import { el, fenetre, fermerFenetres, bulle, annoncer, formaterTemps, ICONES } from '../../core/dom.js';
+import { decor, dragon, objet, princesse as heroine } from '../../core/illustrations.js';
+import { eclats } from '../../core/effets.js';
 import { celebrer } from '../../core/fin.js';
 import { jouer, lireTexte, taire, peutLire } from '../../core/sons.js';
 import { reglages } from '../../core/stockage.js';
@@ -9,9 +11,6 @@ import { riche, parole } from '../maths/outils.js';
 import { dessiner } from '../maths/dessins.js';
 import { juger } from '../maths/questions.js';
 import { creerReponse } from '../maths/reponses.js';
-
-const PRINCESSE = '<svg viewBox="0 0 40 52" aria-hidden="true" stroke="#4a2f22" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 25Q4 12 12 9h16q8 3 3 16l-3 6H12z" fill="#8a5232"/><path d="M20 26 5 49q15 4 30 0z" fill="#ee7d5e"/><circle cx="20" cy="18" r="9" fill="#f7cfa8"/><path d="M11 17q3-7 9-7t9 7q-6-1-9-4-3 3-9 4z" fill="#8a5232"/><path d="M12 10V2l4 3 4-4 4 4 4-3v8z" fill="#ffd35c"/><path d="M17 19v1M23 19v1M17.500 23q2.500 2 5 0" fill="none"/></svg>';
-const CHATEAU = '<svg viewBox="0 0 48 48" aria-hidden="true" stroke="#4a2f22" stroke-width="2.4" stroke-linejoin="round"><path d="M4 45V20h7v5h7V16h12v9h7v-5h7v25z" fill="#f3cf94"/><path d="M15 16 24 3l9 13z" fill="#ee7d5e"/><path d="M19 45v-9a5 5 0 0 1 10 0v9z" fill="#8a5232"/></svg>';
 
 /** Les réponses offertes, pour l'enfant qui ne lit pas encore. */
 const choixLus = q => { const l = q.options?.map(o => o.t) ?? q.cartes ?? (q.gauche && [...q.gauche, ...q.droite]); return l?.every(Boolean) ? ` ${l.map(parole).join('. ')}.` : ''; };
@@ -34,11 +33,12 @@ function ouvrir(racine, ctx, n, contenu, options) {
   // --- Construction ---
   const chrono = el('span.chrono');
   const pierres = Array.from({ length: partie.total }, () => el('i'));
-  const princesse = el('span.princesse', { html: PRINCESSE });
+  const princesse = el('span.princesse', { html: heroine() });
   const parcours = el('div.parcours', { role: 'progressbar', 'aria-label': 'Questions réussies', 'aria-valuemin': 0, 'aria-valuemax': partie.total },
-    el('div.pierres', {}, pierres, princesse), el('span.but', { html: CHATEAU }));
+    el('div.pierres', {}, pierres, princesse), el('span.but', { html: objet('chateau') }));
   const scene = el('div.scene'), zone = el('div.zone-reponse'), actions = el('div.actions'), cote = el('div.cote', {}, zone, actions);
   const page = el(`section.page.partie.maths${options.lireChoix ? '.matieres' : ''}`, { 'data-monde': monde.numero },
+    el('div.fond', { html: decor(monde.numero, true) }),
     el('header.barre', {},
       el('button.rond', { 'aria-label': 'Retour au chemin', onclick: () => aller(`#/${jeu.id}/monde/${monde.numero}`), html: ICONES.retour }),
       el('h1', {}, `Niveau ${n}`), chrono,
@@ -64,7 +64,10 @@ function ouvrir(racine, ctx, n, contenu, options) {
   }
   const phrase = q => `${q.consigne} ${q.expr && !/^\{?□/.test(q.expr) ? parole(q.expr) : ''}${options.lireChoix ? choixLus(q) : ''}`;
 
+  const humeur = h => { princesse.innerHTML = heroine(h); };
+
   function poser() {
+    humeur('salut');
     const q = partie.question;
     attente = false;
     const expr = q.type === 'pave' && !q.expr?.includes('□') ? `${q.expr ? `${q.expr}\n` : ''}□` : q.expr;
@@ -75,7 +78,7 @@ function ouvrir(racine, ctx, n, contenu, options) {
       change: () => { valider.disabled = reponse ? reponse.lire?.() == null : true; },
     });
     const image = reponse.image ?? (q.visuel && el('div.visuel', { html: dessiner(q.visuel) }));
-    scene.className = `scene${image ? '' : ' sans-image'}`;
+    scene.className = `scene${image ? '' : ' sans-image'}${!image && expr && expr.length <= 14 ? ' courte' : ''}`;
     scene.replaceChildren(
       el('div.consigne', {}, el('p', { html: riche(q.consigne) }),
         peutLire && el('button.rond', { 'aria-label': 'Écouter la question', onclick: () => lireTexte(phrase(q)), html: ICONES.son })),
@@ -97,10 +100,10 @@ function ouvrir(racine, ctx, n, contenu, options) {
     reponse.aider?.();
     scene.querySelector('.indice-texte')?.remove();
     if (q.indiceVisuel && !scene.querySelector('.visuel')) {
-      scene.classList.remove('sans-image');
+      scene.classList.remove('sans-image', 'courte');
       scene.insertBefore(el('div.visuel', { html: dessiner(q.indiceVisuel) }), scene.querySelector('.expression'));
     }
-    scene.append(el('p.indice-texte', { html: riche(q.indice) }));
+    scene.append(el('p.indice-texte', {}, el('i', { html: dragon('salut'), 'aria-hidden': 'true' }), el('span', { html: riche(q.indice) })));
     annoncer(`Indice : ${parole(q.indice)}`);
   }
 
@@ -130,7 +133,9 @@ function ouvrir(racine, ctx, n, contenu, options) {
     jouer('mot');
     peindreParcours();
     page.classList.add('juste');
-    scene.append(el('span.coche', { html: ICONES.verifier, 'aria-hidden': 'true' }));
+    humeur('joie');
+    scene.append(el('span.coche', { html: dragon('joie') + ICONES.verifier, 'aria-hidden': 'true' }));
+    eclats(scene);
     annoncer('Bonne réponse !');
     if (partie.serie > 0 && partie.serie % 3 === 0 && !partie.terminee) bulle(`${partie.serie} de suite !`);
     avancer(750);
@@ -139,6 +144,7 @@ function ouvrir(racine, ctx, n, contenu, options) {
   function seTromper() {
     if (attente || fini) return;
     jouer('oups');
+    humeur('oups');
     if (partie.seTromper()) {
       bulle('Presque ! Regarde l’indice.');
       montrerIndice();
@@ -227,7 +233,7 @@ function ouvrir(racine, ctx, n, contenu, options) {
     toile.addEventListener('pointerdown', e => { trace = true; toile.setPointerCapture(e.pointerId); c.beginPath(); c.moveTo(...point(e)); c.lineTo(...point(e)); c.stroke(); });
     toile.addEventListener('pointermove', e => { if (trace) { c.lineTo(...point(e)); c.stroke(); } });
     for (const f of ['pointerup', 'pointercancel']) toile.addEventListener(f, () => { trace = false; });
-    const preparer = () => { const r = toile.getBoundingClientRect(), k = devicePixelRatio || 1; toile.width = r.width * k; toile.height = r.height * k; Object.assign(c, { lineWidth: 3.5 * k, lineCap: 'round', lineJoin: 'round', strokeStyle: '#4a2f22' }); };
+    const preparer = () => { const r = toile.getBoundingClientRect(), k = devicePixelRatio || 1; toile.width = r.width * k; toile.height = r.height * k; Object.assign(c, { lineWidth: 3.5 * k, lineCap: 'round', lineJoin: 'round', strokeStyle: '#3a2465' }); };
     fenetre('Brouillon', [
       el('p.resume', { html: riche(q.expr && !/^\{?□[^=+]*$/.test(q.expr) ? q.expr : q.consigne) }), toile,
       el('div.duo', {}, el('button.doux', { onclick: preparer }, 'Tout effacer'), el('button.doux', { onclick: fermerFenetres }, 'Revenir')),

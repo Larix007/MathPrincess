@@ -1,7 +1,7 @@
 // Les images des énoncés, en SVG. Chaque dessin reçoit un objet { genre, ... } et retourne du texte.
 import { nb, riche, somme, argent } from './outils.js';
 
-const ENCRE = '#4a2f22', CORAIL = '#ee7d5e', SOLEIL = '#ffd35c', BLEU = '#4f9fae', VERT = '#8fa84a', ROSE = '#e79ab0', PAPIER = '#fffaf0', BRUN = '#b98555';
+const ENCRE = '#3a2465', CORAIL = '#ff5f6d', SOLEIL = '#ffcb2e', BLEU = '#2fa3f0', VERT = '#43c46a', ROSE = '#ff96c8', PAPIER = '#fffdf9', BRUN = '#bd7a43';
 export const TEINTES = [CORAIL, BLEU, SOLEIL, VERT, ROSE, BRUN];
 export const COULEURS = { rouge: CORAIL, bleu: BLEU, jaune: SOLEIL, vert: VERT, rose: ROSE };
 
@@ -35,12 +35,12 @@ export const FORMES = {
   'triangle scalène': c => poly([[22, 20], [94, 84], [6, 76]], c),
 };
 const SOLIDES = {
-  cube: `${rect(14, 34, 52, 52, SOLEIL)}<path d="M14 34l20-20h52L66 34z" fill="#ffeeb5"/><path d="M66 34l20-20v52L66 86z" fill="#e0a526"/>`,
-  cylindre: `<path d="M20 24v54c0 8 13 13 30 13s30-5 30-13V24" fill="${BLEU}"/><ellipse cx="50" cy="24" rx="30" ry="12" fill="#a9d6db"/>`,
+  cube: `${rect(14, 34, 52, 52, SOLEIL)}<path d="M14 34l20-20h52L66 34z" fill="#fff0ad"/><path d="M66 34l20-20v52L66 86z" fill="#f0a018"/>`,
+  cylindre: `<path d="M20 24v54c0 8 13 13 30 13s30-5 30-13V24" fill="${BLEU}"/><ellipse cx="50" cy="24" rx="30" ry="12" fill="#a5dcff"/>`,
   boule: `${rond(50, 50, 40, CORAIL)}<path d="M10 50c0 8 18 14 40 14s40-6 40-14" stroke-width="1.5"/>`,
   cône: `<path d="M50 8 18 78c0 8 14 13 32 13s32-5 32-13z" fill="${VERT}"/><path d="M18 78c0-7 14-12 32-12s32 5 32 12" stroke-width="1.5" stroke-dasharray="4 5"/>`,
-  'pyramide à base carrée': `<path d="M50 8 10 74l46 18z" fill="${ROSE}"/><path d="M50 8 56 92l34-30z" fill="#c2788f"/>`,
-  'prisme à base rectangulaire': `${rect(6, 48, 64, 34, SOLEIL)}<path d="M6 48l24-20h64L70 48z" fill="#ffeeb5"/><path d="M70 48l24-20v34L70 82z" fill="#e0a526"/>`,
+  'pyramide à base carrée': `<path d="M50 8 10 74l46 18z" fill="${ROSE}"/><path d="M50 8 56 92l34-30z" fill="#d9609a"/>`,
+  'prisme à base rectangulaire': `${rect(6, 48, 64, 34, SOLEIL)}<path d="M6 48l24-20h64L70 48z" fill="#fff0ad"/><path d="M70 48l24-20v34L70 82z" fill="#f0a018"/>`,
 };
 export const NOMS_SOLIDES = Object.keys(SOLIDES);
 
@@ -118,7 +118,7 @@ const GENRES = {
     const cols = Math.min(5, n), r = Math.ceil(n / 5);
     return svg(cols * 48 + 4, r * 48 + 4, Array.from({ length: n }, (_, i) => {
       const x = (i % 5) * 48 + 26, y = Math.floor(i / 5) * 48 + 26;
-      return texte(x, y + 13, emoji, 36) + (i >= n - enleves ? `<path d="M${x - 17} ${y - 17}l34 34M${x + 17} ${y - 17}l-34 34" stroke="#c23a2b" stroke-width="5"/>` : '');
+      return texte(x, y + 13, emoji, 36) + (i >= n - enleves ? `<path d="M${x - 17} ${y - 17}l34 34M${x + 17} ${y - 17}l-34 34" stroke="#c41f45" stroke-width="5"/>` : '');
     }).join(''), enleves ? `${n} objets, ${enleves} barrés` : `${n} objets`);
   },
   /** Boîtes de dix : a jetons corail, puis b jetons bleus */
@@ -135,8 +135,8 @@ const GENRES = {
   blocs({ m = 0, c = 0, d = 0, u = 0 }) {
     let x = 4, s = '';
     const quadrille = (x0, y0, k) => Array.from({ length: 9 }, (_, i) => ligne(x0 + (i + 1) * k, y0, x0 + (i + 1) * k, y0 + 10 * k, 'stroke-width=".7"') + ligne(x0, y0 + (i + 1) * k, x0 + 10 * k, y0 + (i + 1) * k, 'stroke-width=".7"')).join('');
-    for (let i = 0; i < m; i++) { s += `<path d="M${x} 24l18-18h80l-18 18z" fill="#f7b29c"/><path d="M${x + 80} 24l18-18v80l-18 18z" fill="#cf5f45"/>` + rect(x, 24, 80, 80, CORAIL) + quadrille(x, 24, 8); x += 106; }
-    for (let i = 0; i < c; i++) { const dx = x + (i % 5) * 26, dy = 24 - (i % 5) * 4; s += rect(dx, dy, 80, 80, '#a9d6db') + quadrille(dx, dy, 8); if (i === c - 1 || i % 5 === 4) x = dx + 90; }
+    for (let i = 0; i < m; i++) { s += `<path d="M${x} 24l18-18h80l-18 18z" fill="#ffb3bb"/><path d="M${x + 80} 24l18-18v80l-18 18z" fill="#d93a50"/>` + rect(x, 24, 80, 80, CORAIL) + quadrille(x, 24, 8); x += 106; }
+    for (let i = 0; i < c; i++) { const dx = x + (i % 5) * 26, dy = 24 - (i % 5) * 4; s += rect(dx, dy, 80, 80, '#a5dcff') + quadrille(dx, dy, 8); if (i === c - 1 || i % 5 === 4) x = dx + 90; }
     for (let i = 0; i < d; i++) { s += rect(x, 24, 9, 80, SOLEIL) + Array.from({ length: 9 }, (_, k) => ligne(x, 32 + k * 8, x + 9, 32 + k * 8, 'stroke-width=".7"')).join(''); x += i % 5 === 4 ? 20 : 14; }
     if (d) x += 4;
     for (let i = 0; i < u; i++) s += rect(x + (i % 3) * 14, 94 - Math.floor(i / 3) * 14, 10, 10, ROSE);
@@ -166,12 +166,12 @@ const GENRES = {
   /** Figure à côtés mesurés */
   rectangle({ l, h, unite = 'cm', quadrille = false, colorie = false }) {
     const k = Math.min(300 / l, 170 / h, 46), L = l * k, H = h * k;
-    let s = rect(40, 8, L, H, colorie || !quadrille ? '#bfe3da' : PAPIER);
+    let s = rect(40, 8, L, H, colorie || !quadrille ? '#bdeede' : PAPIER);
     if (quadrille) { for (let i = 1; i < l; i++) s += ligne(40 + i * k, 8, 40 + i * k, 8 + H, 'stroke-width="1"'); for (let i = 1; i < h; i++) s += ligne(40, 8 + i * k, 40 + L, 8 + i * k, 'stroke-width="1"'); }
     if (unite) s += texte(40 + L / 2, H + 32, `${nb(l)} ${unite}`, 19) + texte(L + 74, 8 + H / 2 + 6, `${nb(h)} ${unite}`, 19);
     return svg(L + (unite ? 114 : 48), H + (unite ? 42 : 16), s, unite ? `rectangle de ${nb(l)} ${unite} sur ${nb(h)} ${unite}` : `rectangle quadrillé`).replace('viewBox="0 0', `viewBox="${unite ? 0 : 32} 0`);
   },
-  triangle: ({ a, b, c, unite = 'cm' }) => svg(270, 170, `<path d="M135 10 230 136H40z" fill="#bfe3da"/>` + texte(135, 162, `${a} ${unite}`, 19) + texte(48, 72, `${b} ${unite}`, 19) + texte(222, 72, `${c} ${unite}`, 19), `triangle de côtés ${a}, ${b} et ${c} ${unite}`),
+  triangle: ({ a, b, c, unite = 'cm' }) => svg(270, 170, `<path d="M135 10 230 136H40z" fill="#bdeede"/>` + texte(135, 162, `${a} ${unite}`, 19) + texte(48, 72, `${b} ${unite}`, 19) + texte(222, 72, `${c} ${unite}`, 19), `triangle de côtés ${a}, ${b} et ${c} ${unite}`),
   angle({ deg, rapporteur = false, tourne = 0 }) {
     const cx = 160, cy = 160, bout = (a, r) => polaire(cx, cy, r, 90 - a - tourne);
     let s = '';
@@ -211,12 +211,12 @@ const GENRES = {
     return svg(464, 102, s + ligne(X(v), 28, X(v), 58, 'stroke-width="3"') + texte(X(v), 21, '°C', 15), 'thermomètre');
   },
   roulette: ({ secteurs }) => svg(200, 200, secteurs.map((c, i) => part(100, 100, 90, i * 360 / secteurs.length, (i + 1) * 360 / secteurs.length, COULEURS[c])).join('') + `<path d="M100 100 88 88 100 40l12 48z" fill="${PAPIER}"/>` + rond(100, 100, 8, ENCRE), `roulette : ${secteurs.join(', ')}`),
-  sac: ({ billes }) => svg(240, 150, `<path d="M40 30q-40 60-20 100 100 24 200 0 20-40-20-100-20 12-40 0-20 12-40 0-20 12-40 0-20 12-40 0z" fill="#f3e0b6"/>` + billes.map((c, i) => rond(52 + (i % 5) * 34, 66 + Math.floor(i / 5) * 36, 14, COULEURS[c])).join(''), `sac de billes : ${billes.join(', ')}`),
+  sac: ({ billes }) => svg(240, 150, `<path d="M40 30q-40 60-20 100 100 24 200 0 20-40-20-100-20 12-40 0-20 12-40 0-20 12-40 0-20 12-40 0z" fill="#f1e2ff"/>` + billes.map((c, i) => rond(52 + (i % 5) * 34, 66 + Math.floor(i / 5) * 36, 14, COULEURS[c])).join(''), `sac de billes : ${billes.join(', ')}`),
   /** Prisme fait de cubes d'une unité */
   cubes({ l, p, h, unite }) {
     const k = Math.min(34, 190 / (l + p * 0.5), 150 / (h + p * 0.5)), d = k * 0.5, X = 6, Y = 6 + p * d;
     const L = l * k, H = h * k, D = p * d;
-    let s = rect(X, Y, L, H, SOLEIL) + `<path d="M${X} ${Y}l${D}-${D}h${L}l-${D} ${D}z" fill="#ffeeb5"/><path d="M${X + L} ${Y}l${D}-${D}v${H}l-${D} ${D}z" fill="#e0a526"/>`;
+    let s = rect(X, Y, L, H, SOLEIL) + `<path d="M${X} ${Y}l${D}-${D}h${L}l-${D} ${D}z" fill="#fff0ad"/><path d="M${X + L} ${Y}l${D}-${D}v${H}l-${D} ${D}z" fill="#f0a018"/>`;
     const fin = 'stroke-width="1.3"';
     for (let i = 1; i < l; i++) s += `<path d="M${X + i * k} ${Y + H}V${Y}l${D}-${D}" ${fin}/>`;
     for (let i = 1; i < h; i++) s += `<path d="M${X} ${Y + i * k}h${L}l${D}-${D}" ${fin}/>`;

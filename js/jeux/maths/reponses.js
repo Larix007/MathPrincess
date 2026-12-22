@@ -15,7 +15,7 @@ import { juger, bonneReponse } from './questions.js';
 /** Taille des cartes selon le texte le plus long : `.moyennes`, `.longues` (voir css/matieres.css). */
 const ampleur = (l, moyen, long) => { const m = Math.max(...l.map(t => t.length)); return m > long ? '.longues' : m > moyen ? '.moyennes' : ''; };
 const texte = t => el('span', { html: riche(t) });
-const svg = (l, h, dedans, attributs = '') => `<svg viewBox="0 0 ${l} ${h}" style="--l:${l};--h:${h}" stroke="#4a2f22" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none" ${attributs}>${dedans}</svg>`;
+const svg = (l, h, dedans, attributs = '') => `<svg viewBox="0 0 ${l} ${h}" style="--l:${l};--h:${h}" stroke="#3a2465" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none" ${attributs}>${dedans}</svg>`;
 /** Position du doigt dans les unités du dessin. */
 function position(image, e) {
   const s = image.querySelector('svg'), p = new DOMPoint(e.clientX, e.clientY).matrixTransform(s.getScreenCTM().inverse());
@@ -192,7 +192,7 @@ function peindreParts(q, ctx) {
   const f = partsFraction(q.forme, q.parts), pris = Array(q.parts).fill(false), compte = () => pris.filter(Boolean).length;
   const image = el('div.visuel.tactile', { role: 'group', 'aria-label': `Figure en ${q.parts} parts`, html: svg(f.l, f.h, f.parts.map((p, i) => p.replace('/>', ` data-part="${i}" role="button" tabindex="0" aria-label="Part ${i + 1}"/>`)).join('')) });
   const formes = [...image.querySelectorAll('[data-part]')];
-  const peindre = () => { formes.forEach((p, i) => { p.setAttribute('fill', pris[i] ? '#ee7d5e' : '#fffaf0'); p.setAttribute('aria-pressed', pris[i]); }); ctx.change(); };
+  const peindre = () => { formes.forEach((p, i) => { p.setAttribute('fill', pris[i] ? '#ff5f6d' : '#fffdf9'); p.setAttribute('aria-pressed', pris[i]); }); ctx.change(); };
   const basculer = i => { pris[i] = !pris[i]; jouer('touche'); peindre(); };
   image.addEventListener('click', e => { const i = e.target.dataset?.part; if (i !== undefined) basculer(Number(i)); });
   peindre();

@@ -32,3 +32,10 @@
   .matieres.paires-en-jeu .sans-image .consigne{flex-direction:row;gap:10px;font-size:20px}
   .matieres .paires .option{min-height:0}
 }
+/* Grand écran : de grandes cartes pour répondre, à la hauteur de la question */
+@media(min-width:900px) and (min-height:600px) and (orientation:landscape){
+  .options{width:100%;gap:14px}.option,.matieres .option{min-height:clamp(72px,14dvh,130px);font-size:28px;border-radius:26px}
+  .longues .option,.matieres .longues .option,.matieres .moyennes .option{min-height:clamp(60px,10dvh,96px);font-size:23px}
+  .actions .outil{height:56px;border-radius:28px;font-size:20px}.actions .valider{font-size:23px}
+  .matieres .sans-image .consigne{font-size:clamp(24px,5dvh,44px)}.indice-texte img{width:64px}
+}
