@@ -61,7 +61,7 @@ P Relie l’année et l’événement. = 1966 : métro / 1967 : Expo / 1976 : Je
 ? Qui était maire de Montréal à cette époque ? = Jean Drapeau / Jean Lesage / Jean Talon > Il rêvait en grand.
 ? [🤸] Quelle gymnaste a eu la note parfaite de 10 en 1976 ? = Nadia Comaneci / Thérèse Casgrain / Céline Dion > Elle venait de Roumanie.
 V Le Stade olympique a une tour penchée. | L’Expo a fait découvrir le monde aux Québécois. || Expo 67 a eu lieu à Gaspé. | Le métro de Montréal date de 1900. > Pense aux années 1960 et 1970.
-# La Charte de la langue française | 💬 | En 1977, la loi 101 fait du français la langue officielle et commune du Québec : travail, affichage, école.
+# La Charte de la langue française | 💬 | En 1977, la loi 101 renforce le français, langue officielle et commune du Québec : travail, affichage, école.
 D Place la loi 101. = 1977 1960 1980 1 5 > Peu après 1975.
 ? Que protège la Charte de la langue française ? = le français / la forêt / le hockey > Son nom le dit.
 T Où le français est-il protégé par la loi ? = au travail / dans les commerces / à l’école / sur les affiches | dans tes rêves / dans ton journal intime / sur la Lune / dans l’océan > Ce sont des lieux publics.
