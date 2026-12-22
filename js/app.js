@@ -18,6 +18,7 @@ let nettoyer = null, tour = 0;
 // --- Accueil -----------------------------------------------------------------
 const VIGNETTES = {
   'mots-croises': '<svg viewBox="0 0 96 72" aria-hidden="true"><g stroke="#4a2f22" stroke-width="3"><path d="M3 24h90v22H3z" fill="#fff"/><path d="M25 3h22v66H25z" fill="#ffe08a"/><path d="M25 24v22M47 24v22M70 24v22M25 24h22M25 46h22" fill="none"/></g><g font-family="Andika,sans-serif" font-weight="700" font-size="17" fill="#4a2f22" text-anchor="middle"><text x="36" y="20">A</text><text x="14" y="41">J</text><text x="36" y="41">M</text><text x="58" y="41">E</text><text x="36" y="63">I</text></g></svg>',
+  'mots-anglais': '<svg viewBox="0 0 96 72" aria-hidden="true"><g stroke="#4a2f22" stroke-width="3"><path d="M3 24h90v22H3z" fill="#fff"/><path d="M25 3h22v66H25z" fill="#f6b9a6"/><path d="M25 24v22M47 24v22M70 24v22M25 24h22M25 46h22" fill="none"/></g><g font-family="Andika,sans-serif" font-weight="700" font-size="17" fill="#4a2f22" text-anchor="middle"><text x="36" y="20">C</text><text x="14" y="41">C</text><text x="36" y="41">A</text><text x="58" y="41">R</text><text x="36" y="63">T</text></g></svg>',
   maths: '<svg viewBox="0 0 96 72" aria-hidden="true"><g stroke="#4a2f22" stroke-width="3" stroke-linejoin="round"><circle cx="25" cy="38" r="21" fill="#fff"/><path d="M52 16h40v44H52z" fill="#bfe3da"/></g><g font-family="Fredoka,sans-serif" font-weight="600" font-size="27" fill="#4a2f22" text-anchor="middle"><text x="25" y="47">7</text><text x="72" y="47">+3</text></g></svg>',
 };
 

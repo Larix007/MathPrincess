@@ -14,10 +14,10 @@ export function preparer(grille, banque) {
   const { c: colonnes, l: lignes } = grille;
   const cases = Array(colonnes * lignes).fill(null);
   const mots = grille.m.map(([cle, x, y, sens]) => {
-    const [mot, annee, indice, image] = banque[cle];
+    const [mot, annee, indice, image, traduction] = banque[cle];
     const pas = sens ? colonnes : 1;
     const indices = [...cle].map((_, i) => y * colonnes + x + i * pas);
-    return { cle, mot, annee, indice, image, sens, cases: indices };
+    return { cle, mot, annee, indice, image, traduction, sens, cases: indices };
   });
   mots.sort((a, b) => a.cases[0] - b.cases[0] || a.sens - b.sens);
   let numero = 0, precedente = -1;
@@ -35,6 +35,12 @@ export function preparer(grille, banque) {
   // Ordre de Tab : tous les horizontaux, puis tous les verticaux.
   const ordre = [...mots].sort((a, b) => a.sens - b.sens || a.numero - b.numero).map(m => m.id);
   return { colonnes, lignes, cases, mots, ordre };
+}
+
+/** Les mots du niveau `n` qu'aucun niveau d'avant ne contient. */
+export function nouveauxMots(grilles, n) {
+  const vus = new Set(grilles.slice(0, n - 1).flatMap(g => g.m.map(m => m[0])));
+  return grilles[n - 1].m.map(m => m[0]).filter(cle => !vus.has(cle));
 }
 
 /** Une partie en cours : lettres, curseur, mots trouvés et aides utilisées. */

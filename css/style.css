@@ -54,7 +54,7 @@ h1,h2{font-family:var(--titre);font-weight:600;line-height:1.1;text-wrap:balance
 .jeu small{font-size:17px}
 .bientot{background:#e9e2d0;box-shadow:none;border-style:dashed}
 .bientot .vignette{opacity:.55}
-@media(min-width:640px){.jeux{grid-template-columns:1fr 1fr}}
+@media(min-width:640px){.jeux{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));width:min(100%,1120px)}}
 @media(max-height:480px){.jeu{padding:8px 14px}.vignette{width:72px}.accueil h1{font-size:30px}}
 
 /* Chemin */
@@ -177,6 +177,16 @@ dialog::backdrop{background:rgb(50 32 24/.6)}
 .reglage input{appearance:none;flex:none;width:62px;height:36px;border-radius:18px;border:3px solid var(--encre);background:#d9cdb9;position:relative;cursor:pointer}
 .reglage input::after{content:"";position:absolute;top:2px;left:2px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--encre);transition:translate .15s}
 .reglage input:checked{background:#9cbb55}.reglage input:checked::after{translate:26px 0}
+/* Anglais : les nouveaux mots, présentés avant de jouer */
+dialog.mots-nouveaux{width:min(100%,560px)}
+.lexique{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.lexique li>*{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:3px 8px;text-align:left;background:var(--soleil-pale);border-radius:14px;line-height:1.15}
+.lexique i{flex:none}
+.lexique svg{width:20px}
+.lexique b{display:block;font-size:18px}
+.lexique span span{font-size:15px;color:var(--encre-douce)}
+@media(max-height:680px){.mots-nouveaux .fenetre{gap:7px;padding:8px 12px 14px}.lexique li>*{min-height:44px;padding-block:0}.lexique{gap:4px}}
+@media(max-height:480px){dialog.mots-nouveaux{width:min(100%,820px)}.lexique{grid-template-columns:repeat(4,1fr)}}
 .cadre-liste{flex:1;min-height:0;overflow-y:auto}
 dialog.indices{width:min(100%,760px)}
 .indices .fenetre{padding:10px 10px 12px;height:calc(100dvh - 24px);max-height:900px;gap:4px;overflow:hidden}

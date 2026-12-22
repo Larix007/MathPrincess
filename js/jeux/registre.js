@@ -11,6 +11,14 @@ export const JEUX = [
     charger: () => import('./mots-croises/index.js'),
   },
   {
+    id: 'mots-anglais',
+    nom: 'Mots croisés en anglais',
+    elements: 'mots',
+    nbNiveaux: 100,
+    mondes: MONDES,
+    charger: () => import('./mots-anglais/index.js'),
+  },
+  {
     id: 'maths',
     nom: 'Mathématiques',
     elements: 'bonnes réponses',

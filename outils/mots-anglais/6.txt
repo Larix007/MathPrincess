@@ -1,0 +1,176 @@
+# 6e année
+environment;environnement;La nature qui nous entoure et qu'il faut protéger.
+pollution;pollution;Elle salit l'air et l'eau.
+recycle;recycler;Mettre dans le bac bleu pour en faire du neuf.
+garbage;ordures;Un camion les ramasse chaque semaine.
+waste;gaspiller;Laisser couler l'eau pour rien.
+protect;protéger;Mettre à l'abri du danger.
+nature;nature;Les plantes, les animaux et les paysages.
+climate;climat;Il est chaud et sec au désert.
+energy;énergie;Le vent et le soleil peuvent en produire.
+power;pouvoir;Le superhéros en a un.
+electricity;électricité;Hydro-Québec la produit avec des barrages.
+oil;pétrole;On en fait de l'essence.
+coal;charbon;Noir, on le brûle pour se chauffer.
+air;air;On le respire.
+soil;sol;La terre où poussent les plantes.
+wildlife;faune;Tous les animaux d'une région.
+species;espèce;Le béluga en est une qui est menacée.
+extinct;disparu;Comme les dinosaures.
+dinosaur;dinosaure;Le tyrannosaure en est un.
+calf;veau;Le petit de la vache.
+habitat;habitat;Milieu où vit un animal.
+science;science;On y fait des expériences.
+experiment;expérience;Le savant la fait dans son laboratoire.
+discover;découvrir;Trouver quelque chose que personne ne connaissait.
+invent;inventer;Créer quelque chose qui n'existait pas.
+inventor;inventeur;Il a créé l'ampoule ou le téléphone.
+machine;machine;Elle fait un travail à notre place.
+robot;robot;Machine qui peut ressembler à une personne.
+computer;ordinateur;Il a un écran, un clavier et une souris.
+keyboard;clavier;On y tape les lettres.
+screen;écran;On y voit les images de l'ordinateur.
+website;site web;On le visite avec un navigateur.
+password;mot de passe;Il est secret et protège ton compte.
+message;message;On l'envoie avec son téléphone.
+network;réseau;Des ordinateurs reliés entre eux.
+battery;pile;Elle fait marcher la télécommande.
+switch;interrupteur;On appuie dessus pour allumer la lumière.
+tool;outil;Le marteau en est un.
+hammer;marteau;Il sert à enfoncer des clous.
+nail;clou;On l'enfonce avec un marteau.
+ladder;échelle;On y grimpe pour atteindre le toit.
+rope;corde;On la fait tourner pour sauter dans la cour.
+government;gouvernement;Il dirige le pays.
+law;loi;Tout le monde doit la respecter.
+vote;voter;Choisir son candidat aux élections.
+leader;chef;Il guide le groupe.
+mayor;maire;Il dirige la ville.
+citizen;citoyen;Habitant d'un pays qui a des droits et des devoirs.
+freedom;liberté;Une célèbre statue de New York la représente.
+peace;paix;Le contraire de la guerre.
+war;guerre;Le contraire de la paix.
+enemy;ennemi;Le contraire d'un ami.
+army;armée;Les soldats en font partie.
+flag;drapeau;Celui du Québec est bleu et blanc.
+history;histoire;Matière où on étudie le passé.
+geography;géographie;Matière où on étudie les cartes et les pays.
+language;langue;L'anglais en est une, le français aussi.
+culture;culture;Les traditions, les arts et la façon de vivre d'un peuple.
+village;village;Plus petit qu'une ville.
+border;frontière;Ligne qui sépare deux pays.
+north;nord;L'aiguille de la boussole pointe vers lui.
+south;sud;Les oies s'envolent dans cette direction l'hiver.
+east;est;Le soleil se lève de ce côté.
+west;ouest;Le soleil se couche de ce côté.
+continent;continent;L'Afrique en est un.
+event;événement;Un concert ou un festival en est un.
+newspaper;journal;On y lit les nouvelles, sur papier.
+news;nouvelles;On les écoute le soir à la télévision.
+magazine;revue;Elle paraît chaque mois, avec des photos.
+novel;roman;Livre qui raconte une longue histoire.
+poem;poème;Il a des vers et souvent des rimes.
+author;auteur;Son nom est sur la couverture du livre.
+chapter;chapitre;Une partie d'un roman.
+title;titre;Le nom d'un livre ou d'un film.
+sentence;phrase;Elle commence par une majuscule et finit par un point.
+verb;verbe;Mot que l'on conjugue.
+noun;nom;« Table » et « chat » en sont un, en grammaire.
+spelling;orthographe;La bonne façon d'écrire les mots.
+meaning;signification;Le dictionnaire donne celle de chaque mot.
+knowledge;connaissances;Tout ce que tu as appris.
+idea;idée;Une ampoule s'allume au-dessus de ta tête.
+opinion;opinion;Ce que chacun pense d'un sujet.
+truth;vérité;Le contraire du mensonge.
+lie;mensonge;Il fait allonger le nez de Pinocchio.
+advice;conseil;Un ami te le donne pour t'aider.
+choice;choix;Tu en fais un parmi plusieurs possibilités.
+problem;problème;On cherche à le résoudre.
+mistake;erreur;On la corrige et on apprend grâce à elle.
+success;succès;Le contraire de l'échec.
+goalkeeper;gardien de but;Il empêche le ballon d'entrer dans le filet.
+score;pointage;Trois à deux, par exemple.
+medal;médaille;On la reçoit sur le podium.
+coach;entraîneur;Il dirige l'équipe derrière le banc.
+challenge;défi;Une épreuve difficile que l'on veut réussir.
+effort;effort;Il en faut pour réussir.
+journey;périple;Un très long voyage.
+adventure;aventure;Les explorateurs en vivent une.
+danger;danger;Un panneau peut nous en avertir.
+accident;accident;Deux autos qui se frappent.
+ambulance;ambulance;Elle transporte les blessés avec sa sirène.
+emergency;urgence;On appelle le 911 dans ce cas.
+breath;souffle;On le perd quand on court trop vite.
+breathe;respirer;Faire entrer l'air dans ses poumons.
+lung;poumon;On en a deux, pour l'air.
+bacteria;bactéries;Êtres vivants visibles au microscope.
+disease;maladie;La varicelle en est une.
+weight;poids;On le lit sur la balance.
+height;hauteur;La mesure de bas en haut.
+length;longueur;La mesure d'un bout à l'autre.
+speed;vitesse;L'auto en a une limite sur la route.
+size;taille;Petit, moyen ou grand.
+shape;forme;Le carré et le cercle en sont une.
+measure;mesurer;Le faire avec une règle.
+amount;quantité;Combien il y en a.
+behaviour;comportement;Notre façon d'agir.
+feeling;sentiment;La joie en est un, la peur aussi.
+fear;peur;On la ressent devant un monstre.
+anger;colère;On la ressent quand on est fâché.
+joy;joie;Le contraire de la tristesse.
+hope;espoir;On le garde quand on pense que tout ira mieux.
+trust;confiance;On la donne à un ami qui garde nos secrets.
+respect;respect;On le montre en étant poli.
+courage;courage;Il en faut pour affronter ses peurs.
+patience;patience;Il en faut pour attendre longtemps.
+honest;honnête;Il dit toujours la vérité.
+jealous;jaloux;Il voudrait avoir ce que l'autre a.
+lonely;seul;Triste parce que personne n'est avec lui.
+curious;curieux;Il veut tout savoir.
+careful;prudent;Il fait attention au danger.
+generous;généreux;Il aime donner aux autres.
+stubborn;têtu;Il ne change jamais d'idée, comme l'âne.
+responsible;responsable;On peut compter sur lui.
+confident;confiant;Il croit en lui.
+helpful;serviable;Il est toujours prêt à aider.
+important;important;Il ne faut surtout pas l'oublier.
+different;différent;Le contraire de « pareil ».
+possible;possible;Cela peut arriver.
+ancient;ancien;Très, très vieux, comme les pyramides.
+modern;moderne;De notre époque.
+huge;énorme;Encore plus que gros.
+tiny;minuscule;Encore plus que petit.
+rare;rare;Difficile à trouver.
+true;vrai;Le contraire de « faux ».
+false;faux;Le contraire de « vrai ».
+improve;améliorer;Rendre meilleur.
+solve;résoudre;Trouver la solution.
+decide;décider;Faire son choix.
+create;créer;Faire naître une œuvre.
+imagine;imaginer;Voir dans sa tête ce qui n'existe pas.
+describe;décrire;Dire comment est une personne ou une chose.
+compare;comparer;Chercher ce qui est pareil et différent.
+organize;organiser;Mettre de l'ordre et planifier.
+allow;permettre;Le contraire de « interdire ».
+avoid;éviter;Passer à côté d'un obstacle.
+agree;être d'accord;Penser la même chose que l'autre.
+argue;se disputer;Se chicaner avec des mots.
+apologize;s'excuser;Dire que l'on est désolé.
+forgive;pardonner;Ne plus en vouloir à quelqu'un.
+encourage;encourager;Crier « vas-y, tu es capable! ».
+promise;promettre;Donner sa parole.
+practise;s'exercer;Répéter souvent pour devenir meilleur.
+prepare;préparer;Tout mettre en place à l'avance.
+reach;atteindre;Arriver au but.
+escape;s'échapper;S'enfuir de prison.
+rescue;secourir;Aller chercher quelqu'un en danger.
+search;chercher;Essayer de trouver.
+collect;collectionner;Amasser des timbres ou des cartes.
+although;bien que;Mot qui ressemble à « même si ».
+because;parce que;On répond à « pourquoi? » avec ce mot.
+without;sans;Le contraire de « avec ».
+through;à travers;Le train passe... le tunnel.
+together;ensemble;Le contraire de « chacun de son côté ».
+enough;assez;Ni trop, ni trop peu.
+almost;presque;Pas tout à fait.
+maybe;peut-être;Ni oui, ni non.

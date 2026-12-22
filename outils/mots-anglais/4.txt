@@ -1,0 +1,156 @@
+# 4e année
+breakfast;déjeuner;Le premier repas de la journée, au Québec.
+lunch;dîner;Le repas du midi, au Québec.
+supper;souper;Le repas du soir, au Québec.
+meal;repas;On en prend trois par jour.
+honey;miel;Les abeilles le fabriquent.
+pancake;crêpe;Mince et ronde, on la mange avec du sirop d'érable.
+maple;érable;Sa feuille est sur le drapeau du Canada.
+syrup;sirop;On le verse sur les crêpes.
+chicken;poulet;Viande dont on mange l'aile ou la cuisse.
+beef;bœuf;On en fait des hamburgers.
+bean;haricot;Jacques en a planté un qui était magique.
+onion;oignon;Il fait pleurer quand on le coupe.
+pepper;poivre;Il est souvent à côté du sel et il fait éternuer.
+strawberry;fraise;Fruit rouge avec de petits grains sur la peau.
+blueberry;bleuet;Petit fruit bien connu au Lac-Saint-Jean.
+peach;pêche;Fruit à la peau de velours avec un gros noyau.
+plum;prune;Fruit violet qui devient un pruneau.
+nut;noix;L'écureuil la cache pour l'hiver.
+glass;verre;On y verse de l'eau, et il se casse si on l'échappe.
+bottle;bouteille;On y garde de l'eau et on la ferme avec un bouchon.
+box;boîte;On y range des choses. Elle est souvent en carton.
+basket;panier;On y met les pommes que l'on cueille.
+oven;four;On y fait cuire les gâteaux.
+fridge;frigo;Il garde les aliments au froid.
+mirror;miroir;Tu y vois ton reflet.
+towel;serviette;On s'essuie avec, en sortant du bain.
+brush;brosse;On la passe dans les cheveux.
+pillow;oreiller;On y pose la tête pour dormir.
+blanket;couverture;Elle te garde au chaud dans ton lit.
+stairs;escalier;On le monte marche par marche.
+yard;cour;Le terrain derrière la maison.
+fence;clôture;Elle entoure le terrain.
+neighbour;voisin;Il habite à côté de chez toi.
+parent;parent;Ta mère en est un, ton père aussi.
+son;fils;Un garçon, pour ses parents.
+daughter;fille;Ce que la princesse est pour le roi.
+wife;épouse;La femme avec qui un homme est marié.
+husband;mari;L'homme avec qui une femme est mariée.
+people;gens;Plusieurs personnes ensemble.
+child;enfant;Tu en es un jusqu'à l'adolescence.
+soccer;soccer;Sport où on joue avec les pieds.
+baseball;baseball;Sport avec une balle, un bâton et un gant.
+bicycle;bicyclette;Un autre mot pour « vélo ».
+race;course;Le premier arrivé la gagne.
+goal;but;La rondelle entre dans le filet : on compte un...
+player;joueur;Il fait partie d'une équipe.
+ticket;billet;On le montre pour entrer au cinéma.
+movie;film;On le regarde au cinéma.
+guitar;guitare;Instrument à six cordes.
+piano;piano;Instrument à touches noires et blanches.
+paint;peinture;On l'étend avec un pinceau.
+picture;image;Dessin ou photo.
+camera;appareil photo;Il sert à prendre des photos.
+paper;papier;On écrit dessus. Il est fait avec du bois.
+scissors;ciseaux;Ils ont deux lames et servent à couper.
+ruler;règle;Elle sert à mesurer et à tracer des lignes droites.
+eraser;gomme à effacer;Elle fait disparaître les traits de crayon.
+word;mot;Tu en cherches plusieurs dans cette grille.
+letter;lettre;L'alphabet en compte vingt-six.
+number;nombre;Sept en est un, vingt aussi.
+question;question;Phrase qui finit par un point d'interrogation.
+answer;réponse;On la donne à une question.
+homework;devoirs;Travail d'école que l'on fait à la maison.
+test;examen;On étudie avant de le faire.
+lesson;leçon;On l'étudie pour la savoir par cœur.
+pup;chiot;Le petit du chien.
+kitten;chaton;Le petit du chat.
+puppet;marionnette;On la fait bouger avec la main ou des fils.
+shoulder;épaule;Elle relie le bras au corps.
+elbow;coude;Ton bras se plie à cet endroit.
+neck;cou;Il est entre la tête et les épaules.
+back;dos;Tu portes ton sac d'école dessus.
+stomach;estomac;La nourriture y va quand on l'a avalée.
+heart;cœur;Il bat dans ta poitrine.
+skin;peau;Elle couvre tout le corps.
+bone;os;Le squelette en a beaucoup, et le chien l'adore.
+blood;sang;Liquide rouge qui coule d'une coupure.
+rainbow;arc-en-ciel;Ses sept couleurs apparaissent après la pluie.
+storm;tempête;Beaucoup de vent, avec de la neige ou de la pluie.
+thunder;tonnerre;Le grand bruit pendant l'orage.
+island;île;Terre entourée d'eau.
+ocean;océan;L'Atlantique en est un.
+wave;vague;Le surfeur glisse dessus.
+desert;désert;Endroit très sec où vit le chameau.
+field;champ;Terrain où pousse le blé.
+seed;graine;On la plante pour faire pousser une plante.
+root;racine;Elle est sous la terre et nourrit l'arbre.
+wood;bois;Les bûches et les planches en sont faites.
+stone;pierre;Le château fort est construit avec ça.
+world;monde;Tous les pays ensemble.
+map;carte;Le pirate y cherche le trésor.
+road;route;Les autos y roulent d'une ville à l'autre.
+left;gauche;Le contraire de « droite ».
+right;droite;Le contraire de « gauche ».
+behind;derrière;Le contraire de « devant ».
+between;entre;Au milieu de deux choses.
+near;près;Le contraire de « loin ».
+far;loin;Le contraire de « près ».
+inside;à l'intérieur;Là où on joue quand il pleut.
+outside;dehors;Là où on va à la récréation.
+before;avant;Le contraire de « après ».
+after;après;Le contraire de « avant ».
+always;toujours;Le contraire de « jamais ».
+never;jamais;Le contraire de « toujours ».
+first;premier;Celui qui gagne la course arrive...
+last;dernier;Celui qui arrive après tous les autres.
+begin;commencer;Le contraire de « finir ».
+finish;finir;Aller jusqu'au bout.
+wait;attendre;Rester en file sans bouger.
+hide;se cacher;Ce que l'on fait à la cachette.
+find;trouver;Réussir à voir ce que l'on cherchait.
+bring;apporter;Prendre quelque chose avec soi pour l'offrir.
+carry;transporter;Tenir quelque chose dans ses bras en marchant.
+push;pousser;Le contraire de « tirer ».
+pull;tirer;Le contraire de « pousser ».
+build;construire;Faire une maison ou un château de blocs.
+break;briser;Mettre en morceaux.
+fix;réparer;Remettre en bon état.
+send;envoyer;Mettre une lettre à la poste.
+teach;enseigner;Aider les autres à apprendre.
+speak;parler;Le faire en anglais, c'est ce que tu apprends.
+hear;entendre;Percevoir un son.
+smell;sentir;Se servir de son nez.
+taste;goûter;Se servir de sa langue.
+touch;toucher;Poser les doigts sur quelque chose.
+feel;ressentir;Avoir une émotion.
+want;vouloir;Avoir envie de quelque chose.
+need;avoir besoin;On le dit de ce qui est nécessaire.
+like;apprécier;Trouver que quelqu'un est gentil ou amusant.
+know;savoir;Avoir la réponse dans sa tête.
+scared;effrayé;On l'est devant un monstre.
+proud;fier;On l'est après avoir réussi.
+shy;timide;Il rougit et n'ose pas parler.
+kind;aimable;Qui aide et respecte les autres.
+brave;courageux;Le chevalier l'est devant le dragon.
+easy;facile;Comme deux plus deux.
+heavy;lourd;Comme un éléphant sur la balance.
+light;léger;Comme une plume.
+empty;vide;Le contraire de « plein ».
+full;plein;Le contraire de « vide ».
+sweet;sucré;Le goût du bonbon.
+loud;bruyant;Comme une sirène de pompier.
+quiet;silencieux;Comme on doit être à la bibliothèque.
+round;rond;La forme du ballon.
+square;carré;Forme à quatre côtés égaux.
+circle;cercle;Forme que l'on trace avec un compas.
+all;tous;Le contraire de « aucun ».
+many;beaucoup;Le contraire de « peu ».
+half;moitié;On coupe la pomme en deux : chacun en a la...
+or;ou;Fromage... dessert? Il faut choisir.
+but;mais;Je voulais jouer dehors... il pleut.
+if;si;Que ferais-tu... tu étais roi?
+by;par;Ce livre est écrit... mon autrice préférée.
+us;nous;Tu peux venir jouer avec...
+our;notre;Cette maison est à nous : c'est... maison.

@@ -1,0 +1,114 @@
+# 1re année : mot anglais ; traduction ; indice en français ; image (facultative)
+cat;chat;Il ronronne et il fait miaou.;🐱
+dog;chien;Il jappe et il remue la queue.;🐶
+pig;cochon;Il est rose et il aime la boue.;🐷
+cow;vache;Elle donne du lait.;🐮
+hen;poule;Elle pond des œufs.;🐔
+duck;canard;Il nage sur l'étang et fait coin-coin.;🦆
+fish;poisson;Il vit dans l'eau et il a des nageoires.;🐟
+bird;oiseau;Il a des plumes et il vole.;🐦
+bear;ours;Gros animal qui dort tout l'hiver.;🐻
+frog;grenouille;Verte, elle saute et fait coâ coâ.;🐸
+lion;lion;Le roi des animaux, avec sa crinière.;🦁
+bee;abeille;Elle fait du miel.;🐝
+ant;fourmi;Petit insecte qui marche en file avec ses amies.;🐜
+fox;renard;Il est roux, avec une belle queue touffue.;🦊
+owl;hibou;Il vole la nuit et fait hou-hou.;🦉
+wolf;loup;Il veut manger les trois petits cochons.;🐺
+horse;cheval;Il galope et on peut monter sur son dos.;🐴
+sheep;mouton;Sa laine est toute frisée.;🐑
+mouse;souris;Petit animal qui aime le fromage.;🐭
+rabbit;lapin;Il a de longues oreilles et aime les carottes.;🐰
+monkey;singe;Il grimpe aux arbres et mange des bananes.;🐵
+tiger;tigre;Gros chat orange à rayures noires.;🐯
+red;rouge;La couleur d'une tomate.;🍅
+blue;bleu;La couleur du ciel quand il fait beau.;🟦
+green;vert;La couleur du gazon.;🟩
+yellow;jaune;La couleur d'un citron.;🍋
+black;noir;La couleur de la nuit.;⬛
+white;blanc;La couleur de la neige.;⬜
+pink;rose;La couleur d'un petit cochon.;🌸
+orange;orange;Un fruit rond qui porte le nom de sa couleur.;🍊
+one;un;Le nombre de nez sur ton visage.;1️⃣
+two;deux;Le nombre de roues d'un vélo.;2️⃣
+three;trois;Le nombre de côtés d'un triangle.;3️⃣
+four;quatre;Le nombre de pattes d'un chien.;4️⃣
+five;cinq;Le nombre de doigts d'une main.;5️⃣
+six;six;Le nombre de pattes d'une fourmi.;6️⃣
+seven;sept;Le nombre de jours dans une semaine.;7️⃣
+eight;huit;Le nombre de pattes d'une araignée.;8️⃣
+nine;neuf;Le nombre juste avant dix.;9️⃣
+ten;dix;Le nombre de tes orteils.;🔟
+mom;maman;Un mot doux pour dire « mère ».;👩
+dad;papa;Un mot doux pour dire « père ».;👨
+baby;bébé;Il est tout petit et il boit au biberon.;👶
+boy;garçon;Ce n'est pas une fille, c'est un...;👦
+girl;fille;Ce n'est pas un garçon, c'est une...;👧
+sister;sœur;Fille qui a les mêmes parents que toi.;👧
+brother;frère;Garçon qui a les mêmes parents que toi.;👦
+friend;ami;Quelqu'un avec qui tu aimes jouer.;🧑‍🤝‍🧑
+head;tête;Tu mets ton chapeau dessus.;🙂
+eye;œil;Il sert à voir.;👁️
+ear;oreille;Elle sert à entendre.;👂
+nose;nez;Il sert à sentir les odeurs.;👃
+mouth;bouche;Tu l'ouvres pour manger et parler.;👄
+hand;main;Elle a cinq doigts.;✋
+foot;pied;Tu le mets dans ton soulier.;🦶
+leg;jambe;Elle va de la hanche jusqu'au pied.;🦵
+arm;bras;Il va de l'épaule jusqu'à la main.;💪
+hair;cheveux;On les brosse et on les peigne.;💇
+school;école;L'endroit où tu apprends à lire.;🏫
+book;livre;On tourne ses pages pour lire une histoire.;📖
+pen;stylo;Il écrit avec de l'encre.;🖊️
+pencil;crayon;On l'aiguise pour écrire et dessiner.;✏️
+bag;sac;Tu y mets tes livres pour aller à l'école.;🎒
+desk;pupitre;En classe, tu travailles assis à ton...
+glue;colle;Elle sert à faire tenir deux papiers ensemble.
+ball;ballon;On le lance ou on lui donne un coup de pied.;⚽
+doll;poupée;Un jouet qui ressemble à un bébé.;🪆
+toy;jouet;Il y en a plein dans le sac du père Noël.;🧸
+kite;cerf-volant;Il vole au bout d'une corde.;🪁
+bike;vélo;Il a deux roues et des pédales.;🚲
+car;auto;Elle a quatre roues et un volant.;🚗
+bus;autobus;Grand véhicule jaune qui mène à l'école.;🚌
+boat;bateau;Il flotte sur l'eau.;⛵
+sun;soleil;Il brille et nous réchauffe le jour.;☀️
+moon;lune;Elle brille dans le ciel la nuit.;🌙
+star;étoile;Petit point brillant dans le ciel, la nuit.;⭐
+snow;neige;Elle tombe en flocons blancs l'hiver.;❄️
+rain;pluie;De l'eau qui tombe des nuages.;🌧️
+tree;arbre;Il a un tronc, des branches et des feuilles.;🌳
+flower;fleur;Elle sent bon et elle a des pétales.;🌸
+milk;lait;Boisson blanche qui vient de la vache.;🥛
+egg;œuf;La poule le pond.;🥚
+apple;pomme;Fruit rouge ou vert qu'on croque.;🍎
+banana;banane;Fruit long et jaune que le singe adore.;🍌
+cake;gâteau;On souffle des bougies dessus à ta fête.;🎂
+bread;pain;On le tranche pour faire des rôties.;🍞
+pie;tarte;Dessert rond, souvent aux pommes.;🥧
+water;eau;On la boit quand on a soif.;💧
+hat;chapeau;On le porte sur la tête.;🎩
+bed;lit;Tu dors dedans.;🛏️
+door;porte;On l'ouvre pour entrer.;🚪
+house;maison;Elle a un toit, des murs et des fenêtres.;🏠
+yes;oui;Le contraire de « non ».;👍
+no;non;Le contraire de « oui ».;👎
+hello;bonjour;On le dit quand on rencontre quelqu'un.;👋
+bye;au revoir;On le dit quand on s'en va.;👋
+big;gros;Comme un éléphant.;🐘
+small;petit;Comme une souris.;🐁
+hot;chaud;Comme le feu.;🔥
+cold;froid;Comme la glace.;🧊
+happy;content;On sourit quand on est...;😀
+sad;triste;On pleure quand on est...;😢
+up;en haut;Le contraire de « en bas ».;⬆️
+go;aller;Au feu vert, on peut y...;🟢
+stop;arrêter;Au feu rouge, il faut s'...;🛑
+run;courir;Aller vite avec ses jambes.;🏃
+jump;sauter;Bouger comme un kangourou.;🦘
+play;jouer;S'amuser avec des jouets.;🪀
+sing;chanter;Faire de la musique avec sa voix.;🎤
+eat;manger;Mettre de la nourriture dans sa bouche.;🍽️
+me;moi;Ce n'est pas toi, c'est...
+king;roi;Il porte une couronne et vit au château.;🤴
+queen;reine;Elle porte une couronne, à côté du roi.;👸

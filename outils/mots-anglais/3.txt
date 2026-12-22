@@ -1,0 +1,136 @@
+# 3e année
+monday;lundi;Le premier jour d'école de la semaine.
+tuesday;mardi;Le jour après lundi.
+wednesday;mercredi;Le jour au milieu de la semaine d'école.
+thursday;jeudi;Le jour avant vendredi.
+friday;vendredi;Le dernier jour d'école avant la fin de semaine.
+saturday;samedi;Le premier jour de la fin de semaine.
+sunday;dimanche;Le jour avant lundi.
+january;janvier;Le premier mois de l'année.
+february;février;Le mois de la Saint-Valentin, le plus court.
+march;mars;Le mois où commence le printemps.
+april;avril;Le mois des poissons de papier dans le dos.
+may;mai;Le mois de la fête des Mères.
+june;juin;Le mois où l'école finit.
+july;juillet;Le mois de la fête du Canada.
+august;août;Le dernier mois avant la rentrée.
+september;septembre;Le mois où les feuilles commencent à rougir.
+october;octobre;Le mois de l'Halloween.
+november;novembre;L'avant-dernier mois de l'année.
+december;décembre;Le mois de Noël.
+winter;hiver;La saison de la neige.
+spring;printemps;La saison où la neige fond.
+summer;été;La saison la plus chaude.
+fall;automne;La saison où les feuilles tombent.
+season;saison;Il y en a quatre dans une année.
+day;jour;Il dure 24 heures.
+night;nuit;Le moment où on dort et où il fait noir.
+week;semaine;Elle a sept jours.
+month;mois;L'année en compte douze.
+year;année;Elle a douze mois.
+today;aujourd'hui;Ni hier, ni demain.
+morning;matin;Le moment où on se lève et on déjeune.
+evening;soir;Le moment entre l'après-midi et la nuit.
+noon;midi;L'heure du dîner, au milieu de la journée.
+hour;heure;Elle dure soixante minutes.
+teacher;enseignante;Elle aide les élèves à apprendre.
+student;élève;Il apprend à l'école.
+doctor;médecin;Il soigne les malades.
+nurse;infirmière;Elle prend soin des patients à l'hôpital.
+farmer;fermier;Il s'occupe des champs et des animaux.
+police;police;Elle arrête les voleurs.
+baker;boulanger;Il fait du pain.
+city;ville;Montréal en est une très grande.
+street;rue;Les autos y passent, devant la maison.
+park;parc;On y trouve des balançoires et une glissoire.
+store;magasin;On y va pour acheter des choses.
+library;bibliothèque;On y emprunte des livres.
+hospital;hôpital;On y soigne les malades.
+church;église;Bâtiment avec un clocher.
+bridge;pont;Il permet de traverser une rivière.
+beach;plage;On y fait des châteaux de sable.
+river;rivière;De l'eau qui coule vers le fleuve.
+lake;lac;On s'y baigne au chalet.
+hill;colline;Une petite montagne. On y glisse l'hiver.
+mountain;montagne;On la descend en ski.
+forest;forêt;Endroit rempli d'arbres.
+rock;roche;C'est dur et on en trouve par terre.
+sand;sable;On en trouve à la plage et dans un carré de jeu.
+fire;feu;Il brûle et il est très chaud.
+pumpkin;citrouille;On la décore à l'Halloween.
+ghost;fantôme;Il est blanc et il dit « bouh »!
+witch;sorcière;Elle vole sur un balai.
+castle;château;Le roi et la reine y vivent.
+princess;princesse;La fille du roi.
+prince;prince;Le fils du roi.
+dragon;dragon;Il vole et il crache du feu.
+crown;couronne;Le roi la porte sur la tête.
+story;histoire;On te la raconte avant de dormir.
+song;chanson;Elle a des paroles et une mélodie.
+music;musique;On l'écoute pour danser.
+drum;tambour;On le frappe avec des baguettes.
+dance;danser;Bouger au son de la musique.
+climb;grimper;Monter dans un arbre, comme le singe.
+throw;lancer;Envoyer une balle au loin.
+catch;attraper;Prendre la balle au vol.
+kick;coup de pied;On le donne au ballon de soccer.
+ride;faire un tour;On le fait à vélo ou à cheval.
+fly;voler;Se déplacer dans le ciel comme l'oiseau.
+skate;patiner;Glisser sur la glace avec des lames aux pieds.
+hockey;hockey;Sport avec une rondelle et un bâton.
+team;équipe;Groupe de joueurs qui portent le même chandail.
+win;gagner;Le contraire de « perdre ».
+lose;perdre;Le contraire de « gagner ».
+smile;sourire;On le fait avec la bouche quand on est heureux.
+laugh;rire;On le fait quand une blague est drôle.
+cry;pleurer;Avoir des larmes qui coulent.
+talk;parler;Se servir de sa voix pour dire quelque chose.
+ask;demander;Poser une question.
+think;penser;Se servir de son cerveau.
+learn;apprendre;Ce que l'on fait à l'école.
+buy;acheter;Donner de l'argent pour avoir quelque chose.
+make;fabriquer;Créer quelque chose avec ses mains.
+clean;propre;Le contraire de « sale ».
+dirty;sale;Tes mains le sont après avoir joué dans la boue.
+hungry;affamé;On l'est quand le ventre gargouille.
+thirsty;assoiffé;On l'est quand on veut boire.
+tired;fatigué;On l'est quand on a besoin de dormir.
+angry;fâché;On l'est quand on est rouge de colère.
+sick;malade;On l'est quand on a de la fièvre.
+funny;drôle;Comme un clown.
+pretty;joli;Un autre mot pour dire « beau ».
+tall;grand;Comme un joueur de basketball.
+young;jeune;Le contraire de « vieux ».
+strong;fort;Capable de soulever des choses très lourdes.
+nice;gentil;Le contraire de « méchant ».
+soft;doux;Au toucher, comme un toutou.
+hard;dur;Au toucher, comme une roche.
+warm;tiède;Entre le froid et le chaud.
+sunny;ensoleillé;Un temps sans nuages.
+windy;venteux;Un temps parfait pour le cerf-volant.
+butterfly;papillon;Avant d'avoir des ailes, il était une chenille.
+spider;araignée;Elle tisse une toile.
+whale;baleine;On peut la voir à Tadoussac, dans le fleuve.
+shark;requin;Poisson aux dents pointues.
+crab;crabe;Il a des pinces et marche de côté.
+squirrel;écureuil;Il cache ses noix pour l'hiver.
+beaver;castor;Il construit des barrages avec des branches.
+moose;orignal;Le plus grand cerf de nos forêts.
+wing;aile;L'oiseau en a deux pour voler.
+tail;queue;Le chien la remue quand il est content.
+nest;nid;L'oiseau y pond ses œufs.
+who;qui;Mot pour demander le nom d'une personne.
+what;quoi;Mot pour demander le nom d'une chose.
+where;où;Mot pour demander un endroit.
+when;quand;Mot pour demander un moment.
+why;pourquoi;Mot pour demander une raison.
+how;comment;Mot pour demander la façon de faire.
+to;à;Je vais... l'école.
+at;chez;Je dors... mon ami ce soir.
+it;il ou elle;On le dit pour parler d'une chose ou d'un animal.
+they;ils;On le dit pour parler de plusieurs garçons.
+thirty;trente;Trois fois dix.
+hundred;cent;Dix fois dix.
+aunt;tante;La sœur de ta mère ou de ton père.
+uncle;oncle;Le frère de ta mère ou de ton père.
+cousin;cousin;Le fils de ton oncle.
