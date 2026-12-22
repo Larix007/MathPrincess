@@ -1,4 +1,5 @@
 // Moteur du mot croisé : aucune dépendance à la page, donc facile à tester.
+import { badgePour, calculerEtoiles } from '../../core/progression.js';
 
 /** « Sœur » devient « SOEUR » : dans une grille, on écrit sans accents. */
 export const normaliser = texte =>
@@ -198,8 +199,7 @@ export class Partie {
   }
 }
 
-/** 3 étoiles sans aide, 2 étoiles avec une ou deux aides, 1 étoile sinon : finir donne toujours une étoile. */
-export const calculerEtoiles = aides => (aides === 0 ? 3 : aides <= 2 ? 2 : 1);
+export { calculerEtoiles };
 
 /** Temps (en secondes) à battre pour chaque badge, selon la taille de la grille. */
 export function tempsBadges(plan) {
@@ -208,7 +208,4 @@ export function tempsBadges(plan) {
   return { or: arrondi(base), argent: arrondi(base * 1.7), bronze: arrondi(base * 2.8) };
 }
 
-export function badgeTemps(plan, secondes) {
-  const t = tempsBadges(plan);
-  return secondes <= t.or ? 'or' : secondes <= t.argent ? 'argent' : secondes <= t.bronze ? 'bronze' : null;
-}
+export const badgeTemps = (plan, secondes) => badgePour(tempsBadges(plan), secondes);

@@ -72,7 +72,7 @@ export function ouvrirReglages() {
     effacer.textContent = 'Touche encore pour tout effacer';
   } }, 'Effacer ma progression');
   fenetre('Réglages', [
-    bascule('sons', 'Sons'), bascule('chrono', 'Montrer le temps'),
+    bascule('sons', 'Sons'), bascule('chrono', 'Montrer le temps'), bascule('lecture', 'Lire les consignes de 1re année'),
     el('label.reglage', {}, el('span', {}, 'Clavier'),
       el('select', { id: 'reglage-clavier', onchange: e => changer('clavier', e.target.value) },
         el('option', { value: 'qwerty', selected: reglages.clavier === 'qwerty' }, 'Comme à l’ordinateur'),

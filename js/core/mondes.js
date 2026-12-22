@@ -1,5 +1,5 @@
-// Un monde par année du primaire. `numero` choisit aussi le décor (voir js/core/illustrations.js).
-export const MONDES_MOTS = [
+// Un monde par année du primaire, commun à tous les jeux de 100 niveaux. `numero` choisit aussi le décor (voir illustrations.js).
+export const MONDES = [
   { numero: 1, nom: 'Le pré', annee: '1re année', debut: 1, fin: 17 },
   { numero: 2, nom: 'La forêt', annee: '2e année', debut: 18, fin: 34 },
   { numero: 3, nom: 'Le lac', annee: '3e année', debut: 35, fin: 50 },

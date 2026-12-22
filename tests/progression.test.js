@@ -2,9 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Progression } from '../js/core/progression.js';
 import { listeSucces } from '../js/core/succes.js';
-import { MONDES_MOTS } from '../js/jeux/mots-croises/mondes.js';
+import { MONDES } from '../js/core/mondes.js';
 
-const jeu = id => ({ id, elements: 'mots', nbNiveaux: 100, mondes: MONDES_MOTS });
+const jeu = id => ({ id, elements: 'mots', nbNiveaux: 100, mondes: MONDES });
 const parfait = { etoiles: 3, badge: 'or', secondes: 20, elements: 5 };
 
 test('un niveau réussi ouvre le suivant ; chaque monde a une porte d’entrée', () => {
