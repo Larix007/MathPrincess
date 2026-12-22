@@ -1,6 +1,6 @@
 // Sauvegarde sur l'appareil. Aucun compte, aucune donnée envoyée ailleurs.
 const CLE = 'math-princesse-v1';
-const vide = () => ({ reglages: { sons: true, chrono: true, clavier: 'qwerty' }, jeux: {} });
+const vide = () => ({ reglages: { sons: true, chrono: true, lecture: true, clavier: 'qwerty' }, jeux: {} });
 
 let donnees = vide();
 try {

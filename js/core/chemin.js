@@ -37,7 +37,7 @@ function courbe(points) {
 
 /**
  * @param {{jeu, progression, module, aller:(chemin:string)=>void}} ctx
- * module.apercu(n) → { resume: '5 mots', temps: {or, argent, bronze} }
+ * module.apercu(n) → { titre?: 'Les fractions', resume: '5 mots', temps: {or, argent, bronze} }
  */
 export function afficherChemin(racine, ctx, monde) {
   const { jeu, progression, module, aller } = ctx;
@@ -97,8 +97,9 @@ export function afficherChemin(racine, ctx, monde) {
   suivi.observe(zone);
 
   function presenter(n) {
-    const fait = progression.niveau(n), { resume, temps } = module.apercu(n);
+    const fait = progression.niveau(n), { titre, resume, temps } = module.apercu(n);
     fenetre(`Niveau ${n}`, [
+      titre && el('p.sujet', {}, titre),
       el('div.trio', { html: etoilesSvg(fait?.etoiles ?? 0) }),
       el('p.resume', {}, resume),
       el('ul.temps', { 'aria-label': 'Badges de temps' }, ['bronze', 'argent', 'or'].map(b =>

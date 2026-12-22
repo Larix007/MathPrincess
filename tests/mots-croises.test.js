@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { MOTS, GRILLES } from '../js/jeux/mots-croises/donnees.js';
-import { MONDES_MOTS } from '../js/jeux/mots-croises/mondes.js';
+import { MONDES } from '../js/core/mondes.js';
 import { preparer, Partie, normaliser, calculerEtoiles, badgeTemps, tempsBadges } from '../js/jeux/mots-croises/moteur.js';
 
 const plans = GRILLES.map(g => preparer(g, MOTS));
@@ -10,7 +10,7 @@ const resoudre = p => { for (const m of p.plan.mots) { if (p.trouves.has(m.id)) 
 test('100 niveaux, répartis sans trou dans les mondes', () => {
   assert.equal(GRILLES.length, 100);
   let n = 1;
-  for (const m of MONDES_MOTS) { assert.equal(m.debut, n); n = m.fin + 1; }
+  for (const m of MONDES) { assert.equal(m.debut, n); n = m.fin + 1; }
   assert.equal(n, 101);
 });
 
@@ -44,7 +44,7 @@ test('la difficulté monte doucement et la grille reste jouable sur un télépho
   plans.forEach((p, n) => {
     assert.ok(p.colonnes <= 11 && p.lignes <= 11);
     if (n) { const d = p.mots.length - plans[n - 1].mots.length; assert.ok(d >= 0 && d <= 1, `niveau ${n + 1}`); }
-    const monde = MONDES_MOTS.find(m => n + 1 >= m.debut && n + 1 <= m.fin);
+    const monde = MONDES.find(m => n + 1 >= m.debut && n + 1 <= m.fin);
     assert.ok(p.mots.every(m => m.annee <= monde.numero), `niveau ${n + 1} : mot trop avancé`);
   });
 });

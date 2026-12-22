@@ -3,13 +3,13 @@
 Des jeux pour apprendre en s'amusant, de la 1re à la 6e année du primaire au Québec. Site statique, sans compte ni donnée envoyée : la progression reste sur l'appareil (`localStorage`).
 
 - **Mots croisés** : 100 niveaux en français, six mondes, un par année du primaire.
-- **Mathématiques** : à venir.
+- **Mathématiques** : 100 niveaux, de compter jusqu'à 5 aux problèmes à étapes de 6e année. Une notion par niveau, avec une courte leçon et des retours sur les niveaux d'avant.
 
 ## Essayer et tester
 
 ```sh
 npm run serve     # http://localhost:8080
-npm test          # vérifie les 100 grilles, le moteur et la progression (Node 22, aucune dépendance)
+npm test          # vérifie les 100 grilles, les 100 niveaux de maths, les moteurs et la progression (Node 22, aucune dépendance)
 npm run grilles   # régénère les grilles après un changement dans outils/mots/ (environ une minute)
 ```
 
@@ -22,13 +22,21 @@ Régénérer les grilles change le contenu des niveaux déjà joués.
 | `js/core/` | Commun à tous les jeux : chemin, étoiles, badges, succès, sons, sauvegarde, décors |
 | `js/jeux/registre.js` | Les jeux offerts à l'accueil |
 | `js/jeux/mots-croises/` | `moteur.js` (règles, sans page web), `index.js` (écran), `donnees.js` (généré) |
+| `js/jeux/maths/annees/` | Les niveaux de maths, un fichier par année : titre, leçon et fabriques de questions |
+| `js/jeux/maths/` | `questions.js` (sortes de questions et correction), `dessins.js` (images), `moteur.js` (règles), `reponses.js` et `index.js` (écran) |
 | `outils/mots/` | Les mots et leurs indices, un fichier par année : `mot;indice;image` |
+
+## Changer un niveau de maths
+
+Un niveau est un objet `{ titre, lecon, exemple, t, jeux }`. `t` est le temps visé par question, en secondes, pour le badge en or. `jeux` contient des fonctions `h => question`, où `h` donne le hasard : une même graine redonne les mêmes questions, ce qui permet de reprendre une partie. `npm test` recalcule les égalités et vérifie qu'un choix n'a qu'une bonne réponse.
+
+Les notions suivent la *Progression des apprentissages* du ministère, qui les donne par cycle. La répartition entre les deux années d'un cycle est un choix de ce projet.
 
 ## Ajouter un jeu
 
 1. Dans `registre.js`, donner `id`, `nom`, `elements` (« mots », « calculs »), `nbNiveaux`, `mondes` et `charger`.
 2. Le module chargé exporte deux fonctions :
-   - `apercu(n)` retourne `{ resume, temps: { or, argent, bronze } }` ;
+   - `apercu(n)` retourne `{ titre, resume, temps: { or, argent, bronze } }` ;
    - `ouvrir(racine, ctx, n)` affiche le niveau et retourne une fonction de nettoyage.
 3. À la réussite, appeler `ctx.progression.terminer(n, { etoiles, badge, secondes, elements })`, puis `celebrer(...)` de `js/core/fin.js`.
 
@@ -36,6 +44,6 @@ Le chemin, les étoiles, les badges de temps et les 24 succès fonctionnent alor
 
 ## Règles d'interface
 
-Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. Le temps est un bonus et peut être caché.
+Tout tient dans un écran, sans défilement. Finir un niveau donne toujours au moins une étoile : trois sans aide, deux avec une ou deux aides. En maths, une erreur compte comme une aide : l'enfant reçoit l'indice, puis la réponse expliquée, et une question semblable revient plus tard. Le temps est un bonus et peut être caché.
 
 Polices : Andika et Fredoka, sous licence SIL Open Font (voir `fonts/`).

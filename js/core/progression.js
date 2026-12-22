@@ -5,6 +5,11 @@ import { nouveauxSucces } from './succes.js';
 const RANG = { or: 3, argent: 2, bronze: 1 };
 const meilleurBadge = (a, b) => ((RANG[a] ?? 0) >= (RANG[b] ?? 0) ? a : b) ?? null;
 
+/** Trois étoiles sans aide, deux avec une ou deux aides, une sinon. */
+export const calculerEtoiles = aides => (aides === 0 ? 3 : aides <= 2 ? 2 : 1);
+/** @param {{or:number, argent:number, bronze:number}} temps  secondes à battre */
+export const badgePour = (temps, secondes) => ['or', 'argent', 'bronze'].find(b => secondes <= temps[b]) ?? null;
+
 export class Progression {
   constructor(jeu) { this.jeu = jeu; }
   get d() { return donneesJeu(this.jeu.id); } // relu à chaque fois : la progression peut être effacée
