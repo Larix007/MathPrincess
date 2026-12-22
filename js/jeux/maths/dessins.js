@@ -242,6 +242,7 @@ const GENRES = {
     const rang = (x, y) => [...x].map((ch, i) => texte(L - 8 - (x.length - i - 0.5) * c, y, ch, 34)).join('');
     return svg(L, al.length * 40 + 54, al.map((x, i) => rang(x, 34 + i * 40)).join('') + texte(8 + c / 2, 34 + (al.length - 1) * 40, op, 34) + ligne(4, al.length * 40 + 8, L - 4, al.length * 40 + 8, 'stroke-width="4"') + texte(L - 8 - c / 2, al.length * 40 + 42, '?', 32), `opération posée : ${al.join(` ${op} `)}`);
   },
+  image: ({ t }) => svg(96, 84, texte(48, 66, t, 64, 'aria-hidden="true"'), 'image'),
   texte: ({ t }) => `<span class="grand-texte">${riche(t)}</span>`,
 };
 export const dessiner = v => GENRES[v.genre](v);

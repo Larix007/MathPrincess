@@ -65,8 +65,10 @@ function direFraction(a, b) {
   if (!nom || !/^\d+$/.test(a)) return `${a} sur ${b}`;
   return `${a === '1' ? 'un' : a} ${nom}${a === '1' || nom === 'tiers' ? '' : 's'}`;
 }
+/** Retire les images qui accompagnent un texte. Une image seule reste. */
+const sansImages = t => t.replace(/\p{Extended_Pictographic}[\p{Extended_Pictographic}\u200d\ufe0f\p{Emoji_Modifier}]*/gu, '').trim() || t;
 /** Le même énoncé, prêt pour la lecture à voix haute. */
-export const parole = t => String(t)
+export const parole = t => sansImages(String(t))
   .replace(/\{([^/}]+)\/([^}]+)\}/g, (_, a, b) => direFraction(a, b))
   .replace(/(\d)\u00a0(?=\d)/g, '$1')
   .replace(/\^2\b/g, ' au carré').replace(/\^3\b/g, ' au cube').replace(/\^(\d+)/g, ' exposant $1')
