@@ -12,7 +12,7 @@ export function serpentin(n, largeur, hauteur) {
   for (let c = 3; c <= n; c++) {
     const pasX = (largeur - 2 * margeX) / (c - 1), pasY = (hauteur - haut - bas) / Math.max(1, Math.ceil(n / c) - 1);
     colonnes = c;
-    if (pasY >= 92 || pasX < 84) break;
+    if (pasY >= (largeur > 700 ? 125 : 92) || pasX < 84) break;
   }
   const rangees = Math.ceil(n / colonnes);
   const pasX = Math.min(150, (largeur - 2 * margeX) / (colonnes - 1));
